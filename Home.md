@@ -1,19 +1,21 @@
 # Skin Composer Wiki
 
+Thank you for trying Skin Composer! Creating user interfaces can be fun and easy. See the links below to get started.
+
 ## Getting Started
 
-Windows
+[Windows](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Windows)
 
-Linux
+[Linux](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Linux)
 
-Mac
+[Mac](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac)
 
 ## Tutorials
 
-Skin Composer Videos
+[Skin Composer Videos](https://www.youtube.com/playlist?list=PLl-_-0fPSXFfHiRAFpmLCuQup10MUJwcA)
 
-From The Ground Up Series
+[From The Ground Up Series](https://github.com/raeleus/skin-composer/wiki/Creating-User-Interfaces-for-Scene2D.UI-from-the-Ground-Up)
 
 ## Examples
 
-Ray3K Skins
+[Ray3K Skins](https://ray3k.wordpress.com/artwork/)
