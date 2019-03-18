@@ -10,14 +10,14 @@ A color can be selected from the model or input via the number spinners. You can
 # Modifying an Existing Color
 
 * Go to *Project >> Colors*
-* Click the *gear button* next to the color you want to rename.
-* Click the *color button* next to the color you want to change.
+* Click the *gear button* next to the color you want to rename
+* Click the *color button* next to the color you want to change
 
 This technique will automatically recolor any styles, fonts, or drawables that use this color. This is a great technique to test different looks for your skin.
 
 # Deleting a Color
 
 * Go to *Project >> Colors*
-* Click the *trash button* next to the color you want to delete.
+* Click the *trash button* next to the color you want to delete
 
 Note that this will remove the color from any style, drawable, or font that uses this color without prompt.
