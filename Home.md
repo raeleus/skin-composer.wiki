@@ -1,6 +1,6 @@
 # Skin Composer Wiki
 
-Thank you for trying Skin Composer! Creating user interfaces can be fun and easy. See the links below to get started.
+Thank you for choosing Skin Composer! Creating user interfaces can be fun and easy. See the links below to get started.
 
 ## Getting Started
 
@@ -9,6 +9,38 @@ Thank you for trying Skin Composer! Creating user interfaces can be fun and easy
 [Linux](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Linux)
 
 [Mac](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac)
+
+## Features Manual
+
+Colors
+
+Fonts
+
+Creating Bitmap Fonts
+
+Creating FreeType Fonts
+
+Creating Image Fonts
+
+Drawables
+
+Nine Patches
+
+Custom Drawables
+
+Classes, Styles, and the Preview Panel
+
+Custom Classes
+
+Exporting
+
+Importing
+
+Saving / Loading
+
+VisUI Skins
+
+Tips and Tricks
 
 ## Tutorials
 
