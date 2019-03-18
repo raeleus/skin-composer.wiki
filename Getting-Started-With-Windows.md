@@ -3,7 +3,7 @@ Skin Composer can be [installed as an executable](https://github.com/raeleus/ski
 # Installing Skin Composer
 
 * Download the latest skin-composer-windows.zip from the [releases page](https://github.com/raeleus/skin-composer/releases)
-* Open the zip and run the SkinComposerInstaller.exe
+* Extract the zip and run the SkinComposerInstaller.exe
 * Click install and follow the on-screen prompts.
 
 Skin Composer can then be started from the installed shortcuts. Continue learning about Skin Composer by watching the [tutorial videos](https://www.youtube.com/playlist?list=PLl-_-0fPSXFfHiRAFpmLCuQup10MUJwcA).
