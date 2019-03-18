@@ -2,3 +2,27 @@ The Bitmap Font editor has the advantage of making a clean font that is most com
 
 # Create a Bitmap Font
 
+Bitmap Fonts are created from TTF files. You can download free fonts with permissible licenses from [Google Fonts](https://fonts.google.com/).
+
+* Go to *Project >> Fonts*
+* Click on *Create FNT*
+* Click the *Browse* button for *Source TTF Path* and select the source font
+* Click the *Browse* button for *Target FNT Path* and select the save path
+* Choose a characters preset or type in the characters that you want to be generated in the bitmap font
+* Choose the font settings that suit the appearance of the text that you desire
+
+These are the same options used to create FreeType fonts. For more details on the options available, see the [libGDX wiki](https://github.com/libgdx/libgdx/wiki/Gdx-freetype#how-to-use-gdx-freetype-in-code).
+
+# Foreign Language Characters
+
+To support foreign language characters, it is advised to use the character text file technique. This file can be created in any text editor to define what characters you want to include in your bitmap font. Follow the steps below to use Notepad on Windows:
+
+* Open Notepad
+* Type in all the characters you want to include in your font
+* Go to *File >> Save As...*
+* Choose save path and change the encoding listed below to UTF-8
+* Click *Save*
+* In Skin Composer's Bitmap Font editor, choose *Load from file (UTF-8)*
+* Find and select the text file that you created in the previous step
+
+Please note that you also have to use a TTF that supports all of the characters that you defined in the text file.
