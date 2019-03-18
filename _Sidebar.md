@@ -3,7 +3,7 @@
 [Linux](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Linux)  
 [Mac](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac)
 
-**Features Manual**
+**Features Manual**  
 [Colors](https://github.com/raeleus/skin-composer/wiki/Colors)  
 [Fonts](https://github.com/raeleus/skin-composer/wiki/Fonts)  
 [Creating Bitmap Fonts](https://github.com/raeleus/skin-composer/wiki/Creating-Bitmap-Fonts)  
