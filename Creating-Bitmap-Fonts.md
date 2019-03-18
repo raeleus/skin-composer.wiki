@@ -22,7 +22,17 @@ To support foreign language characters, it is advised to use the character text 
 * Go to *File >> Save As...*
 * Choose save path and change the encoding listed below to UTF-8
 * Click *Save*
-* In Skin Composer's Bitmap Font editor, choose *Load from file (UTF-8)*
+* In Skin Composer's Bitmap Font editor, choose *Load from file (UTF-8)* from the *Characters* select box
 * Find and select the text file that you created in the previous step
 
 Please note that you also have to use a TTF that supports all of the characters that you defined in the text file.
+
+# Saving Settings
+
+You can save the settings you have made to apply to future fonts. Click *Save Settings* and choose a file path. You can then click *Load Settings* in the Bitmap Font or FreeType Font editors to load your settings.
+
+# Exporting FNT
+
+Click *Generate Font* to export your bitmap font FNT file. It is advised to keep these in a folder separate from your Skin Composer save path. Also, ensure that there are no images in the path that share the same name as your chosen FNT file.
+
+After entering the FNT path, you will be asked to name the font as it will be used in your skin. Names must begin with a letter and must only contain letters, numbers, underscores, and hyphens.
