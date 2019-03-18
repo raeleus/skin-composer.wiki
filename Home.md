@@ -12,35 +12,35 @@ Thank you for choosing Skin Composer! Creating user interfaces can be fun and ea
 
 ## Features Manual
 
-Colors
+[Colors](https://github.com/raeleus/skin-composer/wiki/Colors)
 
-Fonts
+[Fonts](https://github.com/raeleus/skin-composer/wiki/Fonts)
 
-Creating Bitmap Fonts
+[Creating Bitmap Fonts](https://github.com/raeleus/skin-composer/wiki/Creating-Bitmap-Fonts)
 
-Creating FreeType Fonts
+[Creating FreeType Fonts](https://github.com/raeleus/skin-composer/wiki/Creating-FreeType-Fonts)
 
-Creating Image Fonts
+[Creating Image Fonts](https://github.com/raeleus/skin-composer/wiki/Creating-Image-Fonts)
 
-Drawables
+[Drawables](https://github.com/raeleus/skin-composer/wiki/Drawables)
 
-Nine Patches
+[Nine Patches](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)
 
-Custom Drawables
+[Custom Drawables](https://github.com/raeleus/skin-composer/wiki/Custom-Classes)
 
-Classes, Styles, and the Preview Panel
+[Classes, Styles, and the Preview Panel](https://github.com/raeleus/skin-composer/wiki/Classes,-Styles,-and-the-Preview-Panel)
 
-Custom Classes
+[Custom Classes](https://github.com/raeleus/skin-composer/wiki/Custom-Classes)
 
-Exporting
+[Exporting](https://github.com/raeleus/skin-composer/wiki/Exporting)
 
-Importing
+[Importing](https://github.com/raeleus/skin-composer/wiki/Importing)
 
-Saving / Loading
+[Saving / Loading](https://github.com/raeleus/skin-composer/wiki/Saving---Loading)
 
-VisUI Skins
+[VisUI Skins](https://github.com/raeleus/skin-composer/wiki/VisUI-Skins)
 
-Tips and Tricks
+[Tips and Tricks](https://github.com/raeleus/skin-composer/wiki/Tips-and-Tricks)
 
 ## Tutorials
 
