@@ -36,3 +36,5 @@ Space width is the width of a single space in pixels. Tab spacing is calculated 
 # Saving
 
 Click *Save Settings* to save the Image Font settings to be loaded later. Otherwise, select a *Save File* path and click *Generate Font*. You will also be prompted to name the font. Names must begin with a letter and must only contain letters, numbers, underscores, and hyphens.
+
+The font may still not be spaced as you wish. You can open the exported FNT file in a text editor and make modifications to the values manually. See the [AngelCode Bitmap Font documentation](http://www.angelcode.com/products/bmfont/doc/file_format.html).
