@@ -2,7 +2,13 @@ By following the previous guides, you should have a selection of [drawables](htt
 
 # Creating a Style
 
-default styles
+* Click the plus button next to Styles
+
+* Enter a valid name for the style
+
+* 
+
+Styles can be accessed from libGDX via the name you specified above. Each class also has a "default" style. This has a special significance because these can be accessed from the skin by not passing in a style name. 
 
 # Working with the Preview
 
