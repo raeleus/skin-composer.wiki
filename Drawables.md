@@ -20,7 +20,7 @@ The zoom slider controls how large the preview thumbnails are going to be. The d
 
 # Choosing a Drawable Type
 
-Basic images are limited in that they don't stretch very well.
+Basic images are limited in that they don't stretch very well. Skin Composer provides several options to stretch, tint, or render your drawables in different ways.
 
 ## Nine-Patches
 
