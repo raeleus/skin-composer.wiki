@@ -28,7 +28,7 @@ See the [guide on the Nine-Patch Editor](https://github.com/raeleus/skin-compose
 
 ## Tinted Drawables
 
-Tinted drawables are colored versions of normal drawables or nine-patches. Add a drawable like normal, then click the color wheel on the drawable to make a tinted version. You'll be prompted to select a color from the color picker. You can also click on the color swatches button to select a color from the Colors dialog instead. Any modification to the original color will be reflected with the tinted drawable. To change the properties of the resulting drawable, click the cog button.
+Tinted drawables are colored versions of normal drawables or nine-patches. Add a drawable like normal, then click the color wheel on the drawable to make a tinted version. You'll be prompted to select a color from the color picker. You can also click on the color swatches button to select a color from the [Colors](https://github.com/raeleus/skin-composer/wiki/Colors) dialog instead. Any modification to the original color will be reflected with the tinted drawable. To change the properties of the resulting drawable, click the cog button.
 
 ## Tiled Drawables
 
