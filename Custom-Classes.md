@@ -1,0 +1,1 @@
+Adding custom classes to your project allows you to interact with widgets beyond libGDX's defaults.
