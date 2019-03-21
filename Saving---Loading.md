@@ -9,7 +9,7 @@ Saving and loading is a relatively simple process.
 # Loading
 
 * Go to *File Open...*
-* Choose a SCMP file to open
+* Choose an SCMP file to open
 * Click *Open*
 
 # Keep Resources Relative
