@@ -20,7 +20,7 @@ To support foreign language characters, it is advised to use the character text 
 * Open Notepad
 * Type in all the characters you want to include in your font
 * Go to *File >> Save As...*
-* Choose save path and change the encoding listed below to *UTF-8*
+* Choose save path and change the encoding listed below to *UTF-8* <img align="right" src="https://github.com/raeleus/skin-composer/blob/master/docs/images/logo.png">
 * Click *Save*
 * In Skin Composer's Bitmap Font editor, choose *Load from file (UTF-8)* from the *Characters* select box
 * Find and select the text file that you created in the previous step
