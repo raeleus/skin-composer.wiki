@@ -3,8 +3,10 @@ Skin Composer can be [installed as an App Package](https://github.com/raeleus/sk
 # Install as an App Package
 
 * Download the latest SkinComposer.app.zip from the [releases page](https://github.com/raeleus/skin-composer/releases)
-* Extract the zip.
-* Copy the Skin Composer app to your Applications folder.
+* Extract the zip
+* Copy the Skin Composer app to your Applications folder
+* Right click the app and select open
+* Click open
 
 Skin Composer can be started by opening the App. Continue learning about Skin Composer by watching the [tutorial videos](https://www.youtube.com/playlist?list=PLl-_-0fPSXFfHiRAFpmLCuQup10MUJwcA).
 
