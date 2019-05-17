@@ -25,9 +25,21 @@ Rating: A flying, flipping, FAILURE
 
 ## Tiled Progress Bars
 
-Now this is the juice. TiledDrawable is coming back and in a very big way. If you want to make
+Now this is the juice. TiledDrawable is coming back and in a very big way. If you want to make a rounded progress bar, this is how to do it. Draw your background graphic like usual but at the size you want it to appear in your UI. Draw your knobBefore as if it was the background graphic, but what it would look like if it was completely full. It is very important that both of these images are exactly the same size and not nine patches.
+
+In Skin Composer, create a TiledDrawable for the knobBefore and ensure that it was a minWidth of 0. That's it. But why does it look so crummy in the preview? This technique has a major downside: it can not be scaled at all. It has to be sized to the precise size of the original graphic. So resizing the preview, it looks fantastic.
+
+And in your code, you need to make sure to size it correctly too. Outstanding!
+
+Pros: Looks the best just like a real progress bar should.
+
+Cons: Can not be scaled and uses up more texture space.
+
+Rating: Legendary!
 
 # ...and then the Progress Bar
+
+So maybe you killed Hitler years ago, but did that stop the war? The following are some advanced techniques to look into when you're eventually conscripted by the Canadian government to pursue and eradicate a plague-ridden monstrosity that threatens all of mankind as we know it. 
 
 ## Circular Progress Bars
 
