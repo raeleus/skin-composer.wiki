@@ -15,7 +15,7 @@ Rating: OKAY, YEAH!
 
 ## Nine Patch Progress Bars
 
-This technique is more of a cautionary tale. One might like the simplicity of the rectangular progress bar, but aspire to the greatness of the rounded progress bar. That's fine, but you'll notice using a normal graphic leads to distortion. The solution may seem simple: make a nine patch for knobBefore. In theory, the ends are supposed to stay static while the center gets stretched. You forget you're using libGDX. libGDX's implementation of nine patch is not perfect. For instance, when you set your progress bar it will look all sorts of hideous like this. Do not fall into the trap of trying to make your knobBefore a nine patch.
+This technique is more of a cautionary tale. One might like the simplicity of the rectangular progress bar, but aspire to the greatness of the rounded progress bar. That's fine, but you'll notice using a normal graphic leads to distortion. The solution may seem simple: make a nine patch for knobBefore. In theory, the ends are supposed to stay static while the center gets stretched. You forget you're using libGDX. libGDX's implementation of nine patch is not perfect. For instance, when you set your progress bar it will look all sorts of hideous like this. So then you'll want to try messing around with knobs and other hacky solutions. It doesn't work because I know from experience. Do not fall into the spiral trap of trying to make your knobBefore a nine patch.
 
 Pros: None. Perhaps it should get an "A" for effort.
 
