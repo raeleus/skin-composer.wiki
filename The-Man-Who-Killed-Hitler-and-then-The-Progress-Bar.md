@@ -43,4 +43,8 @@ So maybe you killed Hitler years ago, but did that stop the war? The following a
 
 ## Circular Progress Bars
 
+There is no simple widget to make a circular progress bar, [so I made my own](https://ray3k.wordpress.com/cloud-form-ui-skin-for-libgdx/). This technique can be used to achieve a number of different effects, so it's best used to deconstruct and derive a solution pertinent to your use.
+
 ## Ten Patch Progress Bars
+
+Remember how I said to not use nine patches for your knobBefore graphic? Well, [Ten Patch](https://github.com/raeleus/TenPatch) is my answer to the shortcomings of vanilla libGDX. Notice that you can decrease the size of a TenPatchDrawable to 0. It even has options to tile if you so choose. It's basically the best solution if you don't mind using a third party library in your project. Notice that Ten Patch is a work in progress and the editor has not been added to Skin Composer yet. Keep your eyes peeled...
