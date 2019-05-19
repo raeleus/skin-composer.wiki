@@ -9,6 +9,11 @@ The days of expecting your user base to have Java installed on their computers i
 
 The following tasks need to be added to the build.gradle file in your desktop project:
 
+* Near the top of your build.gradle, define the following variable:
+```java
+def osName = System.getProperty('os.name').toLowerCase(Locale.ROOT)
+```
+
 * jpackageStart initiates the command to build your desktop game and run JPackage. Notice the optional commands to add a splash screen to your game and to run LWJGL3 on Mac. Modify as necessary:
 ```java
 // creates application bundle (executable + runtime)
@@ -115,3 +120,7 @@ You must create appropriate icon files for your app in order for it to build pro
 * JPackage allows you to specify an executable icon for Windows while Packr does not.
 * JDK compatibility with java versions up to 13 in JPackage. Packr only supports up to 8.
 * Packr may make a marginally smaller package size if you aggressively minimize all classes.
+
+# Source
+
+* See a working example in Skin Composer: https://github.com/raeleus/skin-composer/blob/master/desktop/build.gradle
