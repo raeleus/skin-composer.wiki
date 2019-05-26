@@ -34,6 +34,10 @@ Tinted drawables are colored versions of normal drawables or nine-patches. Add a
 
 Tiled drawables, when stretched, are repeated in a tiled pattern instead of stretching the pixels out. This is an important technique to use for progress bars, for example. Tiled drawables can also be tinted. Click the tile button on the drawable that you want to make into a tile. Enter a valid name, choose a color, and select a minimum size. Enter a minimum size of 0 if you want to allow the image to be crushed completely. To change the properties of the resulting drawable, click the cog button.
 
+## Ten Patch Drawables
+
+See the [guide on the Ten Patch Editor](https://github.com/raeleus/skin-composer/wiki/Ten-Patches). Ten Patches are an alternative to Nine-Patches with the added options of tiling content and multiple patch areas.
+
 ## Custom Drawables
 
 Sometimes you want to create a drawable via code or you may have created your own drawable class in your project. To integrate these into your skin, you should use a custom drawable as a placeholder. Click the *Custom* button in the Drawables dialog. Enter a valid name and click *OK*. Unfortunately, Skin Composer can not render your custom drawable code. Instead you'll have a red box. Make sure to replace this drawable class before loading your skin in libGDX. You can also see the [custom classes](https://github.com/raeleus/skin-composer/wiki/Custom-Classes) option in Skin Composer.
