@@ -1,8 +1,9 @@
 TenPatch is an alternative to libGDX's Nine-Patch implementation. It adds the options of tiling and multiple stretch areas. It also eliminates errors when shrinking the drawable to sizes smaller than the original image size. To use TenPatch in your projects, you must import the library via Gradle. Editing Ten Patch Drawables is integrated in to Skin Composer. See more about [TenPatch here](https://github.com/raeleus/TenPatch).
 
-#Designing Ten Patch Drawables
+# Designing Ten Patch Drawables
 
 ## Workflow
+
 The workflow for integrating Ten Patches into your skins is as follows:
 
 * Open Project >> Drawables.
@@ -37,7 +38,8 @@ project(":core") {
 }
 ```
 
-##Editor
+## Editor
+
 The Ten Patch editor is a powerful tool that has some hidden techniques to increase your productivity.
 
 * The switches in the top left control the stretch/contents mode and horizontal/vertical mode. To quickly switch between horizontal and vertical, right click on the editor pane. To switch betwen stretch and contents, double right click.
@@ -52,7 +54,7 @@ The Ten Patch editor is a powerful tool that has some hidden techniques to incre
 * Click "Save to File" to save the Ten Patch to a ".9.png" file for future import. Note that a Ten Patch with multiple stretch areas can not be loaded in libGDX this way. It also does not preserve any other special settings. 
 * Press "Clear" to reset everything.
 
-###Options
+### Options
 Ten Patches have various options that can be configured from within the editor or through code.
 
 * The Tile option allows the texture to repeat within the stretch areas instead of simply stretching. It's a great choice for images with patterns.
@@ -60,7 +62,7 @@ Ten Patches have various options that can be configured from within the editor o
 * The MinWidth and MinHeight indicate what the smallest size this drawable can be shrunken to. Change the MinWidth or MinHeight to 0 if you are implementing the Ten Patch in a progress bar, for example
 * Setting the MinWidth and MinHeight to -1 in the editor leaves the minimum size to the original size of the image.
 
-###Preview
+### Preview
 The preview area is a helpful feature to see how your drawable is going to look like when you stretch and deform its bounds.
 
 * Mouse over the preview. Click and drag any of the handles to deform the drawable.
@@ -68,5 +70,5 @@ The preview area is a helpful feature to see how your drawable is going to look 
 * Click the "Content" color wheel to change the color of the contents.
 * Click the "Background" color wheel to change the rendering background of the preview.
 
-##Export
+## Export
 Export your skin as you normally would. If you were to inspect the contents of the skin.json, you'll see that a section of the JSON is dedicated to Ten Patches. The default skin loader of libGDX will search for the TenPatchDrawable class on your path. As long as you have modified your build.gradle as detailed above, this process will happen seamlessly in the background.
