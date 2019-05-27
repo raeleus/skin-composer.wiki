@@ -11,6 +11,7 @@
 [Creating Image Fonts](https://github.com/raeleus/skin-composer/wiki/Creating-Image-Fonts)  
 [Drawables](https://github.com/raeleus/skin-composer/wiki/Drawables)  
 [Nine Patches](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)  
+[Ten Patches](https://github.com/raeleus/skin-composer/wiki/Ten-Patches)  
 [Classes, Styles, and the Preview Panel](https://github.com/raeleus/skin-composer/wiki/Classes,-Styles,-and-the-Preview-Panel)  
 [Custom Classes](https://github.com/raeleus/skin-composer/wiki/Custom-Classes)  
 [Exporting](https://github.com/raeleus/skin-composer/wiki/Exporting)  
