@@ -33,7 +33,7 @@ project(":core") {
 
     dependencies {
         ...
-        compile 'com.github.raeleus:TenPatch:1.0'
+        compile 'com.github.raeleus.TenPatch:tenpatch:2.0'
     }
 }
 ```
