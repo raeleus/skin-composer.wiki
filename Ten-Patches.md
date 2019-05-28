@@ -1,4 +1,4 @@
-TenPatch is an alternative to libGDX's Nine-Patch implementation. It adds the options of tiling and multiple stretch areas. It also eliminates errors when shrinking the drawable to sizes smaller than the original image size. To use TenPatch in your projects, you must import the library via Gradle. Editing Ten Patch Drawables is integrated in to Skin Composer. See more about [TenPatch here](https://github.com/raeleus/TenPatch).
+TenPatch is an alternative to libGDX's Nine-Patch implementation. It adds the options of tiling and multiple stretch areas. It also eliminates errors when shrinking the drawable to sizes smaller than the original image size. To use TenPatch in your projects, you must import the library via Gradle. Editing Ten Patch Drawables is integrated directly in Skin Composer. As the TenPatch spec is completely exported in JSON, there is no need for additional boiler plate code to make it compatible with your game. It just works. See more about [TenPatch here](https://github.com/raeleus/TenPatch).
 
 # Designing Ten Patch Drawables
 
