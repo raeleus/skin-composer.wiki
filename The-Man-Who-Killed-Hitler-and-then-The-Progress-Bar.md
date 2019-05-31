@@ -51,6 +51,6 @@ There is no simple widget to make a circular progress bar, [so I made my own](ht
 
 ## Ten Patch Progress Bars
 
-Remember how I said to not use nine patches for your knobBefore graphic? Well, [Ten Patch](https://github.com/raeleus/TenPatch) is my answer to the shortcomings of vanilla libGDX. Notice that you can decrease the size of a TenPatchDrawable to 0 without any nasty effects. It even has options to tile if you so choose. It's basically the best solution if you don't mind using a third party library in your project. Notice that Ten Patch is a work-in-progress and the editor has not been added to Skin Composer yet. Keep your eyes peeled...
+Remember how I said to not use nine patches for your knobBefore graphic? Well, [Ten Patch](https://github.com/raeleus/TenPatch) is my answer to the shortcomings of vanilla libGDX. Notice that you can decrease the size of a TenPatchDrawable to 0 without any nasty effects. It even has options to tile if you so choose. It's basically the best solution if you don't mind using a third party library in your project. The editor is integrated into Skin Composer, check out the [instructions here](https://github.com/raeleus/skin-composer/wiki/Ten-Patches).
 
 ![](https://ray3k.files.wordpress.com/2019/05/ezgif.com-crop-4.gif)
