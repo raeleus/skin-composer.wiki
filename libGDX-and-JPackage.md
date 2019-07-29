@@ -51,7 +51,7 @@ task jpackage(type: Exec, dependsOn: dist) {
             '--input', "${buildDir}/libs",
             '--name', project.appName,
             '--main-class', project.mainClassName,
-            '--main-jar', "${project.appName}.jar",
+            '--main-jar', jar.archiveFile.get().asFile.getName(),
             '--runtime-image', "${buildDir}/runtime"
     ]
     
