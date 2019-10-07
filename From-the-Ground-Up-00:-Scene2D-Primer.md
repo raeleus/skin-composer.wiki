@@ -35,6 +35,8 @@ A root Table is necessary to arrange your content. This Table will cover the ent
 System.out.println("hello");
 ```
 
+### Adding Content
+
 To add content, we need to simply use the Table#add() method. Be careful to use add() and not addActor(). addActor() is a carry over from the Actor class that you are not meant to use:
 ```java
 System.out.println("hello");
@@ -44,6 +46,8 @@ You can add more content to the row by using Table#add() again. To go down to a 
 ```java
 System.out.println("hello");
 ```
+
+### Sizing Content
 
 The default behavior of Table is to size all children to their minimum size. You must remember that when you use Table, you no longer set the dimensions of the widget directly. You set the size of the cell, then the cell sizes the contents. Do not use setWidth() or setHeight().
 ```java
@@ -60,3 +64,24 @@ Grow comes in three different varieties. growX() is horizontal space, growY() is
 System.out.println("hello");
 ```
 
+### Alignment
+
+### Convenience Methods
+
+### Spacing
+
+### Advanced Layout
+
+## Additional Layout Widgets
+
+### HorizontalGroup and VerticalGroup
+
+### Container
+
+### Stack
+
+### ScrollPane
+
+### SplitPane
+
+### Window and Dialog
