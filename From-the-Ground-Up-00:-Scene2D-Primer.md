@@ -1,14 +1,43 @@
 # Scene2D Primer
 In this tutorial, we are going to learn the basics of Scene2D, Skin, Drawable, and Table layout.
 
-## Stage and Actor
+## Stage and Actors
 A Stage holds all of the elements of our interface. With the analogy of a play at the theater, we will call these elements Actors. Each Actor takes a position on the stage as X and Y coordinates with position (0,0) being the bottom left corner of the stage. Every Actor has its own width, height, rotation, and other various properties. These properties can be changed during the course of your "play". We can actually implement this most basic usage of Scene2D as the framework for our entire game. However, most developers use Scene2D for UI exclusively. Widgets, like TextButton for example, are built on top of the Actor class. This can result in some confusion as you'll see down the line.
 
-## Drawable
+## Drawables
 Widgets, like Button, Slider, ProgressBar and more, are largely composed of Drawable instances. Drawable is a kind of class that knows how to render itself onto the screen. The most basic of these is the TextureRegionDrawable which is just a static image loaded from a TextureAtlas. You can stretch this image to whatever size you need, but you'll notice that the edges start to get blurry. A better kind of Drawable is the NinePatchDrawable. This preserves the edge details as you manipulate it. There are many variations of Drawable to meet different needs.
 
-## Style and Skin
+## Styles and Skins
 Drawable instances, among other things, are collected and applied to a widget via a Style. Style is a very basic class unique to each widget you use. It is necessary to create a Style before you construct a widget. For instance, a TextButton would require a TextButtonStyle. This can be done programmatically or loaded from file. Skin makes this process much easier as it helps organize all styles and assets related to your UI. Typically, you'll load a Skin from a JSON text file. Sample skins can be found [here](https://ray3k.wordpress.com/artwork/).
 
 ## Stage Example
-The following is an example of a single TextButton added directly to the Stage. This example requires the [Metal UI skin](https://ray3k.wordpress.com/metal-ui-skin-for-libgdx/).
+The following is an example of a single TextButton added directly to the Stage. Ignore the boiler plate code for now. This example requires the [Metal UI skin](https://ray3k.wordpress.com/metal-ui-skin-for-libgdx/):
+```java
+System.out.println("hello");
+```
+
+To reposition it the middle of the screen, you can change the code to the following:
+```java
+System.out.println("hello");
+```
+
+Things get a little hairy when you try position multiple widgets:
+```java
+System.out.println("hello");
+```
+
+## Table Layout
+
+The above example is the wrong way to do UI. Manually setting coordinates gets complicated pretty quickly when you start adding more elements. Thankfully we have Table layout to help us out. Table simplifies spacing and alignment. Think of an Excel spreadsheet with rows and columns. Each item added to this "spreadsheet" is automatically positioned relative to other items.
+
+A root Table is necessary to arrange your content. This Table will cover the entire screen and all widgets will be added to it:
+```java
+System.out.println("hello");
+```
+
+To add content, we need to simply use the Table#add() method. Be careful to use add() and not addActor(). addActor() is a carry over from the Actor class that you are not meant to use:
+```java
+System.out.println("hello");
+```
+
+The default behavior of Table is to center everything and to size it to its minimum size.
