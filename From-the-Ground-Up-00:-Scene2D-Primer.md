@@ -40,4 +40,19 @@ To add content, we need to simply use the Table#add() method. Be careful to use 
 System.out.println("hello");
 ```
 
-The default behavior of Table is to center everything and to size it to its minimum size.
+You can add more content to the row by using Table#add() again. To go down to a new row, use Table#row():
+```java
+System.out.println("hello");
+```
+
+The default behavior of Table is to size all children to their minimum size. You must remember that when you use Table, you no longer set the dimensions of the widget directly. You set the size of the cell, then the cell sizes the contents. Do not use setWidth() or setHeight().
+```java
+System.out.println("hello");
+```
+
+Normally, you wouldn't want to manually set the size of widgets. Instead, you can have the children grow to the available space:
+```java
+System.out.println("hello");
+```
+
+Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both.
