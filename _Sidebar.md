@@ -22,7 +22,7 @@
 
 **Tutorials**  
 [Skin Composer Videos](https://www.youtube.com/playlist?list=PLl-_-0fPSXFfHiRAFpmLCuQup10MUJwcA)  
-[From The Ground Up Series](https://github.com/raeleus/skin-composer/wiki/Creating-User-Interfaces-for-Scene2D.UI-from-the-Ground-Up)
+[From The Ground Up Series](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials)
 
 **Examples**  
 [Ray3K Skins](https://ray3k.wordpress.com/artwork/)
