@@ -50,9 +50,13 @@ The default behavior of Table is to size all children to their minimum size. You
 System.out.println("hello");
 ```
 
-Normally, you wouldn't want to manually set the size of widgets. Instead, you can have the children grow to the available space:
+Normally, you wouldn't want to manually set the size of widgets. That doesn't allow your UI to adapt to different screen sizes. Instead, you can have the children grow to the available space:
 ```java
 System.out.println("hello");
 ```
 
-Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both.
+Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both. Additionally, grow is actually two separate commands: fill and expand. Cell#expand() tells the cell to take up as much available space as possible. If there are more than one cell with expand activated, they will split the space equally. Cell#fill() tells the contents of the cell to fill the entire size of the cell. These methods come in the x/y flavors as well and can be used in any combination:
+```java
+System.out.println("hello");
+```
+
