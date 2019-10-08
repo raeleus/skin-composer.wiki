@@ -80,10 +80,23 @@ The above code does not appear to work. You have to expand the cell first, then 
 System.out.println("hello");
 ```
 
-### Convenience Methods
-
-
 ### Spacing
+
+### Convenience Methods
+Java is already verbose, but having to set the same properties for every cell is too much. Table#defaults() is the answer for this. Any properties applied to the defaults cell is applied to every new cell created. The defaults can then be cleared to return to regular behavior.
+```java
+System.out.println("hello");
+```
+
+An easy technique to copy widget sizes is to use the uniform() method. This is great for making buttons look even without explicitly setting their size or calling grow() on all of them.
+```java
+System.out.println("hello");
+```
+
+Sometimes you don't want to use the exact same size of another cell, but a percentage of it. The Value class can calculate this for you. This can be passed directly to the cell methods where you would normally provide a number.
+```java
+System.out.println("hello");
+```
 
 ### Advanced Layout
 
