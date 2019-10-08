@@ -117,3 +117,6 @@ In fact, you want to use nested tables whenever a group of widgets would impact 
 ```java
 System.out.println("hello");
 ```
+
+## Further Steps
+This tutorial is not a comprehensive guide to Scene2D.UI. The goal was introduce basic layout techniques and enough background to allow you to follow along in the rest of this series. Please continue with the next chapter, From the Ground Up 01.
