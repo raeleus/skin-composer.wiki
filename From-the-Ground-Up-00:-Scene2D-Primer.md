@@ -92,7 +92,7 @@ Things get a little hairy when you try position multiple widgets:
 
 ## Table Layout
 
-The above example is the wrong way to do UI. Manually setting coordinates gets complicated pretty quickly when you start adding more elements. You would also have to reposition every widget manually if the screen size changes. Thankfully we have Table layout to help us out. Table simplifies spacing and alignment. Think of an Excel spreadsheet with rows and columns. Each item added to this "spreadsheet" is automatically positioned relative to other items.
+**The above example is the wrong way to do UI.** Manually setting coordinates gets complicated pretty quickly when you start adding more elements. You would also have to reposition every widget manually if the screen size changes. Thankfully we have Table layout to help us out. Table simplifies spacing and alignment. Think of an Excel spreadsheet with rows and columns. Each item added to this "spreadsheet" is automatically positioned relative to other items.
 
 A root Table is necessary to arrange your content. This Table will cover the entire screen and all widgets will be added to it:
 ```java
@@ -186,17 +186,47 @@ You can add more content to the row by using Table#add() again. To go down to a 
 
 The default behavior of Table is to size all children to their minimum size. You must remember that when you use Table, you no longer set the dimensions of the widget directly. You set the size of the cell, then the cell sizes the contents. Do not use setWidth() or setHeight().
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).width(120);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).width(120);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).width(120);
+...
 ```
 
 Normally, you wouldn't want to manually set the size of widgets. That doesn't allow your UI to adapt to different screen sizes. Instead, you can have the children grow to the available space:
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).growX();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).growX();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).growX();
+...
 ```
 
 Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both. Additionally, grow is actually two separate commands: fill and expand. Cell#expand() tells the cell to take up as much available space as possible. If there are more than one cell with expand activated, they will split the space equally. Cell#fill() tells the contents of the cell to fill the entire size of the cell. These methods come in the x/y flavors as well and can be used in any combination:
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).grow();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).expandX();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).expandX().expandY().fillX().fillY();
+...
 ```
 
 ### Alignment
