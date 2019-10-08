@@ -11,24 +11,88 @@ Widgets, like Button, Slider, ProgressBar and more, are largely composed of Draw
 Drawable instances, among other things, are collected and applied to a widget via a Style. Style is a very basic class unique to each widget you use. It is necessary to create a Style before you construct a widget. For instance, a TextButton would require a TextButtonStyle. This can be done programmatically or loaded from file. Skin makes this process much easier as it helps organize all styles and assets related to your UI. Typically, you'll load a Skin from a JSON text file. Sample skins can be found [here](https://ray3k.wordpress.com/artwork/).
 
 ## Stage Example
-The following is an example of a single TextButton added directly to the Stage. Ignore the boiler plate code for now. This example requires the [Metal UI skin](https://ray3k.wordpress.com/metal-ui-skin-for-libgdx/):
+The following is an example of a single TextButton added directly to the Stage. Ignore the boiler plate code for now. This example requires the [Metal UI skin](https://ray3k.wordpress.com/metal-ui-skin-for-libgdx/). Ensure that it is copied to your assets folder.
 ```java
-System.out.println("hello");
+package com.ray3k.demonstration;
+
+import com.badlogic.gdx.ApplicationAdapter;
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Skin;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
+import com.badlogic.gdx.utils.Align;
+import com.badlogic.gdx.utils.viewport.ScreenViewport;
+
+public class Core extends ApplicationAdapter {
+    private Skin skin;
+    private Stage stage;
+    
+    @Override
+    public void create () {
+        skin = new Skin(Gdx.files.internal("metalui/metal-ui.json"));
+        
+        stage = new Stage(new ScreenViewport());
+        Gdx.input.setInputProcessor(stage);
+    
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        stage.addActor(textButton);
+    }
+    
+    @Override
+    public void render () {
+        Gdx.gl.glClearColor(.9f, .9f, .9f, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        stage.act();
+        stage.draw();
+    }
+    
+    @Override
+    public void resize(int width, int height) {
+        stage.getViewport().update(width, height, true);
+    }
+    
+    @Override
+    public void dispose () {
+        skin.dispose();
+        stage.dispose();
+    }
+}
 ```
 
 To reposition it the middle of the screen, you can change the code to the following:
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        //Put the button in the middle of the screen
+        textButton.setPosition(stage.getWidth() / 2, stage.getHeight() / 2, Align.center);
+        stage.addActor(textButton);
+...
 ```
 
 Things get a little hairy when you try position multiple widgets:
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        textButton.setPosition(stage.getWidth() / 4, stage.getHeight() / 2, Align.center);
+        stage.addActor(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        textButton.setPosition(stage.getWidth() / 4 * 2, stage.getHeight() / 2, Align.center);
+        stage.addActor(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        textButton.setPosition(stage.getWidth() / 4 * 3, stage.getHeight() / 2, Align.center);
+        stage.addActor(textButton);
+...
 ```
 
 ## Table Layout
 
-The above example is the wrong way to do UI. Manually setting coordinates gets complicated pretty quickly when you start adding more elements. Thankfully we have Table layout to help us out. Table simplifies spacing and alignment. Think of an Excel spreadsheet with rows and columns. Each item added to this "spreadsheet" is automatically positioned relative to other items.
+The above example is the wrong way to do UI. Manually setting coordinates gets complicated pretty quickly when you start adding more elements. You would also have to reposition every widget manually if the screen size changes. Thankfully we have Table layout to help us out. Table simplifies spacing and alignment. Think of an Excel spreadsheet with rows and columns. Each item added to this "spreadsheet" is automatically positioned relative to other items.
 
 A root Table is necessary to arrange your content. This Table will cover the entire screen and all widgets will be added to it:
 ```java
