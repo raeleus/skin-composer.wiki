@@ -96,19 +96,90 @@ The above example is the wrong way to do UI. Manually setting coordinates gets c
 
 A root Table is necessary to arrange your content. This Table will cover the entire screen and all widgets will be added to it:
 ```java
-System.out.println("hello");
+package com.ray3k.demonstration;
+
+import com.badlogic.gdx.ApplicationAdapter;
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Skin;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.utils.viewport.ScreenViewport;
+
+public class Core extends ApplicationAdapter {
+    private Skin skin;
+    private Stage stage;
+    
+    @Override
+    public void create () {
+        skin = new Skin(Gdx.files.internal("metalui/metal-ui.json"));
+        
+        stage = new Stage(new ScreenViewport());
+        Gdx.input.setInputProcessor(stage);
+    
+        Table root = new Table();
+        root.setFillParent(true);
+        stage.addActor(root);
+        
+        //Begin layout
+    }
+    
+    @Override
+    public void render () {
+        Gdx.gl.glClearColor(.9f, .9f, .9f, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        stage.act();
+        stage.draw();
+    }
+    
+    @Override
+    public void resize(int width, int height) {
+        stage.getViewport().update(width, height, true);
+    }
+    
+    @Override
+    public void dispose () {
+        skin.dispose();
+        stage.dispose();
+    }
+}
 ```
 
 ### Adding Content
 
 To add content, we need to simply use the Table#add() method. Be careful to use add() and not addActor(). addActor() is a carry over from the Actor class that you are not meant to use:
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+...
 ```
 
 You can add more content to the row by using Table#add() again. To go down to a new row, use Table#row():
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+        
+        //start the next row.
+        root.row();
+        textButton = new TextButton("Goodbye", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Goodbye", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Goodbye", skin);
+        root.add(textButton);
+...
 ```
 
 ### Sizing Content
