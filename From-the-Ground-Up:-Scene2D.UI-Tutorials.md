@@ -5,8 +5,10 @@ So you want to make slick menus for your games right? Customized HUD widgets? Le
 Learn the basics of Scene2D and Table layout.
 
 ## 01 Buttons
+Button, ImageButton, TextButton, ImageTextButton
 
 ## 02 Checkboxes and Radio Buttons
+Design checkboxes, radio buttons. Implement these in selectable groups. 
 
 ## 03 Labels and TextTooltips
 
