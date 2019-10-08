@@ -81,6 +81,10 @@ System.out.println("hello");
 ```
 
 ### Spacing
+The confusing thing with Table is that there are two ways to specify spacing between cells. You can use pad() or space(). The difference is that padding adds up. If you pad two buttons by 10, the total distance between the two is 20. If you set space to 10 for both of them, the total distance is 10. In addition to that, you can pad or space a specific edge of the cell.
+```java
+System.out.println("hello");
+```
 
 ### Convenience Methods
 Java is already verbose, but having to set the same properties for every cell is too much. Table#defaults() is the answer for this. Any properties applied to the defaults cell is applied to every new cell created. The defaults can then be cleared to return to regular behavior.
@@ -99,17 +103,17 @@ System.out.println("hello");
 ```
 
 ### Advanced Layout
+So far this tutorial has covered very simple layouts and that is typically recommended for regular menus. However, you may want to explore more complex layouts for HUD's or utilities. You might want to have a title span over two columns of buttons for example. This can be achieved with Cell#colspan().
+```java
+System.out.println("hello");
+```
 
-## Additional Layout Widgets
+What if you wanted a cell to span multiple rows? Unfortunately, this is not a feature of table. You'll want to use nested tables to achieve that effect.
+```java
+System.out.println("hello");
+```
 
-### HorizontalGroup and VerticalGroup
-
-### Container
-
-### Stack
-
-### ScrollPane
-
-### SplitPane
-
-### Window and Dialog
+In fact, you want to use nested tables whenever a group of widgets would impact the flow of other widgets in the Table.
+```java
+System.out.println("hello");
+```
