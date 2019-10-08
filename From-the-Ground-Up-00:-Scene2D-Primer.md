@@ -285,3 +285,11 @@ System.out.println("hello");
 
 ## Further Steps
 This tutorial is not a comprehensive guide to Scene2D.UI. The goal was introduce basic layout techniques and enough background to allow you to follow along in the rest of this series. Please continue with the next chapter, From the Ground Up 01.
+
+### Practice
+Experimentation is critical when learning Scene2D.UI. Try to make the following layout on your own using what you've learned from the lesson.
+
+### Sample Code
+See a complete sample project covering the subjects of this lesson on GitHub.
+
+### Read the official libGDX wiki on Table layout.
