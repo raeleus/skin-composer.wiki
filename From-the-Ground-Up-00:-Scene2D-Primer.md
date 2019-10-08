@@ -65,8 +65,23 @@ System.out.println("hello");
 ```
 
 ### Alignment
+Table automatically aligns all children to the center of the cell. If you want to change the alignment, use the top(), left(), bottom(), or right() methods.
+```java
+System.out.println("hello");
+```
+
+This makes sense when you have multiple cells with content of varying sizes. What if you have a single cell that you want to align to the left?
+```java
+System.out.println("hello");
+```
+
+The above code does not appear to work. You have to expand the cell first, then you can align as you see fit:
+```java
+System.out.println("hello");
+```
 
 ### Convenience Methods
+
 
 ### Spacing
 
