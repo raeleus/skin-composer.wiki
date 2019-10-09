@@ -232,32 +232,116 @@ Grow comes in three different varieties. growX() is horizontal space, growY() is
 ### Alignment
 Table automatically aligns all children to the center of the cell. If you want to change the alignment, use the top(), left(), bottom(), or right() methods.
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello there pardner!", skin);
+        root.add(textButton).top();
+    
+        textButton = new TextButton("Hello\nmy good friend\nfrom soccer practice\nwho is nice", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello my neighbor", skin);
+        root.add(textButton).bottom();
+        
+        root.row();
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).right();
+        
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).left();
+    
+        root.row();
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).left();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).right();
+...
 ```
 
 This makes sense when you have multiple cells with content of varying sizes. What if you have a single cell that you want to align to the left?
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).left();
+...
 ```
 
 The above code does not appear to work. You have to expand the cell first, then you can align as you see fit:
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).expandX().left();
+...
 ```
 
 ### Spacing
-The confusing thing with Table is that there are two ways to specify spacing between cells. You can use pad() or space(). The difference is that padding adds up. If you pad two buttons by 10, the total distance between the two is 20. If you set space to 10 for both of them, the total distance is 10. In addition to that, you can pad or space a specific edge of the cell.
+The confusing thing with Table is that there are two ways to specify spacing between cells. You can use pad() or space(). The difference is that padding adds up. If you pad two buttons by 10, the total distance between the two is 20. If you set space to 10 for both of them, the total distance is 10. In addition to that, you can pad or space a specific edge of the cell: padLeft(), padRight(), padTop(), padBottom(), spaceLeft(), spaceRight(), spaceTop(), spaceBottom().
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).space(10);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).space(10);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).space(10);
+...
+```
+
+```java
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).pad(10);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).pad(10);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).pad(10);
+...
 ```
 
 ### Convenience Methods
 Java is already verbose, but having to set the same properties for every cell is too much. Table#defaults() is the answer for this. Any properties applied to the defaults cell is applied to every new cell created. The defaults can then be cleared to return to regular behavior.
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        root.defaults().grow();
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+        
+        root.row();
+        root.defaults().reset();
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+...
 ```
 
-An easy technique to copy widget sizes is to use the uniform() method. This is great for making buttons look even without explicitly setting their size or calling grow() on all of them.
+An easy technique to copy widget sizes is to use the uniform() method. This is great for making buttons look even without explicitly setting their size or calling grow() on all of them. You can even do this with an empty cell to keep spacing even.
 ```java
 System.out.println("hello");
 ```
