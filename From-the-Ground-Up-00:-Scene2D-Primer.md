@@ -60,6 +60,7 @@ public class Core extends ApplicationAdapter {
     }
 }
 ```
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-01.png)
 
 To reposition it the middle of the screen, you can change the code to the following:
 ```java
@@ -89,6 +90,7 @@ Things get a little hairy when you try position multiple widgets:
         stage.addActor(textButton);
 ...
 ```
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-02.png)
 
 ## Table Layout
 
@@ -144,6 +146,7 @@ public class Core extends ApplicationAdapter {
     }
 }
 ```
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-03.png)
 
 ### Adding Content
 
