@@ -240,6 +240,8 @@ Grow comes in three different varieties. growX() is horizontal space, growY() is
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-08.png)
+
 ### Alignment
 Table automatically aligns all children to the center of the cell. If you want to change the alignment, use the top(), left(), bottom(), or right() methods.
 ```java
@@ -276,6 +278,8 @@ Table automatically aligns all children to the center of the cell. If you want t
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-09.png)
+
 This makes sense when you have multiple cells with content of varying sizes. What if you have a single cell that you want to align to the left?
 ```java
 ...
@@ -285,6 +289,8 @@ This makes sense when you have multiple cells with content of varying sizes. Wha
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-10.png)
+
 The above code does not appear to work. You have to expand the cell first, then you can align as you see fit:
 ```java
 ...
@@ -293,6 +299,8 @@ The above code does not appear to work. You have to expand the cell first, then 
         root.add(textButton).expandX().left();
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-11.png)
 
 ### Spacing
 The confusing thing with Table is that there are two ways to specify spacing between cells. You can use pad() or space(). The difference is that padding adds up. If you pad two buttons by 10, the total distance between the two is 20. If you set space to 10 for both of them, the total distance is 10. In addition to that, you can pad or space a specific edge of the cell: padLeft(), padRight(), padTop(), padBottom(), spaceLeft(), spaceRight(), spaceTop(), spaceBottom().
@@ -309,6 +317,8 @@ The confusing thing with Table is that there are two ways to specify spacing bet
         root.add(textButton).space(10);
 ...
 ```
+
+
 
 ```java
 ...
@@ -334,6 +344,8 @@ If you just want padding around your table, there is a simple method for that.
         root.add(textButton).grow();
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-15.png)
 
 ### Convenience Methods
 Java is already verbose, but having to set the same properties for every cell is too much. Table#defaults() is the answer for this. Any properties applied to the defaults cell is applied to every new cell created. The defaults can then be cleared to return to regular behavior.
@@ -363,6 +375,8 @@ Java is already verbose, but having to set the same properties for every cell is
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-12.png)
+
 An easy technique to copy widget sizes is to use the uniform() method. This is great for making buttons look even without explicitly setting their size or calling grow() on all of them. You can even do this with an empty cell to keep spacing even.
 ```java
 ...
@@ -377,6 +391,8 @@ An easy technique to copy widget sizes is to use the uniform() method. This is g
         root.add(textButton).uniform().fill();
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-16.png)
 
 Sometimes you don't want to use the exact same size of another cell, but a percentage of it. The Value class can calculate this for you. This can be passed directly to the cell methods where you would normally provide a number.
 ```java
