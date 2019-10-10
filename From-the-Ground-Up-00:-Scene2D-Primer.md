@@ -225,7 +225,24 @@ Normally, you wouldn't want to manually set the size of widgets. That doesn't al
 
 ![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-07.png)
 
-Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both. Additionally, grow is actually two separate commands: fill and expand. Cell#expand() tells the cell to take up as much available space as possible. If there are more than one cell with expand activated, they will split the space equally. Cell#fill() tells the contents of the cell to fill the entire size of the cell. These methods come in the x/y flavors as well and can be used in any combination:
+Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both. Additionally, grow is actually two separate commands: fill and expand. Cell#expand() tells the cell to take up as much available space as possible. If you want to just evenly space the buttons across the screen, you can do the following:
+```java
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).expand();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).expand();
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).expand();
+...
+```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-23.png)
+
+If there are more than one cell with expand activated, they will split the space equally. Cell#fill() tells the contents of the cell to fill the entire size of the cell. These methods come in the x/y flavors as well and can be used in any combination:
 ```java
 ...
         //Begin layout
