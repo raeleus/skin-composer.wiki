@@ -393,17 +393,83 @@ I dislike having a ton of variables to manage. You can name a widget with a Stri
 ### Advanced Layout
 So far this tutorial has covered very simple layouts and that is typically recommended for regular menus. However, you may want to explore more complex layouts for HUD's or utilities. You might want to have a title span over two columns of buttons for example. This can be achieved with Cell#colspan().
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).colspan(2).fill();
+        
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+        
+        root.row();
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+...
 ```
 
 What if you wanted a cell to span multiple rows? Unfortunately, this is not a feature of table. You'll want to use nested tables to achieve that effect.
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).fill();
+        
+        Table table = new Table();
+        root.add(table);
+        
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+        
+        table.row();
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+...
 ```
 
 In fact, you want to use nested tables whenever a group of widgets would impact the flow of other widgets in the Table.
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        root.defaults().space(10).fillX();
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+        
+        root.row();
+        Table table = new Table();
+        root.add(table).colspan(2);
+        
+        table.defaults().space(10);
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        table.add(textButton);
+        
+        root.row();
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+...
 ```
 
 ## Further Steps
