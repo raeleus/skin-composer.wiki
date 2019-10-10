@@ -7,6 +7,8 @@ A Stage holds all of the elements of our interface. With the analogy of a play a
 ## Drawables
 Widgets, like Button, Slider, ProgressBar and more, are largely composed of Drawable instances. Drawable is a kind of class that knows how to render itself onto the screen. The most basic of these is the TextureRegionDrawable which is just a static image loaded from a TextureAtlas. You can stretch this image to whatever size you need, but you'll notice that the edges start to get blurry. A better kind of Drawable is the NinePatchDrawable. This preserves the edge details as you manipulate it. There are many variations of Drawable to meet different needs.
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-24.png)
+
 ## Styles and Skins
 Drawable instances, among other things, are collected and applied to a widget via a Style. Style is a very basic class unique to each widget you use. It is necessary to create a Style before you construct a widget. For instance, a TextButton would require a TextButtonStyle. This can be done programmatically or loaded from file. Skin makes this process much easier as it helps organize all styles and assets related to your UI. Typically, you'll load a Skin from a JSON text file. Sample skins can be found [here](https://ray3k.wordpress.com/artwork/).
 
