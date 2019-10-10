@@ -11,7 +11,7 @@ Button, ImageButton, TextButton, ImageTextButton
 Design checkboxes, radio buttons. Implement these in selectable groups. 
 
 ## 03 Labels and TextTooltips
-Labels, titles, backgrounds, and tooltips. 
+Labels, titles, backgrounds, and tooltips, TypingLabel. 
 
 ## 04 TextField and TextArea
 TextFields, passwords, and TextAreas.
@@ -32,9 +32,15 @@ Progress Bars, Health Bars Sliders, Mana Orbs, and other variations.
 SplitPanes, HorizontalGroup,  VerticalGroup, and dynamically sized content. 
 
 ## 10 Images and Touchpad
+Title images, separating lines, pictures, touchpads. 
 
 ## 11 Window and Dialog
+Windows, dialogs, confirmation windows, UI organization strategies.
 
 ## 12 Advanced Layout
+Containers, stacks, horizontal groups, vertical groups. 
 
 ## 13 Custom Widgets
+External libraries, creating your own widgets. 
+
+## 14 Skin JSON
