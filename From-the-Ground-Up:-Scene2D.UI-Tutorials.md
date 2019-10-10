@@ -11,18 +11,25 @@ Button, ImageButton, TextButton, ImageTextButton
 Design checkboxes, radio buttons. Implement these in selectable groups. 
 
 ## 03 Labels and TextTooltips
+Labels, titles, backgrounds, and tooltips. 
 
 ## 04 TextField and TextArea
+TextFields, passwords, and TextAreas.
 
 ## 05 Tree and List
+Trees, directory file structures, basic selectable lists. 
 
 ## 06 ScrollPane
+Scrollpane and using scrollpanes in conjunction with labels. 
 
 ## 07 SelectBox
+SelectBoxes and Lists for SelectBox. 
 
 ## 08 Progress Bar and Slider
+Progress Bars, Health Bars Sliders, Mana Orbs, and other variations. 
 
-## 09 SplitPane
+## 09 SplitPane, HorizontalGroup, and VerticalGroup
+SplitPanes, HorizontalGroup,  VerticalGroup, and dynamically sized content. 
 
 ## 10 Images and Touchpad
 
