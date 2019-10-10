@@ -159,6 +159,8 @@ To add content, we need to simply use the Table#add() method. Be careful to use 
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-04.png)
+
 You can add more content to the row by using Table#add() again. To go down to a new row, use Table#row():
 ```java
 ...
@@ -185,6 +187,8 @@ You can add more content to the row by using Table#add() again. To go down to a 
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-05.png)
+
 ### Sizing Content
 
 The default behavior of Table is to size all children to their minimum size. You must remember that when you use Table, you no longer set the dimensions of the widget directly. You set the size of the cell, then the cell sizes the contents. Do not use setWidth() or setHeight().
@@ -202,6 +206,8 @@ The default behavior of Table is to size all children to their minimum size. You
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-06.png)
+
 Normally, you wouldn't want to manually set the size of widgets. That doesn't allow your UI to adapt to different screen sizes. Instead, you can have the children grow to the available space:
 ```java
 ...
@@ -216,6 +222,8 @@ Normally, you wouldn't want to manually set the size of widgets. That doesn't al
         root.add(textButton).growX();
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-07.png)
 
 Grow comes in three different varieties. growX() is horizontal space, growY() is vertical space, and grow() is both. Additionally, grow is actually two separate commands: fill and expand. Cell#expand() tells the cell to take up as much available space as possible. If there are more than one cell with expand activated, they will split the space equally. Cell#fill() tells the contents of the cell to fill the entire size of the cell. These methods come in the x/y flavors as well and can be used in any combination:
 ```java
