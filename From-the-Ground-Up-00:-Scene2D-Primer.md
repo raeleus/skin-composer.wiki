@@ -318,7 +318,7 @@ The confusing thing with Table is that there are two ways to specify spacing bet
 ...
 ```
 
-
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-12.png)
 
 ```java
 ...
@@ -333,6 +333,8 @@ The confusing thing with Table is that there are two ways to specify spacing bet
         root.add(textButton).pad(10);
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-13.png)
 
 If you just want padding around your table, there is a simple method for that.
 
@@ -375,7 +377,7 @@ Java is already verbose, but having to set the same properties for every cell is
 ...
 ```
 
-![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-12.png)
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-14.png)
 
 An easy technique to copy widget sizes is to use the uniform() method. This is great for making buttons look even without explicitly setting their size or calling grow() on all of them. You can even do this with an empty cell to keep spacing even.
 ```java
@@ -409,6 +411,8 @@ Sometimes you don't want to use the exact same size of another cell, but a perce
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-17.png)
+
 I dislike having a ton of variables to manage. You can name a widget with a String value instead. This is helpful when working across multiple classes.
 ```java
 ...
@@ -427,6 +431,8 @@ I dislike having a ton of variables to manage. You can name a widget with a Stri
         textButton.setText("I changed the text of the first button.");
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-18.png)
 
 ### Advanced Layout
 So far this tutorial has covered very simple layouts and that is typically recommended for regular menus. However, you may want to explore more complex layouts for HUD's or utilities. You might want to have a title span over two columns of buttons for example. This can be achieved with Cell#colspan().
@@ -450,6 +456,8 @@ So far this tutorial has covered very simple layouts and that is typically recom
         root.add(textButton);
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-19.png)
 
 What if you wanted a cell to span multiple rows? Unfortunately, this is not a feature of table. You'll want to use nested tables to achieve that effect.
 ```java
@@ -475,6 +483,8 @@ What if you wanted a cell to span multiple rows? Unfortunately, this is not a fe
         table.add(textButton);
 ...
 ```
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-20.png)
 
 In fact, you want to use nested tables whenever a group of widgets would impact the flow of other widgets in the Table.
 ```java
@@ -510,10 +520,14 @@ In fact, you want to use nested tables whenever a group of widgets would impact 
 ...
 ```
 
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-21.png)
+
 ## Further Steps
-This tutorial is not a comprehensive guide to Scene2D.UI. The goal was introduce basic layout techniques and enough background to allow you to follow along in the rest of this series. Please continue with the next chapter, From the Ground Up 01.
+This tutorial is not a comprehensive guide to Scene2D.UI. The goal was introduce basic layout techniques and enough background to allow you to follow along in the rest of this series. Please continue with the next chapter, From the Ground Up 01 (COMING SOON).
 
 ### Practice
 Experimentation is critical when learning Scene2D.UI. Try to make the following layout on your own using what you've learned from the lesson.
+
+![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-22.png)
 
 ### [Read the official libGDX wiki on Table layout](https://github.com/libgdx/libgdx/wiki/Table)
