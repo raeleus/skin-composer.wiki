@@ -343,12 +343,51 @@ Java is already verbose, but having to set the same properties for every cell is
 
 An easy technique to copy widget sizes is to use the uniform() method. This is great for making buttons look even without explicitly setting their size or calling grow() on all of them. You can even do this with an empty cell to keep spacing even.
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton textButton = new TextButton("A very long button! Indeed!", skin);
+        root.add(textButton).uniform().fill();
+        
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).uniform().fill();
+...
 ```
 
 Sometimes you don't want to use the exact same size of another cell, but a percentage of it. The Value class can calculate this for you. This can be passed directly to the cell methods where you would normally provide a number.
 ```java
-System.out.println("hello");
+...
+        //Begin layout
+        TextButton bigButton = new TextButton("Hello\nGood day\nTop of the morning\nGreetings\nHola\nSalutations", skin);
+        root.add(bigButton);
+        
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton).height(Value.percentHeight(.5f, bigButton));
+...
+```
+
+I dislike having a ton of variables to manage. You can name a widget with a String value instead. This is helpful when working across multiple classes.
+```java
+...
+        //Begin layout
+        TextButton textButton = new TextButton("Hello", skin);
+        textButton.setName("firstButton");
+        root.add(textButton);
+        
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+    
+        textButton = new TextButton("Hello", skin);
+        root.add(textButton);
+        
+        textButton = stage.getRoot().findActor("firstButton");
+        textButton.setText("I changed the text of the first button.");
+...
 ```
 
 ### Advanced Layout
