@@ -313,6 +313,17 @@ The confusing thing with Table is that there are two ways to specify spacing bet
 ...
 ```
 
+If you just want padding around your table, there is a simple method for that.
+
+```java
+...
+        //Begin layout
+        root.pad(50);
+        TextButton textButton = new TextButton("Hello", skin);
+        root.add(textButton).grow();
+...
+```
+
 ### Convenience Methods
 Java is already verbose, but having to set the same properties for every cell is too much. Table#defaults() is the answer for this. Any properties applied to the defaults cell is applied to every new cell created. The defaults can then be cleared to return to regular behavior.
 ```java
@@ -478,7 +489,4 @@ This tutorial is not a comprehensive guide to Scene2D.UI. The goal was introduce
 ### Practice
 Experimentation is critical when learning Scene2D.UI. Try to make the following layout on your own using what you've learned from the lesson.
 
-### Sample Code
-See a complete sample project covering the subjects of this lesson on GitHub.
-
-### Read the official libGDX wiki on Table layout.
+### [Read the official libGDX wiki on Table layout](https://github.com/libgdx/libgdx/wiki/Table)
