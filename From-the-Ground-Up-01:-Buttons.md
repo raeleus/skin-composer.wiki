@@ -43,13 +43,11 @@ A full example is available with the [Shadow Walker UI](https://github.com/raele
 Because Button has no text or content, it's typically used as a kind of icon button. Use common symbols to represent functions like "mute audio" or "close the window". These don't necessarily need to scale, so regular TextureRegionDrawables are fine for this use.
 
 ## ChangeListener
-In order for a button to actually do something when you press it, you need to use a ChangeListener. ChangeListener is a common type of listener used throughout Scene2D.UI that is triggered when a widget is interacted with. Do not use a ClickListener for this purpose unless you like making puppies cry.
+In order for a button to actually do something when you press it, you need to use a ChangeListener. ChangeListener is a common type of listener used throughout Scene2D.UI that is triggered when a widget is interacted with. Do not use a ClickListener for this purpose unless you like making puppies cry. ClickListener does not respect the disabled state of buttons.
 
 ```java
 System.out.println("hello");
 ```
-
-The button prints the message when it is clicked or tapped on directly. If a click is initiated on the button, but released elsewhere, it is not activated. The same goes for the reverse: if a user drags their finger on mobile and releases it over the button, for example, it does not print the message.
 
 ## Button is a Table
 An underrepresented feature of Button is the fact that every Button is a Table. By extending Table, Button allows you to add anything you want in it. This gives you some flexibility in your design if you're making a kind of custom widget. These can be labels or images, for instance. Although it is recommended to use the TextButton and ImageButton classes that already add this functionality for you.
@@ -59,6 +57,8 @@ System.out.println("hello");
 ```
 
 # TextButton
+TextButtons are composed of a basic button and a Label. Color is used to change the appearance of the text as the button is hovered over or pressed. Create a basic font that is primarily white and set that as your "font" value. Change "fontColor" to tint the font to its normal color. "downFontColor" is the color when the button is pressed. "overFontColor" is the color when the button is hovered over. You can even set checked color variants. I usually set "disabledFontColor" to a grey or slightly transparent color.
+
 ## TextButtonStyle
 ### Pseudo 3D Appearance
 ### Fonts
