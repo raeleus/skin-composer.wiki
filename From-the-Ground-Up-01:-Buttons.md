@@ -24,6 +24,10 @@ The human brain is easily fooled by UI elements. Even though monitors only displ
 
 Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme your are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.
 
+Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)
+
+Animating a button is possible with the [TenPatchDrawable](https://github.com/raeleus/skin-composer/wiki/Ten-Patches) class. Although animation takes added finesse, it really takes your UI to another level.
+
 ### Focused
 From libGDX version 1.9.9, a new feature is the "focused" state. With some added logic, you can make your buttons react to keyboard or controller input instead of just the mouse.
 
@@ -35,7 +39,9 @@ if (Gdx.input.isKeyJustPressed(Input.Keys.TAB)) {
 
 A full example is available with the [Shadow Walker UI](https://github.com/raeleus/Shadow-Walker-UI) skin.
 
-## Icon Button
+### Icon Button
+Because Button has no text or content, it's typically used as a kind of icon button. Use common symbols to represent functions like "mute audio" or "close the window". These don't necessarily need to scale, so regular TextureRegionDrawables are fine for this use.
+
 ## Button is a Table
 ## ChangeListener
 # TextButton
