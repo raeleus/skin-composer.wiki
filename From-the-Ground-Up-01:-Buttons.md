@@ -15,13 +15,26 @@ The "disabled" state isn't always supported, especially if you don't plan on dis
 "pressedOffsetX" and the like will appear to not do anything. This actually affects the contents of the button, which is more important for other kinds of buttons.
 
 ### Toggle Button
-A normal button does not have any value for "checked" or "checkedOver". If you want the button to stay depressed after it's clicked on, you usually set the "checked" state to the same drawable as your "pressed" state. For extra flair, you can have a "checkedOver" state which is just a slight variation.
+A normal button does not have any value for "checked" or "checkedOver". If you want the button to stay depressed after it's clicked on, you usually set the "checked" state to the same drawable as your "pressed" state.
+
+For extra flair, you can have a "checkedOver" state which is just a slight variation.
 
 ### Making the Button Attractive
+The human brain is easily fooled by UI elements. Even though monitors only display two dimensions, we have trained ourselves to see buttons as having "depth" whenever they have a drop shadow. This signals to the user that this element should be clicked on. Often times this is further conveyed with an imaginary light source from above, causing a kind of highlight or gradient. Making the button actually move through the pseudo-3D space sells the effect even more.
 
+Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme your are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.
 
 ### Focused
-### Disabled
+From libGDX version 1.9.9, a new feature is the "focused" state. With some added logic, you can make your buttons react to keyboard or controller input instead of just the mouse.
+
+```java
+if (Gdx.input.isKeyJustPressed(Input.Keys.TAB)) {
+     stage.setKeyboardFocus(theNextButtonToBeHighlighted);
+}
+```
+
+A full example is available with the [Shadow Walker UI](https://github.com/raeleus/Shadow-Walker-UI) skin.
+
 ## Icon Button
 ## Button is a Table
 ## ChangeListener
