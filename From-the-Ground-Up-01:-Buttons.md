@@ -26,7 +26,7 @@ Round corners are a sophisticated kind of polish. They are more friendly to user
 
 Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)
 
-Animating a button is possible with the [TenPatchDrawable](https://github.com/raeleus/skin-composer/wiki/Ten-Patches) class. Although animation takes added finesse, it really takes your UI to another level.
+Animating a button is possible with the [TenPatchDrawable](https://github.com/raeleus/skin-composer/wiki/Ten-Patches) class. Although animation takes added finesse, it really takes your UI to another level. See the [Shimmer UI example](https://ray3k.wordpress.com/shimmer-ui-skin-for-scene2d-ui/)
 
 ### Focused
 From libGDX version 1.9.9, a new feature is the "focused" state. With some added logic, you can make your buttons react to keyboard or controller input instead of just the mouse.
@@ -42,8 +42,22 @@ A full example is available with the [Shadow Walker UI](https://github.com/raele
 ### Icon Button
 Because Button has no text or content, it's typically used as a kind of icon button. Use common symbols to represent functions like "mute audio" or "close the window". These don't necessarily need to scale, so regular TextureRegionDrawables are fine for this use.
 
-## Button is a Table
 ## ChangeListener
+In order for a button to actually do something when you press it, you need to use a ChangeListener. ChangeListener is a common type of listener used throughout Scene2D.UI that is triggered when a widget is interacted with. Do not use a ClickListener for this purpose unless you like making puppies cry.
+
+```java
+System.out.println("hello");
+```
+
+The button prints the message when it is clicked or tapped on directly. If a click is initiated on the button, but released elsewhere, it is not activated. The same goes for the reverse: if a user drags their finger on mobile and releases it over the button, for example, it does not print the message.
+
+## Button is a Table
+An underrepresented feature of Button is the fact that every Button is a Table. By extending Table, Button allows you to add anything you want in it. This gives you some flexibility in your design if you're making a kind of custom widget. These can be labels or images, for instance. Although it is recommended to use the TextButton and ImageButton classes that already add this functionality for you.
+
+```java
+System.out.println("hello");
+```
+
 # TextButton
 ## TextButtonStyle
 ### Pseudo 3D Appearance
