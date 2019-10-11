@@ -44,3 +44,4 @@ Containers, stacks, horizontal groups, vertical groups.
 External libraries, creating your own widgets. 
 
 ## 14 Skin JSON
+Exploring Skin JSON's and tricks/techniques with the libGDX skin loader
