@@ -31,17 +31,20 @@ Progress Bars, Health Bars Sliders, Mana Orbs, and other variations.
 ## 09 - SplitPane, HorizontalGroup, and VerticalGroup
 SplitPanes, HorizontalGroup,  VerticalGroup, and dynamically sized content. 
 
-## 10 - Images and Touchpad
-Title images, separating lines, pictures, touchpads. 
+## 10 - Images
+Title images, separating lines, backgrounds, pictures. 
 
-## 11 - Window and Dialog
+## 11 - Touchpads
+Touchpads and alternative inputs.
+
+## 12 - Window and Dialog
 Windows, dialogs, confirmation windows, UI organization strategies.
 
-## 12 - Advanced Layout
+## 13 - Advanced Layout
 Containers, stacks, horizontal groups, vertical groups. 
 
-## 13 - Custom Widgets
+## 14 - Custom Widgets
 External libraries, creating your own widgets. 
 
-## 14 - Skin JSON
+## 15 - Skin JSON
 Exploring Skin JSON's and tricks/techniques with the libGDX skin loader
