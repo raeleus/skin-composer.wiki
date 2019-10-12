@@ -19,6 +19,8 @@ A normal button does not have any value for "checked" or "checkedOver". If you w
 
 For extra flair, you can have a "checkedOver" state which is just a slight variation.
 
+You can use this technique to make a switch button that shifts from yes to no, or on to off.
+
 ### Making the Button Attractive
 The human brain is easily fooled by UI elements. Even though monitors only display two dimensions, we have trained ourselves to see buttons as having "depth" whenever they have a drop shadow. This signals to the user that this element should be clicked on. Often times this is further conveyed with an imaginary light source from above, causing a kind of highlight or gradient. Making the button actually move through the pseudo-3D space sells the effect even more.
 
@@ -68,5 +70,3 @@ You can use the same techniques you learned above regarding ButtonStyle for the 
 ImageButton is just like a Button, but it has an image inside. You can use these as a kind of icon button if you want. The advantage is that you can set the style to automatically change the image's appearance along with a background. Don't confuse the fields for the background ("up", "down", "over", etc.) for the image fields ("imageUp", "imageDown", "imageOver", etc.)
 
 ImageTextButton combines the features of the TextButton and ImageButton. I often overlook this class because I would prefer to have more control over the layout of the images and text. See the articles on Image and Label.
-
-### Switch Button
