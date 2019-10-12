@@ -7,7 +7,7 @@ Learn the basics of Scene2D and Table layout.
 ## [01 - Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-01:-Buttons)
 Button, ImageButton, TextButton, ImageTextButton
 
-##[ 02 - Checkboxes and Radio Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons)
+## [02 - Checkboxes and Radio Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons)
 Design checkboxes, radio buttons. Implement these in selectable groups. 
 
 ## 03 - Labels and TextTooltips
