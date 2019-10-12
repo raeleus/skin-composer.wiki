@@ -73,4 +73,4 @@ ImageTextButton combines the features of the TextButton and ImageButton. I often
 
 # Further Steps
 
-Watch the video on creating buttons and try designing your own TextButtonStyles. The next tutorial covers checkboxes and radio buttons: From the Ground Up 02.
+Watch the video on creating buttons and try designing your own TextButtonStyles. The next tutorial covers checkboxes and radio buttons: [From the Ground Up 02](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons).
