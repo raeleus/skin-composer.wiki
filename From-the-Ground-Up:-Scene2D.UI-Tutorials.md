@@ -10,7 +10,7 @@ Button, ImageButton, TextButton, ImageTextButton
 ## [02 - Checkboxes and Radio Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons)
 Design checkboxes, radio buttons. Implement these in selectable groups. 
 
-## 03 - Labels and TextTooltips
+## 03 - [Labels and TextTooltips](https://github.com/raeleus/skin-composer/wiki/Labels-and-TextTooltips)
 Labels, titles, backgrounds, tooltips, and TypingLabel.
 
 ## 04 - TextField and TextArea
