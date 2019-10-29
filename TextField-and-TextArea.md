@@ -10,4 +10,4 @@ TextFieldStyle can be applied to both TextField and TextArea.
 
 ## TextArea
 
-# Overriding Tab Traversal
+## Overriding Tab Traversal
