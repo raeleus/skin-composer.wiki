@@ -10,41 +10,41 @@ Button, ImageButton, TextButton, ImageTextButton
 ## [02 - Checkboxes and Radio Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons)
 Design checkboxes, radio buttons. Implement these in selectable groups. 
 
-## 03 - [Labels and TextTooltips](https://github.com/raeleus/skin-composer/wiki/Labels-and-TextTooltips)
+## [03 - Labels and TextTooltips](https://github.com/raeleus/skin-composer/wiki/Labels-and-TextTooltips)
 Labels, titles, backgrounds, tooltips, and TypingLabel.
 
-## 04 - TextField and TextArea
+## [04 - TextField and TextArea](https://github.com/raeleus/skin-composer/wiki/TextField-and-TextArea)
 TextFields, passwords, and TextAreas.
 
-## 05 - Tree and List
+## [05 - Tree and List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List)
 Trees, directory file structures, basic selectable lists. 
 
-## 06 - ScrollPane
+## [06 - ScrollPane](https://github.com/raeleus/skin-composer/wiki/ScrollPane)
 Scrollpane and using scrollpanes in conjunction with labels. 
 
-## 07 - SelectBox
+## [07 - SelectBox](https://github.com/raeleus/skin-composer/wiki/SelectBox)
 SelectBoxes and Lists for SelectBox. 
 
-## 08 - Progress Bar and Slider
+## [08 - Progress Bar and Slider](https://github.com/raeleus/skin-composer/wiki/ProgressBar-and-Slider)
 Progress Bars, Health Bars Sliders, Mana Orbs, and other variations. 
 
-## 09 - SplitPane, HorizontalGroup, and VerticalGroup
+## [09 - SplitPane, HorizontalGroup, and VerticalGroup](https://github.com/raeleus/skin-composer/wiki/SplitPane-HorizontalGroup-and-VerticalGroup)
 SplitPanes, HorizontalGroup,  VerticalGroup, and dynamically sized content. 
 
-## 10 - Images
+## [10 - Images](https://github.com/raeleus/skin-composer/wiki/Images)
 Title images, separating lines, backgrounds, pictures. 
 
-## 11 - Touchpads
+## [11 - Touchpads](https://github.com/raeleus/skin-composer/wiki/Touchpads)
 Touchpads and alternative inputs.
 
-## 12 - Window and Dialog
+## [12 - Window and Dialog](https://github.com/raeleus/skin-composer/wiki/Window-and-Dialog)
 Windows, dialogs, confirmation windows, UI organization strategies.
 
-## 13 - Advanced Layout
+## [13 - Advanced Layout](https://github.com/raeleus/skin-composer/wiki/Advanced-Layout)
 Containers, stacks, horizontal groups, vertical groups. 
 
-## 14 - Custom Widgets
+## [14 - Custom Widgets](https://github.com/raeleus/skin-composer/wiki/Custom-Widgets)
 External libraries, creating your own widgets. 
 
-## 15 - Skin JSON
+## [15 - Skin JSON](https://github.com/raeleus/skin-composer/wiki/Skin-JSON)
 Exploring Skin JSON's and tricks/techniques with the libGDX skin loader
