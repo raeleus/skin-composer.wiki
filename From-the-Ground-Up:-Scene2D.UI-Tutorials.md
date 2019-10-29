@@ -11,7 +11,7 @@ Button, ImageButton, TextButton, ImageTextButton
 Design checkboxes, radio buttons. Implement these in selectable groups. 
 
 ## 03 - Labels and TextTooltips
-Labels, titles, backgrounds, and tooltips, TypingLabel. 
+Labels, titles, backgrounds, tooltips, and TypingLabel.
 
 ## 04 - TextField and TextArea
 TextFields, passwords, and TextAreas.
