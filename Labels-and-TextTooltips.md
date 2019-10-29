@@ -14,6 +14,14 @@ Now the text is aligned to the right.
 
 To use multiple colors in the same label, use the color syntax in the String text.
 
+# TextTooltip
+
+TextTooltipStyle has very simple requirements. All you need to do is provide a valid LabelStyle and provide a background Drawable. An optional parameter is the wrapWidth. Set a width to automatically make text go to the next line, or set it to 0 for no wrap.
+
+You don't add the TextTooltip to the Table or the Stage. Instead, you add it like an EventListener to your widgets. When you mouse over, it fades in as you would expect.
+
 # TypingLabel
 
-TypingLabel lets you achieve animated effects while keeping the same functionality as
+TypingLabel lets you achieve animated effects while keeping the same functionality as a typical Label. It's compatible across all backends. You must add the dependency to your project.
+
+See the [TypingLabel](https://github.com/rafaskb/typing-label) documentation for more details.
