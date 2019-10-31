@@ -26,7 +26,7 @@ Scrollpanes and their various options.
 SelectBoxes and Lists/Scrollpanes for SelectBox. 
 
 ## [08 - Progress Bar and Slider](https://github.com/raeleus/skin-composer/wiki/ProgressBar-and-Slider)
-Progress Bars, Health Bars Sliders, Mana Orbs, and other variations. 
+Progress Bars, Health Bars, Sliders, Mana Orbs, and other variations. 
 
 ## [09 - SplitPane, HorizontalGroup, and VerticalGroup](https://github.com/raeleus/skin-composer/wiki/SplitPane-HorizontalGroup-and-VerticalGroup)
 SplitPanes, HorizontalGroup,  VerticalGroup, and dynamically sized content. 
