@@ -14,6 +14,12 @@ Now the text is aligned to the right.
 
 To use multiple colors in the same label, use the [Color Markup Language](https://github.com/libgdx/libgdx/wiki/Color-Markup-Language) in the String text.
 
+## Ellipses and Word Wrap
+
+You need to design your UI's to accommodate different screen resolutions and allow for independent resizing of widgets. That means your labels are going to need to resize too. If you do nothing, they will run off the screen or overlap other widgets. An easy solution is to just cut off the text and use ellipses to indicate that there is more text to be read.
+
+Ellipses are fine, but that insufficient for important data that the user needs to see. You can automatically wrap to new lines via the word wrap feature.
+
 # TextTooltip
 
 TextTooltipStyle has very simple requirements. All you need to do is provide a valid LabelStyle and provide a background Drawable. An optional parameter is the wrapWidth. Set a width to automatically make text go to the next line, or set it to 0 for no wrap.
