@@ -20,10 +20,10 @@ TextFields, passwords, and TextAreas.
 Trees, directory file structures, basic selectable lists. 
 
 ## [06 - ScrollPane](https://github.com/raeleus/skin-composer/wiki/ScrollPane)
-Scrollpane and using scrollpanes in conjunction with labels. 
+Scrollpanes and their various options.
 
 ## [07 - SelectBox](https://github.com/raeleus/skin-composer/wiki/SelectBox)
-SelectBoxes and Lists for SelectBox. 
+SelectBoxes and Lists/Scrollpanes for SelectBox. 
 
 ## [08 - Progress Bar and Slider](https://github.com/raeleus/skin-composer/wiki/ProgressBar-and-Slider)
 Progress Bars, Health Bars Sliders, Mana Orbs, and other variations. 
