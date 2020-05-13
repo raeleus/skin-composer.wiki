@@ -19,6 +19,7 @@ plugins {
 }
 `
 * change main class line
+* add os name line
 * change run name
 * destination directory in dist
 * add jpackage depends line
