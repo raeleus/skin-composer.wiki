@@ -16,36 +16,65 @@ Badass Runtime is a Gradle plugin that automatically configures and implements J
     * Change the distributionUrl line to `distributionUrl=https\://services.gradle.org/distributions/gradle-6.4-bin.zip`
 * Modify the desktop build.gradle
     * open desktop/build.gradle
-    * To enable Badass Runtime, add the plugins line at the top: `plugins { id 'org.beryx.runtime' version '1.8.4' }`
-* Badass expects there to be a mainClassName to be defined. Simply modify `project.ext.mainClassName = "com.mygdx.game.desktop.DesktopLauncher"` to `mainClassName = "com.mygdx.game.desktop.DesktopLauncher"`
-* To add OS specific instructions, we need to determine the OS of the system. Add the following after the main class line: `def osName = System.getProperty('os.name').toLowerCase(Locale.ROOT)`
+    * To enable Badass Runtime, add the plugins line at the top:
+```groovy
+plugins { id 'org.beryx.runtime' version '1.8.4' }
+```
+* Badass expects there to be a mainClassName to be defined. Simply modify 
+```groovy
+project.ext.mainClassName = "com.mygdx.game.desktop.DesktopLauncher"
+```
+to 
+```groovy
+mainClassName = "com.mygdx.game.desktop.DesktopLauncher"
+```
+* To add OS specific instructions, we need to determine the OS of the system. Add the following after the main class line:
+```groovy
+def osName = System.getProperty('os.name').toLowerCase(Locale.ROOT)
+```
 * Badass depends on the application plugin, causing a name conflict with the "run" task. Rename your run task to something cheeky like "runGame" instead.
-* Badass expects the distributable jar to be exported to "lib" instead of "libs". Inside of the "dist" task, add the following line: `destinationDirectory = file("$buildDir/lib")`
-* To make the packaging process more convenient, add the following line after the dist task to make jpackage update your game's build first: jpackageImage.dependsOn dist
+* Badass expects the distributable jar to be exported to "lib" instead of "libs". Inside of the "dist" task, add the following line: 
+```groovy
+destinationDirectory = file("$buildDir/lib")
+```
+* To make the packaging process more convenient, add the following line after the dist task to make jpackage update your game's build first: 
+```groovy
+jpackageImage.dependsOn dist
+```
 * The runtime block configures jpackage for minimization and various other options. Add the following at the end of the build.gradle:
-> runtime {  
-&nbsp;&nbsp;&nbsp;&nbsp;options = ['--strip-debug',  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'--compress', '2',  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'--no-header-files',  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'--no-man-pages',  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'--strip-native-commands',  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'--vm', 'server']  
-&nbsp;&nbsp;&nbsp;&nbsp;modules = ['java.base' ,  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'java.desktop',  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'jdk.unsupported']  
-&nbsp;&nbsp;&nbsp;&nbsp;distDir = file(buildDir)  
-&nbsp;&nbsp;&nbsp;&nbsp;jpackage {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mainJar = dist.archiveFileName.get()  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (osName.contains('windows')) {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;imageOptions = ["--icon", file("../icons/icon.ico")]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;} else if (osName.contains('linux')) {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;imageOptions = ["--icon", file("../icons/icon.png")]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;} else if (osName.contains('mac')) {  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;imageOptions = ["--icon", file("../icons/icon.icns")]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
-&nbsp;&nbsp;&nbsp;&nbsp;}  
-}  
+```groovy
+runtime {
+    options = ['--strip-debug',
+               '--compress', '2',
+               '--no-header-files',
+               '--no-man-pages',
+               '--strip-native-commands',
+               '--vm', 'server']
+    modules = ['java.base' ,
+               'java.desktop',
+               'jdk.unsupported']
+    distDir = file(buildDir)
+    jpackage {
+        mainJar = dist.archiveFileName.get()
+        if (osName.contains('windows')) {
+            imageOptions = ["--icon", file("../icons/icon.ico")]
+        } else if (osName.contains('linux')) {
+            imageOptions = ["--icon", file("../icons/icon.png")]
+        } else if (osName.contains('mac')) {
+            imageOptions = ["--icon", file("../icons/icon.icns")]
+        }
+    }
+}
+```
 * In your project root, create a new folder called "icons". Save your application icons here: icon.ico (Windows), icon.png (Linux), icon.icns (Mac)
-* Run the jpackageimage task. You have created a native distribution matching your host OS. Repeat this task in each OS you want to support.
+* Run the jpackageImage task. You have created a native distribution matching your host OS in desktop/build/jpackage. Repeat this task in each OS you want to support.
+* See more configuration options here: https://badass-runtime-plugin.beryx.org/releases/latest/  
+See official jpackage documentation and features here: https://openjdk.java.net/jeps/343
 
-##
+## Pros and Cons in relation to Packr
+👎 You must be running the target OS to create an associated executable. For example, to create a Mac .app bundle, you must be running a Mac OSX computer.
+👍 Packr has no option for an application icon in Windows. Hacking the EXE to add an icon results in a false-positive detection in various virus scanners. jpackage has no such issue.
+👎 Packr can make slightly smaller packages if you pass the correct settings.
+👍 Packr only supports up to JDK 8. You have the freedom, nae, the duty to use the latest version of Java.
+👎 jpackage does not make you toast. Packr doesn't either, but it has a fashionable, hipster name with a missing e like Grindr
+👍 Suave developers prefer the slow, crisp, and clean drag of jpackage. Try it today!
