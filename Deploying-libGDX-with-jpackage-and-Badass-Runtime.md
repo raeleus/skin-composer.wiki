@@ -5,7 +5,7 @@ The days of expecting your user base to have Java installed on their computers i
 This technique requires JDK 14 or later as jpackage is a recent java feature. Your project does not need to have a source level of 14, however.
 
 * Download OpenJDK and install: https://adoptopenjdk.net/
-* _Alternative_: Install OpenJDK via IntelliJ Idea
+* _Alternative_: Install OpenJDK via IntelliJ Idea. File >> Project Structure >> SDKs. Click the plus sign and click Download JDK. Select AdoptOpenJDK as the vendor and choose the most recent Java version. Note where it is installed.
 
 ## Add Badass Runtime to your project
 
