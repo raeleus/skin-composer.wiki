@@ -67,7 +67,7 @@ runtime {
 }
 ```
 * In your project root, create a new folder called "icons". Save your application icons here: icon.ico (Windows), icon.png (Linux), icon.icns (Mac)
-* Run the jpackageImage task. You have created a native distribution matching your host OS in desktop/build/jpackage. Repeat this task in each OS you want to support.
+* Run the desktop:jpackageImage task. You have created a native distribution matching your host OS in desktop/build/jpackage. Repeat this task in each OS you want to support.
 * See more configuration options here: https://badass-runtime-plugin.beryx.org/releases/latest/  
 See official jpackage documentation and features here: https://openjdk.java.net/jeps/343
 
