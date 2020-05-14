@@ -72,9 +72,9 @@ runtime {
 See official jpackage documentation and features here: https://openjdk.java.net/jeps/343
 
 ## Pros and Cons in relation to Packr
-👎 You must be running the target OS to create an associated executable. For example, to create a Mac .app bundle, you must be running a Mac OSX computer.
-👍 Packr has no option for an application icon in Windows. Hacking the EXE to add an icon results in a false-positive detection in various virus scanners. jpackage has no such issue.
-👎 Packr can make slightly smaller packages if you pass the correct settings.
-👍 Packr only supports up to JDK 8. You have the freedom, nae, the duty to use the latest version of Java.
-👎 jpackage does not make you toast. Packr doesn't either, but it has a fashionable, hipster name with a missing e like Grindr
-👍 Suave developers prefer the slow, crisp, and clean drag of jpackage. Try it today!
+👎 You must be running the target OS to create an associated executable. For example, to create a Mac .app bundle, you must be running a Mac OSX computer.  
+👍 Packr has no option for an application icon in Windows. Hacking the EXE to add an icon results in a false-positive detection in various virus scanners. jpackage has no such issue.  
+👎 Packr can make slightly smaller packages if you pass the correct settings.  
+👍 Packr only supports up to JDK 8. You have the freedom, nae, the duty to use the latest version of Java.  
+👎 jpackage does not make you toast. Packr doesn't either, but it has a fashionable, hipster name with a missing e like Grindr  
+👍 Suave developers prefer the slow, clean drag of jpackage. The crisp taste goes down smooth and filters out the additives. Try it today!
