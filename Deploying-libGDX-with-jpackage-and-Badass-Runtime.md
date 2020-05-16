@@ -54,8 +54,9 @@ runtime {
                'java.desktop',
                'jdk.unsupported']
     distDir = file(buildDir)
-    //javaHome = '/usr/lib/jvm/open-jdk'
+
     jpackage {
+        //jpackageHome = '/usr/lib/jvm/open-jdk'
         mainJar = dist.archiveFileName.get()
         if (osName.contains('windows')) {
             imageOptions = ["--icon", file("../icons/icon.ico")]
@@ -69,7 +70,7 @@ runtime {
 ```
 * In your project root, create a new folder called "icons". Save your application icons here: icon.ico (Windows), icon.png (Linux), icon.icns (Mac)
 * Run the desktop:jpackageImage task. You have created a native distribution matching your host OS in desktop/build/jpackage. Repeat this task in each OS you want to support.
-* Note: If Badass does not detect the JDK 14 installation, you may need to configure the javaHome value in the runtime block. Uncomment the line and point it to the path of your installation.
+* Note: If Badass does not detect the JDK 14 installation, you may need to configure the jpackageHome value in the jpackage block. Uncomment the line and point it to the path of your installation.
 * See more configuration options here: https://badass-runtime-plugin.beryx.org/releases/latest/  
 See official jpackage documentation and features here: https://openjdk.java.net/jeps/343
 
