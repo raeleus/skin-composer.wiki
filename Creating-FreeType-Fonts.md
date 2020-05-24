@@ -41,60 +41,30 @@ It may be more appropriate to design your FreeType font in Skin Composer so it w
 * Enter a name for the font to be used throughout the skin
 * Check mark *Use custom serializer and integrate TTF in Skin JSON*
 * Click *More Info...*
-* Click *Copy sample code to clipboard*
+* Click *Copy FreeTypeSkin code to clipboard*
 * Paste the code in the appropriate section of your code
 
 The sample code recognizes FreeType fonts specified in skin files, as they are formatted in Skin Composer, and builds them on the fly. The sample code is repeated here for clarity:
 
 ```java
-            skin = new Skin(Gdx.files.internal("skin-name.json")) {
-            //Override json loader to process FreeType fonts from skin JSON
-            @Override
-            protected Json getJsonLoader(final FileHandle skinFile) {
-                Json json = super.getJsonLoader(skinFile);
-                final Skin skin = this;
-
-                json.setSerializer(FreeTypeFontGenerator.class, new Json.ReadOnlySerializer<FreeTypeFontGenerator>() {
-                    @Override
-                    public FreeTypeFontGenerator read(Json json,
-                            JsonValue jsonData, Class type) {
-                        String path = json.readValue("font", String.class, jsonData);
-                        jsonData.remove("font");
-
-                        Hinting hinting = Hinting.valueOf(json.readValue("hinting", 
-                                String.class, "AutoMedium", jsonData));
-                        jsonData.remove("hinting");
-
-                        TextureFilter minFilter = TextureFilter.valueOf(
-                                json.readValue("minFilter", String.class, "Nearest", jsonData));
-                        jsonData.remove("minFilter");
-
-                        TextureFilter magFilter = TextureFilter.valueOf(
-                                json.readValue("magFilter", String.class, "Nearest", jsonData));
-                        jsonData.remove("magFilter");
-
-                        FreeTypeFontParameter parameter = json.readValue(FreeTypeFontParameter.class, jsonData);
-                        parameter.hinting = hinting;
-                        parameter.minFilter = minFilter;
-                        parameter.magFilter = magFilter;
-                        FreeTypeFontGenerator generator = new FreeTypeFontGenerator(skinFile.parent().child(path));
-                        BitmapFont font = generator.generateFont(parameter);
-                        skin.add(jsonData.name, font);
-                        if (parameter.incremental) {
-                            generator.dispose();
-                            return null;
-                        } else {
-                            return generator;
-                        }
-                    }
-                });
-
-                return json;
-            }
-        };
+            skin = new FreeTypeSkin(Gdx.files.internal("skin-name.json"));
 ```
 
-Follow the instructions below to design your font.
+You'll notice that this code will not function until you implement the Stripe Widgets project. Please follow the instructions in the [README](https://github.com/raeleus/stripe/blob/master/README.md) to add it to your build.gradle.
+
+If you use an asset manager to load your skin, you'll have to take a different tack. If you click *Copy FreeTypeSkinLoader code to clipboard*, you'll have the following to paste into your project:
+
+```java
+            AssetManager assetManager = new AssetManager();
+            assetManager.setLoader(Skin.class, new FreeTypeSkinLoader(assetManager.getFileHandleResolver()));
+            assetManager.load("skin-name.json", Skin.class);
+```
+
+After your assetManager is done loading, you can access the skin like normal.
+
+```java
+            Skin skin = assetManager.get("skin-name.json);
+```
 
 # Designing a FreeType Font
 
