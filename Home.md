@@ -28,9 +28,9 @@ Thank you for choosing Skin Composer! Creating user interfaces can be fun and ea
 
 ## Scene Composer
 
-Creating a scene with Scene Composer  
-Exporting a Scene  
-Modifying elements in a scene after export  
+[Creating a scene with Scene Composer](https://github.com/raeleus/skin-composer/wiki/Scene-Composer)  
+[Exporting a Scene](https://github.com/raeleus/skin-composer/wiki/Exporting-a-Scene)  
+[Modifying elements in a scene after export](https://github.com/raeleus/skin-composer/wiki/Modifying-a-Scene)  
 
 ## Tutorials
 
