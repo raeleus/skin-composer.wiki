@@ -20,6 +20,11 @@
 [VisUI Skins](https://github.com/raeleus/skin-composer/wiki/VisUI-Skins)  
 [Tips and Tricks](https://github.com/raeleus/skin-composer/wiki/Tips-and-Tricks)  
 
+**Scene Composer**
+[Scene Composer](https://github.com/raeleus/skin-composer/wiki/Scene-Composer)  
+[Exporting a Scene](https://github.com/raeleus/skin-composer/wiki/Exporting-a-Scene)  
+[Modifying a Scene](https://github.com/raeleus/skin-composer/wiki/Modifying-a-Scene)  
+
 **Tutorials**  
 [Skin Composer Videos](https://www.youtube.com/playlist?list=PLl-_-0fPSXFfHiRAFpmLCuQup10MUJwcA)  
 [From The Ground Up Series](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials)
