@@ -1,6 +1,6 @@
 # About
 
-So you've designed your layout in Scene Composer and now you want to see it in your game. There are several options available to facilitate this. The JAVA option saves the scenegraph to a java file directly in your project. The Copy to Clipboard option copies the data and allows you to paste fully qualified code into an existing file. The JSON option serializes the data to either be imported back into Scene Composer or incorporated in your Stage via the Stripe library. Keep in mind, Scene Composer is not intended to replace learning to write proper code. Writing direct code will always be the most flexible and robust option. Nevertheless, if you're in a rush, you can continue below.
+So you've designed your layout in Scene Composer and now you want to see it in your game. There are several options available to facilitate this. The "Java" option saves the scenegraph to a java file directly in your project. The "Copy to Clipboard" option copies the data and allows you to paste fully qualified code into an existing file. The "JSON" option serializes the data to either be imported back into Scene Composer or incorporated in your Stage via the Stripe library. Keep in mind, Scene Composer is not intended to replace learning to write proper code. Writing direct code will always be the most flexible and robust option. Nevertheless, if you're in a rush, you can continue below.
 
 # How to export
 
@@ -18,7 +18,14 @@ With your complete layout loaded, go to File >> Export. Click on "Copy to Clipbo
 
 ## JSON
 
-JSON is the cleanest way to export your code, though it takes some sophistication to setup correctly. You must implement the Stripe project in your build.gradle. Follow the instructions [on the Stripe page](https://github.com/raeleus/stripe/blob/master/README.md). Then, in Scene Composer, go to File >> Export. Click "Save JSON". Save the JSON file to the assets folder of your GDX project. See [the example](https://github.com/raeleus/stripe/blob/master/test/src/com/ray3k/stripe/test/SceneComposerTest.java) to configure the JSON
+JSON is the cleanest way to export your code, though it takes some work to setup correctly. You must implement the Stripe project in your build.gradle. Follow the instructions [on the Stripe page](https://github.com/raeleus/stripe/blob/master/README.md). Then, in Scene Composer, go to File >> Export. Click "Save JSON". Save the JSON file to the assets folder of your GDX project. See [the example code](https://github.com/raeleus/stripe/blob/master/test/src/com/ray3k/stripe/test/SceneComposerTest.java) to load and implement the scene in your game using the SceneComposerStageBuilder.
 
 ## Loading a JSON in Scene Composer
 
+You can load exported JSON files back into Scene Composer, enabling you to edit multiple layouts for a project. Go to File >> Import. Choose the file you wish to load. Please take care to load JSON files that were designed for your existing Skin. Layouts referring to non-existent styles and assets will have their associated widgets disabled.
+
+# Next Steps
+
+If you need a recap on how to layout widgets in Scene Composer, please see the [previous guide](https://github.com/raeleus/skin-composer/wiki/Scene-Composer).
+
+Using the SceneComposerStageBuilder to load your layout from JSON can be convenient. However, Scene Composer lacks a lot of the features available through code. Check the [next guide](https://github.com/raeleus/skin-composer/wiki/Modifying-a-Scene) on modifying a scene to implement Listeners and various other niceties.
