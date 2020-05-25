@@ -26,6 +26,12 @@ Thank you for choosing Skin Composer! Creating user interfaces can be fun and ea
 [VisUI Skins](https://github.com/raeleus/skin-composer/wiki/VisUI-Skins)  
 [Tips and Tricks](https://github.com/raeleus/skin-composer/wiki/Tips-and-Tricks)  
 
+## Scene Composer
+
+Creating a scene with Scene Composer  
+Exporting a Scene  
+Modifying elements in a scene after export  
+
 ## Tutorials
 
 [Skin Composer Videos](https://www.youtube.com/playlist?list=PLl-_-0fPSXFfHiRAFpmLCuQup10MUJwcA)  
