@@ -1,4 +1,4 @@
-Skin Composer can be [installed as an App Package](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac/_edit#install-as-an-app-package) or [run from a JAR file](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac#running-skin-composer-from-jar-file). It's compatible with OSX versions that support LWJGL3 rendering.
+Skin Composer can be [run from a JAR file](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac#running-skin-composer-from-jar-file) or [installed as an App Package](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac#install-as-an-app-package). It's compatible with OSX versions that support LWJGL3 rendering.
 
 # Running Skin Composer from JAR File
 
