@@ -40,7 +40,7 @@ See the [guide on the Ten Patch Editor](https://github.com/raeleus/skin-composer
 
 ## Pixel Drawables
 
-Often times you'll want to create a white, 1x1 pixel texture region to your atlas for effects or simple UI drawables. Now you can add these in Skin Composer without needing a source texture. You can specify the tint color and minimum size as well.
+Often times you'll want to add a white, 1x1 pixel texture region to your atlas for effects or simple UI drawables. Now you can add these in Skin Composer without needing a source texture. You can specify the tint color and minimum size as well.
 
 ## Custom Drawables
 
