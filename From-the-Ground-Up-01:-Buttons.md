@@ -1,5 +1,3 @@
-# This tutorial is not complete yet. Sorry!
-
 Are you ready for a deep dive into Scene2D.UI Buttons? Learn about Buttons, ImageButtons, and TextButtons here!
 
 # Basic Button
@@ -68,7 +66,7 @@ System.out.println("hello");
 ```
 
 ## Button is a Table
-An underrepresented feature of Button is the fact that every Button is a Table. By extending Table, Button allows you to add anything you want in it. This gives you some flexibility in your design if you're making a kind of custom widget. These can be labels or images, for instance. Although it is recommended to use the TextButton and ImageButton classes that already add this functionality for you.
+An underrepresented feature of Button is the fact that every Button is a Table. By extending Table, Button allows you to add anything you want in it. This gives you some flexibility in your design if you're making a kind of custom widget. These can be labels or images, for instance. When the convenience of TextButton and ImageButton limit you, you should turn to this technique.
 
 ```java
 System.out.println("hello");
@@ -86,7 +84,3 @@ You can use the same techniques you learned above regarding ButtonStyle for the 
 ImageButton is just like a Button, but it has an image inside. You can use these as a kind of icon button if you want. The advantage is that you can set the style to automatically change the image's appearance along with a background. Don't confuse the fields for the background ("up", "down", "over", etc.) for the image fields ("imageUp", "imageDown", "imageOver", etc.)
 
 ImageTextButton combines the features of the TextButton and ImageButton. I often overlook this class because I would prefer to have more control over the layout of the images and text. See the articles on Image and Label.
-
-# Further Steps
-
-Watch the video on creating buttons and try designing your own TextButtonStyles. The next tutorial covers checkboxes and radio buttons: [From the Ground Up 02](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons).
