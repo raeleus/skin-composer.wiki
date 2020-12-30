@@ -42,7 +42,8 @@ Round corners are a sophisticated kind of polish. They are more friendly to user
 Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)  
 ![label 9](https://user-images.githubusercontent.com/12948924/103335586-31d42280-4a2a-11eb-82c8-420fe66d2f60.png)
 
-Animating a button is possible with the [TenPatchDrawable](https://github.com/raeleus/skin-composer/wiki/Ten-Patches) class. Although animation takes added finesse, it really takes your UI to another level. See the [Shimmer UI example](https://ray3k.wordpress.com/shimmer-ui-skin-for-scene2d-ui/)
+Animating a button is possible with the [TenPatchDrawable](https://github.com/raeleus/skin-composer/wiki/Ten-Patches) class. Although animation takes added finesse, it really takes your UI to another level. See the [Shimmer UI example](https://ray3k.wordpress.com/shimmer-ui-skin-for-scene2d-ui/)  
+![shimmer](https://user-images.githubusercontent.com/12948924/103336127-fe929300-4a2b-11eb-9b9f-2f817c5de415.gif)
 
 ### Focused
 From libGDX version 1.9.9, a new feature is the "focused" state. With some added logic, you can make your buttons react to keyboard or controller input instead of just the mouse.
