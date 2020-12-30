@@ -15,3 +15,6 @@ Radio buttons are merely checkboxes with circular images instead of square ones.
 
 # Button Groups
 But how do you get the _behavior_ of a radio button if you don't have a RadioButton class? Usually you can only select one radio in a group of radio buttons. The simple answer is the ButtonGroup. ButtonGroup can collect any assortment of buttons and apply rules to them.
+
+# Further Steps
+A major component to the interactive UI widgets you've learned is text, but what if you only wanted to display some basic information? Continue with [03  Labels and TextTooltips](https://github.com/raeleus/skin-composer/wiki/Labels-and-TextTooltips).
