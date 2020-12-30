@@ -12,11 +12,13 @@ Buttons are largely composed of [Drawable](https://github.com/raeleus/skin-compo
 The "over" state is what the button looks like when the mouse is hovering over the button. This is optional, though it is highly recommended for Desktop and HTML5 backends. It is nearly meaningless on mobile platforms unless the user has a mouse attached. Notice the subtle, darker edge to the button. Use a technique of your choosing to illustrate the difference from the normal state.  
 ![button-over](https://user-images.githubusercontent.com/12948924/103332176-f7648880-4a1d-11eb-8089-607d40c74e90.png)
 
-The "down" state describes how the button looks like when it's pressed. This is optional, though there isn't much reason not to support this state. The example is darker and looks like it's pressed in to sell the appearance.
+The "down" state describes how the button looks like when it's pressed. This is optional, though there isn't much reason to not support this state. This example is darker and looks like it's pressed in to sell the appearance.  
+![button-pressed](https://user-images.githubusercontent.com/12948924/103332359-7954b180-4a1e-11eb-85a7-6fa3d39137e4.png)
 
-The "disabled" state isn't always supported, especially if you don't plan on disabling the button. When it's important to denote that the button cannot be activated, you can make it slightly transparent, washed out, or darker. See [Tinted Drawables](https://github.com/raeleus/skin-composer/wiki/Drawables#tinted-drawables).
+The "disabled" state isn't always necessary, especially if you don't plan on ever disabling the button in game. When it's important to denote that the button cannot be touched, you can make it slightly transparent, washed out, or darker. See [Tinted Drawables](https://github.com/raeleus/skin-composer/wiki/Drawables#tinted-drawables).  
+![button-disabled](https://user-images.githubusercontent.com/12948924/103332491-f97b1700-4a1e-11eb-945a-2b6634fbbd1d.png)
 
-"pressedOffsetX" and the like will appear to not do anything. This actually affects the contents of the button, which is more important for other kinds of buttons.
+"pressedOffsetX" and the like will appear to not do anything. This actually affects the contents of the button, which is more important for other kinds of buttons. See TextButton for example.
 
 ### Toggle Button
 A normal button does not have any value for "checked" or "checkedOver". If you want the button to stay depressed after it's clicked on, you usually set the "checked" state to the same drawable as your "pressed" state.
