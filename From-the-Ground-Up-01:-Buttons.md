@@ -1,6 +1,6 @@
 # This tutorial is not complete yet. Sorry!
 
-Are you ready for a deep dive into Scene2D.UI Buttons? You can follow along by opening Skin Composer and importing the [Clean Crispy UI](https://ray3k.wordpress.com/clean-crispy-ui-skin-for-libgdx/) or you can draw your own images.
+Are you ready for a deep dive into Scene2D.UI Buttons? Learn about Buttons, ImageButtons, and TextButtons here!
 
 # Basic Button
 The Button is the foundation of any interactive user interface. You can get away with a simple menu composed entirely of buttons in most games. The Button class is a specific kind of button that has no text which reacts to user clicks. TextButton, ImageButton, and many other classes are derivative from this class.
@@ -39,7 +39,8 @@ Round corners are a sophisticated kind of polish. They are more friendly to user
 ![button](https://user-images.githubusercontent.com/12948924/103335271-5b407e80-4a29-11eb-8b3b-a2173b2322c2.png)
 ![button](https://user-images.githubusercontent.com/12948924/103335172-13b9f280-4a29-11eb-95ab-cabac08766b4.png)
 
-Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)
+Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)  
+![label 9](https://user-images.githubusercontent.com/12948924/103335586-31d42280-4a2a-11eb-82c8-420fe66d2f60.png)
 
 Animating a button is possible with the [TenPatchDrawable](https://github.com/raeleus/skin-composer/wiki/Ten-Patches) class. Although animation takes added finesse, it really takes your UI to another level. See the [Shimmer UI example](https://ray3k.wordpress.com/shimmer-ui-skin-for-scene2d-ui/)
 
@@ -55,7 +56,8 @@ if (Gdx.input.isKeyJustPressed(Input.Keys.TAB)) {
 A full example is available with the [Shadow Walker UI](https://github.com/raeleus/Shadow-Walker-UI) skin.
 
 ### Icon Button
-Because Button has no text or content, it's typically used as a kind of icon button. Use common symbols to represent functions like "mute audio" or "close the window". These don't necessarily need to scale, so regular TextureRegionDrawables are fine for this use.
+Because Button has no text or content, it's typically used as a kind of icon button. Use common symbols to represent functions like "mute audio" or "close the window". These don't necessarily need to scale, so regular TextureRegionDrawables are fine for this use.  
+![music](https://user-images.githubusercontent.com/12948924/103335470-db66e400-4a29-11eb-8427-a580e9e8d9b3.png)
 
 ## ChangeListener
 In order for a button to actually do something when you press it, you need to use a ChangeListener. ChangeListener is a common type of listener used throughout Scene2D.UI that is triggered when a widget is interacted with. Do not use a ClickListener for this purpose unless you like making puppies cry. ClickListener does not respect the disabled state of buttons.
