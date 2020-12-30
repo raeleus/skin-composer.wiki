@@ -18,19 +18,26 @@ The "down" state describes how the button looks like when it's pressed. This is 
 The "disabled" state isn't always necessary, especially if you don't plan on ever disabling the button in game. When it's important to denote that the button cannot be touched, you can make it slightly transparent, washed out, or darker. See [Tinted Drawables](https://github.com/raeleus/skin-composer/wiki/Drawables#tinted-drawables).  
 ![button-disabled](https://user-images.githubusercontent.com/12948924/103332491-f97b1700-4a1e-11eb-945a-2b6634fbbd1d.png)
 
-"pressedOffsetX" and the like will appear to not do anything. This actually affects the contents of the button, which is more important for other kinds of buttons. See TextButton for example.
+"pressedOffsetX" and the like will appear to not do anything. This actually affects the contents of the button, which is more important for other kinds of buttons. See [TextButton](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-01:-Buttons#textbutton) for example.
 
 ### Toggle Button
-A normal button does not have any value for "checked" or "checkedOver". If you want the button to stay depressed after it's clicked on, you usually set the "checked" state to the same drawable as your "pressed" state.
+A normal button does not have any value for "checked" or "checkedOver". If you want the button to stay depressed after it's clicked on, you usually set the "checked" state to the same drawable as your "pressed" state.  
+![button-pressed](https://user-images.githubusercontent.com/12948924/103332359-7954b180-4a1e-11eb-85a7-6fa3d39137e4.png)  
 
-For extra flair, you can have a "checkedOver" state which is just a slight variation.
+For extra flair, you can have a "checkedOver" state which is just a slight variation.  
+![button-pressed-over](https://user-images.githubusercontent.com/12948924/103333231-0d744800-4a22-11eb-9c0d-2ce41d104f75.png)
 
-You can use this technique to make a switch button that shifts from yes to no, or on to off.
+You can use this technique to make a switch button that shifts from yes to no, or on to off.  
+![on](https://user-images.githubusercontent.com/12948924/103333950-a310d700-4a24-11eb-960d-11da6b5f5d58.png)
+![off](https://user-images.githubusercontent.com/12948924/103333978-bcb21e80-4a24-11eb-90c8-ef2b42bdbd31.png)
 
 ### Making the Button Attractive
-The human brain is easily fooled by UI elements. Even though monitors only display two dimensions, we have trained ourselves to see buttons as having "depth" whenever they have a drop shadow. This signals to the user that this element should be clicked on. Often times this is further conveyed with an imaginary light source from above, causing a kind of highlight or gradient. Making the button actually move through the pseudo-3D space sells the effect even more.
+The human brain is easily fooled by UI elements. Even though monitors only display two dimensions, we have trained ourselves to see buttons as having "depth" whenever they have a drop shadow. This signals to the user that this element should be clicked on. Often times this is further conveyed with an imaginary light source from above, causing a kind of highlight or gradient. Making the button actually move through the pseudo-3D space sells the effect even more.  
+![sunlight](https://user-images.githubusercontent.com/12948924/103334936-35ff4080-4a28-11eb-9539-eb6115480401.png)
 
-Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme your are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.
+Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme your are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.  
+![button](https://user-images.githubusercontent.com/12948924/103335191-292f1c80-4a29-11eb-870f-d3863609b605.png)
+![button](https://user-images.githubusercontent.com/12948924/103335172-13b9f280-4a29-11eb-95ab-cabac08766b4.png)
 
 Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)
 
