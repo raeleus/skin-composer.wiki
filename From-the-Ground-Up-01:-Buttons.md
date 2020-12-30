@@ -36,7 +36,7 @@ The human brain is easily fooled by UI elements. Even though monitors only displ
 ![sunlight](https://user-images.githubusercontent.com/12948924/103334936-35ff4080-4a28-11eb-9539-eb6115480401.png)
 
 Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme your are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.  
-![button](https://user-images.githubusercontent.com/12948924/103335191-292f1c80-4a29-11eb-870f-d3863609b605.png)
+![button](https://user-images.githubusercontent.com/12948924/103335271-5b407e80-4a29-11eb-8b3b-a2173b2322c2.png)
 ![button](https://user-images.githubusercontent.com/12948924/103335172-13b9f280-4a29-11eb-95ab-cabac08766b4.png)
 
 Any kind of button needs to adapt to different sizes. These buttons with rounded corners or lined edges need to be [NinePatchDrawables](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)
