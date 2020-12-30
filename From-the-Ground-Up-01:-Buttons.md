@@ -6,9 +6,11 @@ Are you ready for a deep dive into Scene2D.UI Buttons? You can follow along by o
 The Button is the foundation of any interactive user interface. You can get away with a simple menu composed entirely of buttons in most games. The Button class is a specific kind of button that has no text which reacts to user clicks. TextButton, ImageButton, and many other classes are derivative from this class.
 
 ## ButtonStyle
-Buttons are largely composed of [Drawable](https://github.com/raeleus/skin-composer/wiki/Drawables) elements. The "up" state is the normal view of the button.
+Buttons are largely composed of [Drawable](https://github.com/raeleus/skin-composer/wiki/Drawables) elements. The "up" state is the normal view of the button.  
+![button](https://user-images.githubusercontent.com/12948924/103332166-e87dd600-4a1d-11eb-82a4-51b0da9c424a.png)
 
-The "over" state is what the button looks like when the mouse is hovering over the button. This is optional, though it is highly recommended for Desktop and HTML5 backends. It is nearly meaningless on mobile platforms unless the user has a mouse attached. Notice the subtle, darker edge to the button.
+The "over" state is what the button looks like when the mouse is hovering over the button. This is optional, though it is highly recommended for Desktop and HTML5 backends. It is nearly meaningless on mobile platforms unless the user has a mouse attached. Notice the subtle, darker edge to the button. Use a technique of your choosing to illustrate the difference from the normal state.  
+![button-over](https://user-images.githubusercontent.com/12948924/103332176-f7648880-4a1d-11eb-8089-607d40c74e90.png)
 
 The "down" state describes how the button looks like when it's pressed. This is optional, though there isn't much reason not to support this state. The example is darker and looks like it's pressed in to sell the appearance.
 
