@@ -84,3 +84,6 @@ You can use the same techniques you learned above regarding ButtonStyle for the 
 ImageButton is just like a Button, but it has an image inside. You can use these as a kind of icon button if you want. The advantage is that you can set the style to automatically change the image's appearance along with a background. Don't confuse the fields for the background ("up", "down", "over", etc.) for the image fields ("imageUp", "imageDown", "imageOver", etc.)
 
 ImageTextButton combines the features of the TextButton and ImageButton. I often overlook this class because I would prefer to have more control over the layout of the images and text. See the articles on Image and Label.
+
+# Further Steps
+Now that you've practiced with Button, you'll find that the rest of the UI widgets are pretty straightforward to deal with. All involve some combination of Colors, Drawables, and Fonts for the most part. It's the nuances of the code and design that set them apart. Continue with chapter [02 Checkboxes and Radio Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-02:-Checkboxes-and-Radio-Buttons)
