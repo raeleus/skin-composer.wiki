@@ -100,7 +100,8 @@ You can use the same techniques you learned above regarding ButtonStyle for the 
 ![MIC6IHQT0y](https://user-images.githubusercontent.com/12948924/103393958-859e4480-4ada-11eb-87d1-54cd84c20874.gif)
 
 # ImageButton and ImageTextButton
-ImageButton is just like a Button, but it has an image inside. You can use these as a kind of icon button if you want. The advantage is that you can set the style to automatically change the image's appearance along with a background. Don't confuse the fields for the background ("up", "down", "over", etc.) for the image fields ("imageUp", "imageDown", "imageOver", etc.)
+ImageButton is just like a Button, but it has an image inside. You can use these as a kind of icon button if you want. The advantage is that you can set the style to automatically change the image's appearance along with a background. Don't confuse the fields for the background ("up", "down", "over", etc.) for the image fields ("imageUp", "imageDown", "imageOver", etc.)  
+![image](https://user-images.githubusercontent.com/12948924/103394319-a4053f80-4adc-11eb-85d0-52d9c8cc7b74.png)
 
 ImageTextButton combines the features of the TextButton and ImageButton. I often overlook this class because I would prefer to have more control over the layout of the images and text. See the articles on Image and Label.
 
