@@ -33,3 +33,7 @@ You don't add the TextTooltip to the Table or the Stage. Instead, you add it lik
 TypingLabel lets you achieve animated effects while keeping the same functionality as a typical Label. It's compatible across all backends. You must add the dependency to your project.
 
 See the [TypingLabel](https://github.com/rafaskb/typing-label) documentation for more details.
+
+# Further Steps
+
+Proceed to the next chapter, [04 - TextField and TextArea](https://github.com/raeleus/skin-composer/wiki/TextField-and-TextArea) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
