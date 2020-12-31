@@ -31,4 +31,4 @@ TextFields are automatically programmed to traverse to the next field to the rig
 You can simply disable focusTraversal if you don't need it.
 
 # Further Steps
-Continue learning with chapter [05 - Tree and List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
+Continuing on the focus with font based widgets, proceed learning with chapter [05 - Tree and List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
