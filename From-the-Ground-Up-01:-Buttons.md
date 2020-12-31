@@ -87,7 +87,7 @@ button.row();
 label = new Label("Second line", skin);
 button.add(label);
 ```
-![image](https://user-images.githubusercontent.com/12948924/103391630-40c0e080-4acf-11eb-8582-dc830128b45a.png)
+![image](https://user-images.githubusercontent.com/12948924/103391676-7bc31400-4acf-11eb-9b78-a9c096a0d8a4.png)
 
 # TextButton
 TextButtons are composed of a basic button and a Label. Color is used to change the appearance of the text as the button is hovered over or pressed.
