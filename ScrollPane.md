@@ -8,4 +8,8 @@ By default, scrollbar fading and flick scrolling are enabled.
 
 Disabling these options is a simple operation. If you have content that requires dragging, you need to disable flick dragging. 
 
-If you don't have enough content to exceed the bounds of the scrollpane, the scrollbars are not displayed. This proves to be a problem when you have content that changes in size. The width of the content will vary widly as it tries to accommodate adding and removing the scrollbar. 
+If you don't have enough content to exceed the bounds of the scrollpane, the scrollbars are not displayed. This proves to be a problem when you have content that changes in size. The width of the content will vary widly as it tries to accommodate adding and removing the scrollbar.
+
+# Further Steps
+
+The following chapter, [07 - SelectBox](https://github.com/raeleus/skin-composer/wiki/SelectBox), implements elements from List and ScrollPane. You can also return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
