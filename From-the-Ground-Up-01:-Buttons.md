@@ -62,15 +62,32 @@ Because Button has no text or content, it's typically used as a kind of icon but
 In order for a button to actually do something when you press it, you need to use a ChangeListener. ChangeListener is a common type of listener used throughout Scene2D.UI that is triggered when a widget is interacted with. Do not use a ClickListener for this purpose unless you like making puppies cry. ClickListener does not respect the disabled state of buttons.
 
 ```java
-System.out.println("hello");
+Button button = new Button(skin);
+root.add(button);
+button.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        System.out.println("Hey, you clicked me!");
+    }
+});
+
 ```
 
 ## Button is a Table
 An underrepresented feature of Button is the fact that every Button is a Table. By extending Table, Button allows you to add anything you want in it. This gives you some flexibility in your design if you're making a kind of custom widget. These can be labels or images, for instance. When the convenience of TextButton and ImageButton limit you, you should turn to this technique.
 
 ```java
-System.out.println("hello");
+Button button = new Button(skin);
+root.add(button);
+
+Label label = new Label("First line", skin);
+button.add(label);
+
+button.row();
+label = new Label("Second line", skin);
+button.add(label);
 ```
+![image](https://user-images.githubusercontent.com/12948924/103391630-40c0e080-4acf-11eb-8582-dc830128b45a.png)
 
 # TextButton
 TextButtons are composed of a basic button and a Label. Color is used to change the appearance of the text as the button is hovered over or pressed.
