@@ -542,7 +542,7 @@ In fact, you want to use nested tables whenever a group of widgets would impact 
 ![](https://ray3k.files.wordpress.com/2019/10/from-the-ground-up-00-21.png)
 
 ## Further Steps
-This tutorial is not a comprehensive guide to Scene2D.UI. The goal was to introduce basic layout techniques and enough background to allow you to follow along in the rest of this series. Please continue with the next chapter, [From the Ground Up 01 - Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-01:-Buttons).
+This tutorial is not a comprehensive guide to Scene2D.UI. The goal was to introduce basic layout techniques and enough background to allow you to follow along in the rest of this series. Please continue with the next chapter, [From the Ground Up 01 - Buttons](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-01:-Buttons) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials)
 
 ### Practice
 Experimentation is critical when learning Scene2D.UI. Try to make the following layout on your own using what you've learned from the lesson.
