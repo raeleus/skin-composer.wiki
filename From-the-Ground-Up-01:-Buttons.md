@@ -93,9 +93,11 @@ button.add(label);
 TextButtons are composed of a basic button and a Label. Color is used to change the appearance of the text as the button is hovered over or pressed.
 
 ## TextButtonStyle
-Create a basic font that is primarily white and set that as your "font" value. Change "fontColor" to tint the font to its normal color. "downFontColor" is the color when the button is pressed. "overFontColor" is the color when the button is hovered over. You can even set checked color variants. I usually set "disabledFontColor" to a grey or slightly transparent color.
+Create a basic font that is primarily white and set that as your "font" value. Change "fontColor" to tint the font to its normal color. "downFontColor" is the color when the button is pressed. "overFontColor" is the text color when the button is hovered over. You can even set checked color variants. I usually set "disabledFontColor" to a grey or slightly transparent color.  
+![image](https://user-images.githubusercontent.com/12948924/103393923-3d7f2200-4ada-11eb-938c-c700ad30ffad.png)
 
-You can use the same techniques you learned above regarding ButtonStyle for the drawables in your TextButtonStyle. Keep in mind if you use a pseudo-3D approach, you have to adjust the content padding of your nine patch or set the "pressedOffsetY" to make it appear that your text has moved down with the button.
+You can use the same techniques you learned above regarding ButtonStyle for the drawables in your TextButtonStyle. Keep in mind if you use a pseudo-3D approach, you have to adjust the content padding of your nine patch or set the "pressedOffsetY" to make it appear that your text has moved down with the button.  
+![MIC6IHQT0y](https://user-images.githubusercontent.com/12948924/103393958-859e4480-4ada-11eb-87d1-54cd84c20874.gif)
 
 # ImageButton and ImageTextButton
 ImageButton is just like a Button, but it has an image inside. You can use these as a kind of icon button if you want. The advantage is that you can set the style to automatically change the image's appearance along with a background. Don't confuse the fields for the background ("up", "down", "over", etc.) for the image fields ("imageUp", "imageDown", "imageOver", etc.)
