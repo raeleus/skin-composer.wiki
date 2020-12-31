@@ -36,4 +36,4 @@ See the [TypingLabel](https://github.com/rafaskb/typing-label) documentation for
 
 # Further Steps
 
-Proceed to the next chapter, [04 - TextField and TextArea](https://github.com/raeleus/skin-composer/wiki/TextField-and-TextArea) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
+You've figured out how to display text. How would one get text input from the user? Proceed to the next chapter, [04 - TextField and TextArea](https://github.com/raeleus/skin-composer/wiki/TextField-and-TextArea) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
