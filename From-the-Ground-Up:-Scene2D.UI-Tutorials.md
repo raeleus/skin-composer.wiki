@@ -46,5 +46,8 @@ Containers, stacks, horizontal groups, vertical groups.
 ## [14 - Custom Widgets](https://github.com/raeleus/skin-composer/wiki/Custom-Widgets)
 External libraries, creating your own widgets. 
 
-## [15 - Skin JSON](https://github.com/raeleus/skin-composer/wiki/Skin-JSON)
+## [15 - Actions](https://github.com/raeleus/skin-composer/wiki/Actions)
+External libraries, creating your own widgets. 
+
+## [16 - Skin JSON](https://github.com/raeleus/skin-composer/wiki/Skin-JSON)
 Exploring Skin JSON's and tricks/techniques with the libGDX skin loader
