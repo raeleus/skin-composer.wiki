@@ -17,10 +17,31 @@ Similarly, set the "checkboxOver", "checkboxOnOver", "checkboxOffDisabled", and 
 
 ## Radio Buttons
 
-Radio buttons are merely checkboxes with circular images instead of square ones. Some UI toolkits want to make a distinction between the two, but there doesn't have to be. I believe the call for a RadioButton class is a pointless one.
+Radio buttons are merely checkboxes with circular images instead of square ones. Some UI toolkits want to make a distinction between the two, but there doesn't have to be. I believe the call for a RadioButton class is a pointless one.  
+![radio](https://user-images.githubusercontent.com/12948924/103441566-c5ad1680-4c03-11eb-9d90-ebfdbbe95d7d.png)
+![radio-checked](https://user-images.githubusercontent.com/12948924/103441568-c8a80700-4c03-11eb-84f5-e88cf15012d3.png)
+![radio-pressed](https://user-images.githubusercontent.com/12948924/103441573-cb0a6100-4c03-11eb-94ba-d0e2f827057d.png)
+![radio-checked-pressed](https://user-images.githubusercontent.com/12948924/103441574-ccd42480-4c03-11eb-8812-bc24dfc49043.png)
 
 # Button Groups
-But how do you get the _behavior_ of a radio button if you don't have a RadioButton class? Usually you can only select one radio in a group of radio buttons. The simple answer is the ButtonGroup. ButtonGroup can collect any assortment of buttons and apply rules to them.
+But how do you get the _behavior_ of a radio button if you don't have a RadioButton class? Usually you can only select one radio in a group of radio buttons. The simple answer is the ButtonGroup. ButtonGroup can collect any assortment of buttons and apply rules to them. All Checkboxes are TextButtons, so they qualify.
+```java
+ButtonGroup buttonGroup = new ButtonGroup();
+
+CheckBox checkBox = new CheckBox("Choice 1", skin, "radio");
+root.add(checkBox);
+buttonGroup.add(checkBox);
+
+root.row();
+checkBox = new CheckBox("Choice 2", skin, "radio");
+root.add(checkBox);
+buttonGroup.add(checkBox);
+
+root.row();
+checkBox = new CheckBox("Choice 3", skin, "radio");
+root.add(checkBox);
+buttonGroup.add(checkBox);
+```
 
 # Further Steps
 A major component to the interactive UI widgets you've learned is text, but what if you only wanted to display some basic information? Continue with [03  Labels and TextTooltips](https://github.com/raeleus/skin-composer/wiki/Labels-and-TextTooltips) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
