@@ -47,7 +47,7 @@ Containers, stacks, horizontal groups, vertical groups.
 External libraries, creating your own widgets. 
 
 ## [15 - Actions](https://github.com/raeleus/skin-composer/wiki/Actions)
-External libraries, creating your own widgets. 
+Using Actions to make an animated menu.
 
 ## [16 - Skin JSON](https://github.com/raeleus/skin-composer/wiki/Skin-JSON)
 Exploring Skin JSON's and tricks/techniques with the libGDX skin loader
