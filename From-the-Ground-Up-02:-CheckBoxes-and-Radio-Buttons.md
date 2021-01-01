@@ -1,19 +1,19 @@
 CheckBox actually inherits from [TextButton](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-01:-Buttons), so you can apply the techniques from the [previous tutorial](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up-01:-Buttons) to these widgets. In fact, CheckBox behaves almost exactly like ImageTextButton, making the class redundant. Nevertheless, some checkbox techniques can be learned in this space.
 
 # CheckboxStyle
-Unselected checkboxes usually have an empty square followed by text. "checkboxOff" is the drawable for the empty box.  
-![checkbox](https://user-images.githubusercontent.com/12948924/103441178-fb043500-4c00-11eb-9dfa-f763eab3e021.png)
+Unselected checkboxes usually have an empty square followed by text. "checkboxOff" is the drawable for the empty box. Notice that you have to add some white space to the right of the image to ensure that the text is not pressed up against the graphic.  
+![checkbox](https://user-images.githubusercontent.com/12948924/103441473-0eb09b00-4c03-11eb-81f3-44dd91c692bb.png)
 
 "font" is the font you wish to use for the text. As with TextButton, you can color the font based on the state with "fontColor", "downFontColor", and the like.
 
 When the checkbox is selected, it usually has a tick mark in it. This can be a check mark, an "x", a square, or whatever fits your fancy. Set this Drawable as your "checkboxOn" value.  
-![checkbox-pressed](https://user-images.githubusercontent.com/12948924/103441196-1bcc8a80-4c01-11eb-8aa2-2c275c3e9658.png)
+![checkbox-checked](https://user-images.githubusercontent.com/12948924/103441474-1a9c5d00-4c03-11eb-9e6b-e1ba4ea4aa9b.png)
 
-Similarly, set the "checkboxOver", "checkboxOnOver", "checkboxOnDisabled", and "checkboxOffDisabled" fields to their corresponding values.  
-![checkbox-over](https://user-images.githubusercontent.com/12948924/103441214-43bbee00-4c01-11eb-8a8a-0f60542124d9.png)
-![checkbox-pressed-over](https://user-images.githubusercontent.com/12948924/103441220-5504fa80-4c01-11eb-89cf-e010b7001166.png)
-
-
+Similarly, set the "checkboxOver", "checkboxOnOver", "checkboxOffDisabled", and "checkboxOnDisabled" fields to their corresponding values.  
+![checkbox-pressed](https://user-images.githubusercontent.com/12948924/103441477-2556f200-4c03-11eb-9895-4eebd1c89c05.png)
+![checkbox-checked-pressed](https://user-images.githubusercontent.com/12948924/103441481-2b4cd300-4c03-11eb-9a10-218520d87bef.png)
+![checkbox-pressed](https://user-images.githubusercontent.com/12948924/103441509-5cc59e80-4c03-11eb-956c-f946b87ca4cf.png)
+![checkbox-checked-pressed](https://user-images.githubusercontent.com/12948924/103441526-7ebf2100-4c03-11eb-934f-3fa4e6830b75.png)
 
 ## Radio Buttons
 
