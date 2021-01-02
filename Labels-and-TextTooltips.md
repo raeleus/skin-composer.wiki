@@ -79,6 +79,27 @@ label.addListener(textTooltip);
 An optional parameter is the wrapWidth. Set a width to automatically make text go to the next line, or set it to 0 for no wrap.  
 ![tooltip-wrap](https://user-images.githubusercontent.com/12948924/103462449-18f19880-4cda-11eb-9014-975523b3ca4c.png)
 
+libGDX's implementation of the Tooltip widget is pretty testy. The default options seem poorly planned. For instance, it takes a really long time for the tooltip to appear when you mouse over. There is a parameter you can set to avoid this.
+```java
+textTooltip.setInstant(true);
+```
+
+## Tooltip Manager
+
+It would be incredibly irksome to have to set that option for every single tooltip. Thankfully, there is a default Tooltip Manager that you can configure to change multiple timings of the tooltip.
+
+```java
+TooltipManager tm = TooltipManager.getInstance();
+```
+
+To apply the instant change listed above to all tooltips, write the following lines. Notice that you must call #hideAll() to apply the change.
+```java
+tm.initialTime = 0;
+tm.hideAll();
+```
+
+There are many more configuration options available in TooltipManager with varying levels of usefulness and intuitiveness. I personally opted to create my own widget so that I have complete control over the behavior. Consider reading about [how to create custom widgets](https://github.com/raeleus/skin-composer/wiki/Custom-Widgets) if you want to go down this route too.
+
 # TypingLabel
 
 TypingLabel lets you achieve animated effects while keeping the same functionality as a typical Label. It's compatible across all backends. You must add the dependency to your project.  
