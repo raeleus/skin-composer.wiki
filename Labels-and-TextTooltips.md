@@ -2,7 +2,8 @@ Labels make working with fonts easier within your UI's. They give you options fo
 
 # LabelStyle
 
-Labels take a [BitmapFont](https://github.com/raeleus/skin-composer/wiki/Fonts) and an optional Color and background [Drawable](https://github.com/raeleus/skin-composer/wiki/Drawables). For your basic labels, design your font with a white fill. This way you can tint the label via a style or through code. Background is seldom used, however consider using it if you want a label to stand out like a special heading.
+Labels take a [BitmapFont](https://github.com/raeleus/skin-composer/wiki/Fonts) and an optional Color and background [Drawable](https://github.com/raeleus/skin-composer/wiki/Drawables). For your basic labels, design your font with a white fill. This way you can tint the label via a style or through code. Background is seldom used, however consider using it if you want a label to stand out like a special heading.  
+![font-export](https://user-images.githubusercontent.com/12948924/103459994-bbece700-4cc7-11eb-8a50-c7f17039ca56.png)
 
 If you want to apply an underline to a font, a great technique for that is to set an underline 9patch to the background.
 
