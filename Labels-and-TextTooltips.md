@@ -2,11 +2,14 @@ Labels make working with fonts easier within your UI's. They give you options fo
 
 # LabelStyle
 
-Labels take a [BitmapFont](https://github.com/raeleus/skin-composer/wiki/Fonts) and an optional Color and background [Drawable](https://github.com/raeleus/skin-composer/wiki/Drawables). For your basic labels, design your font with a white fill. This way you can tint the label via a style or through code. Background is seldom used, however consider using it if you want a label to stand out like a special heading.  
+Labels take a [BitmapFont](https://github.com/raeleus/skin-composer/wiki/Fonts) and an optional Color and background [Drawable](https://github.com/raeleus/skin-composer/wiki/Drawables). For your basic labels, design your font with a white fill. This way you can tint the label via a style or through code.  
 ![font-export](https://user-images.githubusercontent.com/12948924/103459994-bbece700-4cc7-11eb-8a50-c7f17039ca56.png)
 
+Background is seldom used, however consider using it if you want a label to stand out like a special heading.  
+![image](https://user-images.githubusercontent.com/12948924/103461088-636e1780-4cd0-11eb-9f27-9020b737ad56.png)
+
 If you want to apply an underline to a font, a great technique for that is to set an underline 9patch to the background.  
-![link](https://user-images.githubusercontent.com/12948924/103460566-0a9c8000-4ccc-11eb-8194-1f54ec1e908d.png)
+![link](https://user-images.githubusercontent.com/12948924/103460566-0a9c8000-4ccc-11eb-8194-1f54ec1e908d.png) ![image](https://user-images.githubusercontent.com/12948924/103461069-2e61c500-4cd0-11eb-9956-ee874aeb9744.png)
 
 Choose a color for your style and make a new style for every predetermined color you wish to use. Or, you can leave the color field blank. This allows you to dynamically color the label via the [Color Markup Language](https://github.com/libgdx/libgdx/wiki/Color-Markup-Language) as seen below.
 
@@ -20,8 +23,19 @@ root.add(label);
 # Label Layout
 
 Don't confuse label alignment with cell alignment. These features will work in tandem to achieve different effects. For example, the cell is aligned to the right.
+```java
+Label label = new Label("This is a\nright aligned cell.", skin);
+root.add(label).right().expandX();
+```
+![right-aligned-cell](https://user-images.githubusercontent.com/12948924/103461216-91079080-4cd1-11eb-8c3e-3e9e3d177a0d.png)
 
 Now the text is aligned to the right.
+```java
+Label label = new Label("This is a\nright aligned label.", skin);
+label.setAlignment(Align.right);
+root.add(label);
+```
+![right-aligned-label](https://user-images.githubusercontent.com/12948924/103461224-a086d980-4cd1-11eb-9be0-98de73926ed2.png)
 
 ## Ellipses and Word Wrap
 
