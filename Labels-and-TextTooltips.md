@@ -39,7 +39,20 @@ root.add(label);
 
 ## Ellipses and Word Wrap
 
-You need to design your UI's to accommodate different screen resolutions and allow for independent resizing of widgets. That means your labels are going to need to resize too. If you do nothing, they will run off the screen or overlap other widgets. An easy solution is to just cut off the text and use ellipses to indicate that there is more text to be read.
+You need to design your UI's to accommodate different screen resolutions and allow for independent resizing of widgets. That means your labels are going to need to resize too. If you do nothing, they will run off the screen or overlap other widgets.
+```java
+Label label = new Label("This is a long label that is going to be cut off in some horrible, unspeakable way", skin);
+root.add(label);
+```
+![cut-off](https://user-images.githubusercontent.com/12948924/103461583-53583700-4cd4-11eb-951e-59185a3ea04d.png)
+
+An easy solution is to just cut off the text and use ellipses to indicate that there is more text to be read. Notice that you have to specify a width for the label or through the parent of the widget.
+```java
+Label label = new Label("This is a long label that will not be cut off in some horrible, unspeakable way", skin);
+label.setEllipsis(true);
+root.add(label).width(400);
+```
+![ellipsis](https://user-images.githubusercontent.com/12948924/103461589-6408ad00-4cd4-11eb-8c0a-23cd37109754.png)
 
 Ellipses are fine, but that insufficient for important data that the user needs to see. You can automatically wrap to new lines via the word wrap feature.
 
