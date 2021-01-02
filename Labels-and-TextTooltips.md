@@ -55,6 +55,12 @@ root.add(label).width(400);
 ![ellipsis](https://user-images.githubusercontent.com/12948924/103461589-6408ad00-4cd4-11eb-8c0a-23cd37109754.png)
 
 Ellipses are fine, but that insufficient for important data that the user needs to see. You can automatically wrap to new lines via the word wrap feature.
+```java
+Label label = new Label("This is a long label that will not be cut off in some horrible, unspeakable way", skin);
+label.setWrap(true);
+root.add(label).growX();
+```
+![wrap](https://user-images.githubusercontent.com/12948924/103461771-b0082180-4cd5-11eb-8ce1-0a6c4441796d.png)
 
 # TextTooltip
 
