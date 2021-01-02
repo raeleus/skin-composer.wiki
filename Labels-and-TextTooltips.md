@@ -81,7 +81,8 @@ An optional parameter is the wrapWidth. Set a width to automatically make text g
 
 # TypingLabel
 
-TypingLabel lets you achieve animated effects while keeping the same functionality as a typical Label. It's compatible across all backends. You must add the dependency to your project.
+TypingLabel lets you achieve animated effects while keeping the same functionality as a typical Label. It's compatible across all backends. You must add the dependency to your project.  
+![image](https://user-images.githubusercontent.com/12948924/103462508-83a2d400-4cda-11eb-9b3a-2e652cc859c4.png)
 
 See the [TypingLabel](https://github.com/rafaskb/typing-label) documentation for more details.
 
