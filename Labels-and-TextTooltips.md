@@ -64,9 +64,20 @@ root.add(label).growX();
 
 # TextTooltip
 
-TextTooltipStyle has very simple requirements. All you need to do is provide a valid LabelStyle and provide a background Drawable. An optional parameter is the wrapWidth. Set a width to automatically make text go to the next line, or set it to 0 for no wrap.
+TextTooltipStyle has very simple requirements. All you need to do is provide a valid LabelStyle and provide a background Drawable.  
+![rect](https://user-images.githubusercontent.com/12948924/103462132-0c6c4080-4cd8-11eb-926b-728d1a33524a.png)
 
 You don't add the TextTooltip to the Table or the Stage. Instead, you add it like an EventListener to your widgets. When you mouse over, it fades in as you would expect.
+```java
+Label label = new Label("MOUSE OVER ME", skin);
+root.add(label);
+TextTooltip textTooltip = new TextTooltip("Very vital tooltip information", skin);
+label.addListener(textTooltip);
+```
+![tooltip](https://user-images.githubusercontent.com/12948924/103462050-76381a80-4cd7-11eb-9b89-22d00e325fd3.png)
+
+An optional parameter is the wrapWidth. Set a width to automatically make text go to the next line, or set it to 0 for no wrap.  
+![tooltip-wrap](https://user-images.githubusercontent.com/12948924/103462449-18f19880-4cda-11eb-9014-975523b3ca4c.png)
 
 # TypingLabel
 
