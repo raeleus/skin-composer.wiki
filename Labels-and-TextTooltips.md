@@ -8,15 +8,20 @@ Labels take a [BitmapFont](https://github.com/raeleus/skin-composer/wiki/Fonts) 
 If you want to apply an underline to a font, a great technique for that is to set an underline 9patch to the background.  
 ![link](https://user-images.githubusercontent.com/12948924/103460566-0a9c8000-4ccc-11eb-8194-1f54ec1e908d.png)
 
-Choose a color for your style and make a new style for every predetermined color you wish to use. Or, you can leave the color field blank. This allows you to dynamically color the label via the Color Markup Language as seen below.
+Choose a color for your style and make a new style for every predetermined color you wish to use. Or, you can leave the color field blank. This allows you to dynamically color the label via the [Color Markup Language](https://github.com/libgdx/libgdx/wiki/Color-Markup-Language) as seen below.
+
+```java
+skin.get(LabelStyle.class).font.getData().markupEnabled = true;
+Label label = new Label("This [RED]is a test[] of the [#579dd8]Color Markup Language[].", skin);
+root.add(label);
+```
+![image](https://user-images.githubusercontent.com/12948924/103460754-c14d3000-4ccd-11eb-801d-20f9d9cd9257.png)
 
 # Label Layout
 
 Don't confuse label alignment with cell alignment. These features will work in tandem to achieve different effects. For example, the cell is aligned to the right.
 
 Now the text is aligned to the right.
-
-To use multiple colors in the same label, use the [Color Markup Language](https://github.com/libgdx/libgdx/wiki/Color-Markup-Language) in the String text.
 
 ## Ellipses and Word Wrap
 
