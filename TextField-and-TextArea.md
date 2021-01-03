@@ -25,7 +25,7 @@ TextFieldStyle can be applied to both TextField and TextArea. You just have to m
 
 TextFields have a default preferred width of 150. Make sure to specify a width if you want a different size.
 ```java
-TextField textField = new TextField("test", skin);
+TextField textField = new TextField("", skin);
 root.add(textField).width(300);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/103473909-80e3c580-4d52-11eb-8960-39588b44357b.png)
@@ -36,7 +36,12 @@ You can do some text manipulations to the text entered in the field.
 
 Password mode hides the text you type with a character of your choosing. This is usually the asterisk or the bullet symbol if you chose to add that to your font's supported characters.
 ```java
+TextField textField = new TextField("", skin);
+textField.setPasswordCharacter('*');
+textField.setPasswordMode(true);
+root.add(textField).width(300);
 ```
+![image](https://user-images.githubusercontent.com/12948924/103481378-7693ec80-4d8f-11eb-8294-f973d2ebbae6.png)
 
 If you want to toy around with the default behaviors, you can change the key repeat time. See the static fields "keyRepeatTime" and "keyRepeatInitialTime".
 
