@@ -1,8 +1,9 @@
-TextField is a great way to get String input from the user like a typical form. Tab traversals work and it can be set to behave like a password field as well. TextArea is the multi-line sibling to TextField.
+TextField is a great way to get String input from the user like any typical form. Traversing from field to field with the tab key works and it can be set to behave like a password field as well. TextArea is the multi-line sibling to TextField.
 
 # TextFieldStyle
 
-TextFields require a font and a "fontColor" to represent the text that the user types. There is also a separate field called "messageFont". Consider this a way to show hint text in the TextField when the user hasn't entered anything into the box. Typically, you'll choose a light color for the "messageFontColor" and a darker, more vivid color for the "fontColor".
+TextFields require a font and a "fontColor" to represent the text that the user types. There is also a separate field called "messageFont". Consider this a way to show hint text in the TextField when the user hasn't entered anything into the box. Typically, you'll choose a light color for the "messageFontColor" and a darker, more vivid color for the "fontColor". For these colors to really look the way they're supposed to, make sure the font bitmap is colored white.  
+![font](https://user-images.githubusercontent.com/12948924/103467832-00987280-4d08-11eb-8712-2954a47f1ae5.png)
 
 You should set a background to represent the box for the TextField. Users often associate white boxes with a dark outline as something you can type in. Make sure to accommodate for some padding to ensure that the text doesn't seem squished against the border in your [NinePatch](https://github.com/raeleus/skin-composer/wiki/Nine-Patches).
 
