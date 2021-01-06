@@ -22,6 +22,18 @@ To indicate what characters the user has highlighted, you need to specify the "s
 TextFieldStyle can be applied to both TextField and TextArea. You just have to make sure that your TextField Drawable can be stretched horizontally and vertically.
 
 # Layout
+This is a TextField.
+```java
+TextField textField = new TextField("", skin);
+root.add(textField);
+```
+
+Using TextArea is nearly identical. You can specify how many lines are visible by default.
+```java
+TextArea textArea = new TextArea("", skin);
+textArea.setPrefRows(5);
+root.add(textArea);
+```
 
 TextFields have a default preferred width of 150. Make sure to specify a width if you want a different size.
 ```java
@@ -42,10 +54,6 @@ textField.setPasswordMode(true);
 root.add(textField).width(300);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/103481378-7693ec80-4d8f-11eb-8294-f973d2ebbae6.png)
-
-If you want to toy around with the default behaviors, you can change the key repeat time. See the static fields "keyRepeatTime" and "keyRepeatInitialTime".
-
-Using TextArea is nearly identical.
 
 TextFields are automatically programmed to traverse to the next field to the right and below. If you don't like this order, you can override this functionality.
 ```java
@@ -106,6 +114,7 @@ private void nextTextField(boolean up) {
     stage.setKeyboardFocus(textFields.get(index));
 }
 ```
+![Untitled-1](https://user-images.githubusercontent.com/12948924/103728105-e83b8880-4f91-11eb-910d-8fd33ed29c6f.png)
 
 You can simply disable focusTraversal if you don't need it.
 ```java
