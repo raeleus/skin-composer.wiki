@@ -28,7 +28,7 @@ TextField textField = new TextField("", skin);
 root.add(textField);
 ```
 
-Using TextArea is nearly identical. You can specify how many lines are visible by default.
+Using TextArea is nearly identical, however you can input more than single line of text. You can specify how many lines are visible by default.
 ```java
 TextArea textArea = new TextArea("", skin);
 textArea.setPrefRows(5);
@@ -42,9 +42,14 @@ root.add(textField).width(300);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/103473909-80e3c580-4d52-11eb-8960-39588b44357b.png)
 
-You can do some text manipulations to the text entered in the field.
+You can select text in a TextField programatically, but you won't be able to see it unless the keyboard focus is set.
 ```java
+TextField textField = new TextField("Text needs to be selected in this sentence.", skin);
+textField.setSelection(17, 25);
+root.add(textField).growX();
+stage.setKeyboardFocus(textField);
 ```
+![image](https://user-images.githubusercontent.com/12948924/103729162-9ea06d00-4f94-11eb-8232-70ce71127ed3.png)
 
 Password mode hides the text you type with a character of your choosing. This is usually the asterisk or the bullet symbol if you chose to add that to your font's supported characters.
 ```java
