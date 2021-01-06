@@ -48,8 +48,16 @@ If you want to toy around with the default behaviors, you can change the key rep
 Using TextArea is nearly identical.
 
 TextFields are automatically programmed to traverse to the next field to the right and below. If you don't like this order, you can override this functionality.
+```java
+
+```
 
 You can simply disable focusTraversal if you don't need it.
+```java
+TextField textField = new TextField("text", skin);
+textField.setFocusTraversal(false);
+root.add(textField);
+```
 
 # Further Steps
 Continuing on the focus with font based widgets, proceed learning with chapter [05 - Tree and List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
