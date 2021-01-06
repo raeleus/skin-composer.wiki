@@ -49,7 +49,62 @@ Using TextArea is nearly identical.
 
 TextFields are automatically programmed to traverse to the next field to the right and below. If you don't like this order, you can override this functionality.
 ```java
+private Array<TextField> textFields = new Array<>();
+private int index;
 
+@Override
+public void create () {
+    ...
+    TextField one = new TextField("", skin) {
+        @Override
+        public void next(boolean up) {
+            nextTextField(up);
+        }
+    };
+    root.add(one);
+
+    TextField four = new TextField("", skin) {
+        @Override
+        public void next(boolean up) {
+            nextTextField(up);
+        }
+    };
+    root.add(four);
+    
+    root.row();
+    TextField two = new TextField("", skin) {
+        @Override
+        public void next(boolean up) {
+            nextTextField(up);
+        }
+    };
+    root.add(two);
+    
+    root.row();
+    TextField three = new TextField("", skin) {
+        @Override
+        public void next(boolean up) {
+            nextTextField(up);
+        }
+    };
+    root.add(three);
+
+    textFields.add(one);
+    textFields.add(two);
+    textFields.add(three);
+    textFields.add(four);
+}
+
+private void nextTextField(boolean up) {
+    if (up) {
+        index--;
+        if (index < 0) index = textFields.size - 1;
+    } else {
+        index++;
+        if (index == textFields.size) index = 0;
+    }
+    stage.setKeyboardFocus(textFields.get(index));
+}
 ```
 
 You can simply disable focusTraversal if you don't need it.
