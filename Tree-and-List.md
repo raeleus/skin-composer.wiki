@@ -1,14 +1,16 @@
 Using Trees and Lists is a great way to organize selectable data. List is usually used as an element of a SelectBox, however it can still be used on its own. Trees can organize data like an expandable file explorer.
 
 # ListStyle
-The "background" drawable is the box that contains the entire contents of the widget.  
+The "background" drawable is the box that contains the entire contents of the widget. Do not add too much padding here or your selections will look a little odd.  
 ![list](https://user-images.githubusercontent.com/12948924/103980151-296b9e00-5134-11eb-8540-5ee3acc32ef3.png)
 
 Lists require a font to display their items. The user can click on any of the items to select it. To distinguish between selected and unselected items, set the "fontColorSelected" and "fontColorUnselected" color fields.  
 ![font](https://user-images.githubusercontent.com/12948924/103978722-f7a50800-5130-11eb-9613-aaed70c7de72.png)
 
-Another way to make selected items stand out, you can specify a "selection" drawable. It could technically be a single pixel sized image that will be stretched, however you'll want to add some padding to your selection drawable if you find your text getting squished against the background.  
+Another way to make selected items stand out, you can specify a "selection" drawable. It could technically be a single pixel sized image that will be stretched, however you'll want to add some padding to your selection drawable if you find your text getting squished against the background. You can also add "over" and "down" drawables for when the user mouses over and clicks on these items.  
 ![selection](https://user-images.githubusercontent.com/12948924/103980076-05a85800-5134-11eb-9e06-df212e6b2c75.png)
+
+
 
 # List Layout
 
