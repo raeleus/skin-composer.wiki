@@ -71,6 +71,12 @@ The main purpose of the Tree widget is to expand and collapse data. To properly 
 ![plus](https://user-images.githubusercontent.com/12948924/104110770-afe8c280-528f-11eb-9679-099803c64c32.png)
 ![minus](https://user-images.githubusercontent.com/12948924/104110774-b9722a80-528f-11eb-8d92-fd35676a7699.png)
 
+You can also specify mouse-over variations with plusOver and minusOver.  
+![tree-minus_13](https://user-images.githubusercontent.com/12948924/104110829-5c2aa900-5290-11eb-9761-b16dbf2b2358.png)
+![tree-plus_13](https://user-images.githubusercontent.com/12948924/104110831-62208a00-5290-11eb-97f7-979b748686e8.png)
+
+
+
 # Tree Layout
 
 # Further steps
