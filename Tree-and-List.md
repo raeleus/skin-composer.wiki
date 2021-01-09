@@ -75,7 +75,9 @@ You can also specify mouse-over variations with plusOver and minusOver.
 ![tree-minus_13](https://user-images.githubusercontent.com/12948924/104110829-5c2aa900-5290-11eb-9761-b16dbf2b2358.png)
 ![tree-plus_13](https://user-images.githubusercontent.com/12948924/104110831-62208a00-5290-11eb-97f7-979b748686e8.png)
 
-
+There are also fields for "background" and "over" if you want to add some style to each line. I don't find this incredibly useful unless you want the tree items to be selectable. In that case, make sure to fill something in for the "selection" field.  
+![list](https://user-images.githubusercontent.com/12948924/104110955-cd1e9080-5291-11eb-9554-80bb23a37cba.png)
+![list-selection](https://user-images.githubusercontent.com/12948924/104110962-d7d92580-5291-11eb-8ef8-7d680b17b079.png)
 
 # Tree Layout
 
