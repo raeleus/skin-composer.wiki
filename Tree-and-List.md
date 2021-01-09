@@ -18,15 +18,21 @@ List<String> list = new List(skin);
 list.setItems(new String[] {"selection one", "selection two", "selection three"});
 root.add(list);
 ```
-![image](https://user-images.githubusercontent.com/12948924/104105513-78fcb780-5263-11eb-81a5-dfd8f3775e3a.png)
+![image](https://user-images.githubusercontent.com/12948924/104105842-f295a500-5265-11eb-9e9e-07393d385585.png)
 
 List accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display inside the list.
 ```java
 List list = new List(skin);
-list.setItems(new Object[] {"string", new Label("label", skin), skin.getDrawable("button")});
+list.setItems(new Object[] {"string", new Label("label", skin), skin.getDrawable("button-normal")});
 root.add(list);
 ```
-![image](https://user-images.githubusercontent.com/12948924/104105537-b3feeb00-5263-11eb-93df-372b81b62e10.png)
+![image](https://user-images.githubusercontent.com/12948924/104105878-486a4d00-5266-11eb-833d-f03379e646fd.png)
+
+List aligns to the left by default. There are times I like to set the alignment to the center especially if it's part of a SelectBox.
+```java
+list.setAlignment(Align.center);
+```
+![image](https://user-images.githubusercontent.com/12948924/104105661-84041780-5264-11eb-9793-c4842dd38c3c.png)
 
 # TreeStyle
 
