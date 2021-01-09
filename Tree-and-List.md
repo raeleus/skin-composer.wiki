@@ -20,6 +20,12 @@ root.add(list);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104105842-f295a500-5265-11eb-9e9e-07393d385585.png)
 
+List aligns to the left by default. There are times I like to set the alignment to the center especially if it's part of a SelectBox that is centered.
+```java
+list.setAlignment(Align.center);
+```
+![image](https://user-images.githubusercontent.com/12948924/104105661-84041780-5264-11eb-9793-c4842dd38c3c.png)
+
 List accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display inside the list.
 ```java
 List list = new List(skin);
@@ -28,11 +34,24 @@ root.add(list);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104105878-486a4d00-5266-11eb-833d-f03379e646fd.png)
 
-List aligns to the left by default. There are times I like to set the alignment to the center especially if it's part of a SelectBox.
+Having a List of a specific type can be very useful when you need to use the selected Object to do a task.
 ```java
-list.setAlignment(Align.center);
+final List<Drawable> list = new List(skin);
+list.setItems(new Drawable[] {skin.getDrawable("checkbox"), skin.getDrawable("radio"), skin.getDrawable("button-normal")});
+root.add(list);
+
+root.row();
+final Image image = new Image();
+root.add(image).space(10);
+
+list.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        image.setDrawable(list.getSelected());
+    }
+});
 ```
-![image](https://user-images.githubusercontent.com/12948924/104105661-84041780-5264-11eb-9793-c4842dd38c3c.png)
+![suAJByPHPn](https://user-images.githubusercontent.com/12948924/104106088-d1ce4f00-5267-11eb-8dbe-a42be5c93c50.gif)
 
 # TreeStyle
 
