@@ -14,8 +14,18 @@ Another way to make selected items stand out, you can specify a "selection" draw
 
 
 # List Layout
+If you just need a simple list with a few text options, it's easy enough to use #setItems() to do so.
+```java
 
-List accepts Objects, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display in any reasonable way. 
+```
+
+List accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display inside the list.
+```java
+List list = new List(skin);
+list.setItems(new Object[] {"string", new Label("label", skin), skin.getDrawable("button")});
+root.add(list);
+```
+![image](https://user-images.githubusercontent.com/12948924/104081890-9d667e80-51e6-11eb-9887-1998893073cc.png)
 
 # TreeStyle
 
