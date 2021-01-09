@@ -26,6 +26,15 @@ list.setAlignment(Align.center);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104105661-84041780-5264-11eb-9793-c4842dd38c3c.png)
 
+Little known fact: you can set a list to automatically select an entry as the user types the words. This requires the list to be clicked on or have keyboard focus assigned to it programmatically. Notice that you can completely type "aab" and selection will shift from "aaa" to "aab" appropriately.
+```java
+List<String> list = new List(skin);
+list.setItems(new String[] {"aaa", "aab", "bbb", "ccc", "ddd"});
+list.setTypeToSelect(true);
+root.add(list);
+stage.setKeyboardFocus(list);
+```
+
 List accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display inside the list.
 ```java
 List list = new List(skin);
