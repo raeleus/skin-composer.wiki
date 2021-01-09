@@ -11,12 +11,12 @@ Another way to make selected items stand out, you can specify a "selection" draw
 ![selection](https://user-images.githubusercontent.com/12948924/103980076-05a85800-5134-11eb-9e06-df212e6b2c75.png)  
 ![padding-example](https://user-images.githubusercontent.com/12948924/104080683-52486d80-51de-11eb-912b-bb1f5a5dd527.png)
 
-
-
 # List Layout
 If you just need a simple list with a few text options, it's easy enough to use #setItems() to do so.
 ```java
-
+List<String> list = new List(skin);
+list.setItems(new String[] {"selection one", "selection two", "selection three"});
+root.add(list);
 ```
 
 List accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display inside the list.
