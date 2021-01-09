@@ -8,7 +8,8 @@ Lists require a font to display their items. The user can click on any of the it
 ![font](https://user-images.githubusercontent.com/12948924/103978722-f7a50800-5130-11eb-9613-aaed70c7de72.png)
 
 Another way to make selected items stand out, you can specify a "selection" drawable. It could technically be a single pixel sized image that will be stretched, however you'll want to add some padding to your selection drawable if you find your text getting squished against the background. You can also add "over" and "down" drawables for when the user mouses over and clicks on these items.  
-![selection](https://user-images.githubusercontent.com/12948924/103980076-05a85800-5134-11eb-9e06-df212e6b2c75.png)
+![selection](https://user-images.githubusercontent.com/12948924/103980076-05a85800-5134-11eb-9e06-df212e6b2c75.png)  
+![padding-example](https://user-images.githubusercontent.com/12948924/104080683-52486d80-51de-11eb-912b-bb1f5a5dd527.png)
 
 
 
