@@ -18,6 +18,7 @@ List<String> list = new List(skin);
 list.setItems(new String[] {"selection one", "selection two", "selection three"});
 root.add(list);
 ```
+![image](https://user-images.githubusercontent.com/12948924/104105513-78fcb780-5263-11eb-81a5-dfd8f3775e3a.png)
 
 List accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a list and expect them to display inside the list.
 ```java
@@ -25,7 +26,7 @@ List list = new List(skin);
 list.setItems(new Object[] {"string", new Label("label", skin), skin.getDrawable("button")});
 root.add(list);
 ```
-![image](https://user-images.githubusercontent.com/12948924/104081890-9d667e80-51e6-11eb-9887-1998893073cc.png)
+![image](https://user-images.githubusercontent.com/12948924/104105537-b3feeb00-5263-11eb-93df-372b81b62e10.png)
 
 # TreeStyle
 
