@@ -81,6 +81,8 @@ There are also fields for "background" and "over" if you want to add some style 
 
 # Tree Layout
 
+Implementing a Tree widget in your UI isn't exactly a straightforward process. 
+
 # Further steps
 
 Widgets often extend past the limited bounds of their parent and you need a way to contain them. Proceed with the next chapter, [06 - ScrollPane](https://github.com/raeleus/skin-composer/wiki/ScrollPane) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
