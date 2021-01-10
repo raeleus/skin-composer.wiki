@@ -81,7 +81,46 @@ There are also fields for "background" and "over" if you want to add some style 
 
 # Tree Layout
 
-Implementing a Tree widget in your UI isn't exactly a straightforward process. 
+Implementing a Tree widget in your UI isn't exactly a straightforward process.  
+```java
+@Override
+public void create () {
+    ...
+    Tree tree = new Tree(skin);
+
+    Label label = new Label("Folder", skin);
+    BasicNode node = new BasicNode(label);
+
+    label = new Label("child1", skin);
+    BasicNode node1 = new BasicNode(label);
+    node.add(node1);
+
+    label = new Label("child2", skin);
+    node1 = new BasicNode(label);
+    node.add(node1);
+    tree.add(node);
+
+    label = new Label("Folder2", skin);
+    node = new BasicNode(label);
+
+    label = new Label("child1", skin);
+    node1 = new BasicNode(label);
+    node.add(node1);
+
+    label = new Label("child2", skin);
+    node1 = new BasicNode(label);
+    node.add(node1);
+    tree.add(node);
+    root.add(tree);
+    stage.addActor(root);
+}
+
+public static class BasicNode extends Tree.Node {
+    public BasicNode(Actor actor) {
+        super(actor);
+    }
+}
+```
 
 # Further steps
 
