@@ -81,7 +81,7 @@ There are also fields for "background" and "over" if you want to add some style 
 
 # Tree Layout
 
-Implementing a Tree widget in your UI isn't exactly a straightforward process.  
+Implementing a Tree widget in your UI isn't exactly a straightforward process. You need to make a subclass of Tree.Node  
 ```java
 @Override
 public void create () {
