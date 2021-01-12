@@ -174,6 +174,11 @@ tree.setYSpacing(10);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104324355-2e19b480-549c-11eb-9572-914207bf3421.png)
 
+If you want your tree to have all nodes visible, you'll want to use Tree#expandAll(). Remember to use this after you define all your nodes or it will not work.
+```java
+tree.expandAll();
+```
+
 # Further steps
 
 Widgets often extend past the limited bounds of their parent and you need a way to contain them. Proceed with the next chapter, [06 - ScrollPane](https://github.com/raeleus/skin-composer/wiki/ScrollPane) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
