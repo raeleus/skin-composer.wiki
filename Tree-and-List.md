@@ -160,6 +160,14 @@ public class TextNode extends Tree.Node<TextNode, String, Label> {
 }
 ```
 
+You can set the icon of a particular node.
+```java
+node1.setIcon(skin.getDrawable("icon"));
+```
+![image](https://user-images.githubusercontent.com/12948924/104323895-94520780-549b-11eb-83fc-f5a9b14a536b.png)
+
+
+
 # Further steps
 
 Widgets often extend past the limited bounds of their parent and you need a way to contain them. Proceed with the next chapter, [06 - ScrollPane](https://github.com/raeleus/skin-composer/wiki/ScrollPane) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
