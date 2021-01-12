@@ -63,7 +63,7 @@ list.addListener(new ChangeListener() {
 ![suAJByPHPn](https://user-images.githubusercontent.com/12948924/104106088-d1ce4f00-5267-11eb-8dbe-a42be5c93c50.gif)
 
 # TreeStyle
-The main purpose of the Tree widget is to expand and collapse data. To properly convey this, you need drawables as icons for the Plus and Minus fields. If you're trying to convey a file directory, for example, you'll use folder graphics to represent this. If it's a drop down bulleted list, simple arrows or plus/minus icons will be enough.  
+The main purpose of the Tree widget is to expand and collapse data. To properly convey this, you need drawables as icons for the "plus" and "minus" fields. If you're trying to convey a file directory, for example, you'll use folder graphics to represent this. If it's a drop down bulleted list, simple arrows or plus/minus icons will be enough.  
 ![tree-plus](https://user-images.githubusercontent.com/12948924/104110800-f9d1a880-528f-11eb-9f9e-b1d4d7b02805.png)
 ![tree-minus](https://user-images.githubusercontent.com/12948924/104110802-0229e380-5290-11eb-8fdc-024c38a3e453.png)  
 ![tree-minus_00](https://user-images.githubusercontent.com/12948924/104110743-6f894480-528f-11eb-8fab-754a534efaa0.png)
