@@ -37,6 +37,10 @@ The default settings of the ScrollPane are more akin to the behavior found on mo
 ```java
 ```
 
+Often designers want to scroll the ScrollPane to an exact position.
+
+You can use ScrollPane for unorthodox uses such as a way to pan a map.
+
 # Further Steps
 
 The following chapter, [07 - SelectBox](https://github.com/raeleus/skin-composer/wiki/SelectBox), implements elements from List and ScrollPane. You can also return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
