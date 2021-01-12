@@ -121,6 +121,44 @@ public static class BasicNode extends Tree.Node {
     }
 }
 ```
+![image](https://user-images.githubusercontent.com/12948924/104268800-9f7c4780-5449-11eb-9949-e887b270cf37.png)
+
+Why is Node so complicated? It is designed this way so that the generic type parameters don't need to be specified repeatedly. This can simplify your code tremendously.
+
+```java
+@Override
+public void create () {
+    ...
+    Tree tree = new Tree(skin);
+    
+    TextNode node = new TextNode("Folder");
+    
+    TextNode node1 = new TextNode("child1");
+    node.add(node1);
+    
+    node1 = new TextNode("child2");
+    node.add(node1);
+    tree.add(node);
+    
+    node = new TextNode("Folder2");
+    
+    node1 = new TextNode("child1");
+    node.add(node1);
+    
+    node1 = new TextNode("child2");
+    node.add(node1);
+    tree.add(node);
+    root.add(tree);
+    stage.addActor(root);
+}
+
+public class TextNode extends Tree.Node<TextNode, String, Label> {
+    public TextNode(String text) {
+        super(new Label(text, skin));
+        setValue(text);
+    }
+}
+```
 
 # Further steps
 
