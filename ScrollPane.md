@@ -27,14 +27,13 @@ for (int i = 0; i < 100; i++) {
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104328902-2c9ebb00-54a1-11eb-8be6-715470616038.png)
 
-Why is there an unnecessary horizontal knob? You are beginning to see the complexity of working with ScrollPane. Call #validate() on widgets that need to recalculate their preferred width based on their children.
+Why is there an unnecessary horizontal knob? You are beginning to see the complexity of working with ScrollPane. Call #validate() on widgets that need to recalculate their preferred width based on their children. Do this after you have added your children.
 ```java
 scrollPane.validate();
 ```
+![image](https://user-images.githubusercontent.com/12948924/104329511-d4b48400-54a1-11eb-8c10-f2cf4e32fa09.png)
 
-Disabling these options is a simple operation. If you have content that requires dragging, you need to disable flick dragging. 
 
-If you don't have enough content to exceed the bounds of the scrollpane, the scrollbars are not displayed. This proves to be a problem when you have content that changes in size. The width of the content will vary widly as it tries to accommodate adding and removing the scrollbar.
 
 # Further Steps
 
