@@ -166,7 +166,13 @@ node1.setIcon(skin.getDrawable("icon"));
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104323895-94520780-549b-11eb-83fc-f5a9b14a536b.png)
 
-
+Tree has various options on spacing.
+```java
+tree.setIconSpacing(0, 10);
+tree.setIndentSpacing(50);
+tree.setYSpacing(10);
+```
+![image](https://user-images.githubusercontent.com/12948924/104324355-2e19b480-549c-11eb-9572-914207bf3421.png)
 
 # Further steps
 
