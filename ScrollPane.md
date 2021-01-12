@@ -33,7 +33,9 @@ scrollPane.validate();
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104329511-d4b48400-54a1-11eb-8c10-f2cf4e32fa09.png)
 
-
+The default settings of the ScrollPane are more akin to the behavior found on mobile apps. To make the ScrollPane more like traditional scroll panes in desktop apps, you'll want to disable a multitude of options. There are far too many options to modify, so it is suggested that you do some experimentation to make the best scroll suited to your needs.
+```java
+```
 
 # Further Steps
 
