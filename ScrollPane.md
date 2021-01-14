@@ -37,7 +37,7 @@ The default settings of the ScrollPane are more akin to the behavior found on mo
 ```java
 ```
 
-Often designers want to scroll the ScrollPane to a point in the view. You have to validate the ScrollPane for this to work. When you create a widget, it essentially is created at size 0. Half of 0 is still 0, thus not panning the view at all. #validate() calculates the actual dimensions.
+Often designers want to scroll the ScrollPane half way down the view (or to some other percentage). You have to validate the ScrollPane for this to work. When you create a widget, it essentially is created at size 0. Half of 0 is still 0, thus not panning the view at all. #validate() calculates the actual dimensions.
 ```java
 scrollPane.validate();
 scrollPane.setScrollPercentY(.5f);
@@ -45,7 +45,20 @@ scrollPane.updateVisualScroll(); //remove this line to animate the movement
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104606367-8a174100-5634-11eb-9a1d-a89600defca8.png)
 
-You may want to
+You may want to scroll to a specific position.
+```java
+TextButton scrollToButton = null;
+for (int i = 0; i < 100; i++) {
+    TextButton button = new TextButton("test " + i, skin);
+    if (i == 30) scrollToButton = button;
+    table.add(button);
+    table.row();
+}
+
+scrollPane.validate();
+scrollPane.scrollTo(0, scrollToButton.getY() - scrollToButton.getHeight() * .5f, 0, 0);
+scrollPane.updateVisualScroll(); //remove this line to animate the movement
+```
 
 You can use ScrollPane for unorthodox uses such as a way to pan a map.
 ```java
