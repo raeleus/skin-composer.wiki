@@ -57,9 +57,14 @@ scrollPane.updateVisualScroll(); //remove this line to animate the movement
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104681447-309c2a00-56a7-11eb-9747-c944fb8ee28d.png)
 
-You can use ScrollPane for unorthodox uses such as a way to pan a map.
+You can use ScrollPane for unorthodox uses such as a way to pan a map. There are a multitude of options to test.
 ```java
+Image image = new Image(new Texture(Gdx.files.internal("map.jpg")));
+ScrollPane scrollPane = new ScrollPane(image);
+scrollPane.setOverscroll(false, false);
+root.add(scrollPane);
 ```
+![Eer9G4eNwC](https://user-images.githubusercontent.com/12948924/104682228-0c414d00-56a9-11eb-8638-791913528972.gif)
 
 # Further Steps
 
