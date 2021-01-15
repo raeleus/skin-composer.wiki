@@ -5,9 +5,13 @@ When you have content that can be of an unexpected size, it is a great idea to s
 
 "corner" appears in the bottom-right corner of the widget if the knobs are specified.
 
-You need to specify the knobs if you want the user to able to click and drag the scroll bar on desktop. See "hScrollKnob" for horizontal scrolling and "vScrollKnob" for vertical scrolling.
+You need to specify the knobs if you want the user to able to click and drag the scroll bar on desktop. See "hScrollKnob" for horizontal scrolling and "vScrollKnob" for vertical scrolling.  
+![horizontal-scrollbar-knob](https://user-images.githubusercontent.com/12948924/104683452-cafe6c80-56ab-11eb-91b4-4a87afdbfbe0.png)
+![vertical-scrollbar-knob](https://user-images.githubusercontent.com/12948924/104683490-dce00f80-56ab-11eb-855a-e175ea13a5e5.png)
 
-If you want to have a background for those knobs, specify "hScroll" and "vScroll"
+If you want to have a background for those knobs, specify "hScroll" and "vScroll"  
+![horizontal-scrollbar](https://user-images.githubusercontent.com/12948924/104683537-f5e8c080-56ab-11eb-9f8d-8593d02d70a9.png)
+![vertical-scrollbar](https://user-images.githubusercontent.com/12948924/104683511-e8cbd180-56ab-11eb-9352-753fc8ba5db6.png)
 
 # ScrollPane Layout
 
