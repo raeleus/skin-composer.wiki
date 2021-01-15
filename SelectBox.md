@@ -9,7 +9,11 @@ selectBox.setItems(new String[] {"selection one", "selection two", "selection th
 root.add(selectBox);
 ```
 
-You can set the alignment of the text in the SelectBox. As it is comprised of a ScrollPane and a List, you should set the alignment of the List as well.
+You can set the alignment of the text in the SelectBox. As every SelectBox contains a List, you should set the alignment of the List as well.
+
+You can also change the settings of the ScrollPane that contains the List.
+
+You can actually select multiple items in a single SelectBox.
 
 As with List, SelectBox accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a SelectBox and expect them to display inside the list.
 
