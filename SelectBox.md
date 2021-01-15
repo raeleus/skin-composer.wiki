@@ -3,10 +3,21 @@
 ## ListStyle
 # SelectBox Layout
 This is a simple SelectBox.
+```java
+SelectBox<String> selectBox = new SelectBox<>(skin);
+selectBox.setItems(new String[] {"selection one", "selection two", "selection three"});
+root.add(selectBox);
+```
+
+You can set the alignment of the text in the SelectBox. As it is comprised of a ScrollPane and a List, you should set the alignment of the List as well.
+
+As with List, SelectBox accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a SelectBox and expect them to display inside the list.
+
+Having a SelectBox of a specific type can be very useful when you need to use the selected Object to do a task.
 
 I use a special listener to apply a hand image when mousing over a widget.
 
-If you want to apply a listener like that with a SelectBox, you need to apply it to its child widgets as well.
+If you want to apply a listener like that with a SelectBox, you need to apply it to its child widget as well.
 
 
 
