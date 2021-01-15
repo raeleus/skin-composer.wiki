@@ -59,6 +59,7 @@ scrollPane.validate();
 scrollPane.scrollTo(0, scrollToButton.getY() - scrollToButton.getHeight() * .5f, 0, 0);
 scrollPane.updateVisualScroll(); //remove this line to animate the movement
 ```
+![image](https://user-images.githubusercontent.com/12948924/104681447-309c2a00-56a7-11eb-9747-c944fb8ee28d.png)
 
 You can use ScrollPane for unorthodox uses such as a way to pan a map.
 ```java
