@@ -1,9 +1,11 @@
 When you have content that can be of an unexpected size, it is a great idea to stick it into a ScrollPane. It automatically crops the content and adds scrollbars for panning. You can also use flick scrolling for a more mobile feel. ScrollPane is also a component of SelectBox.
 
 # ScrollPaneStyle
-"background" is the drawable that will contain the entire widget. Usually this is not needed unless this ScrollPane is meant to be used with a SelectBox.
+"background" is the drawable that will contain the entire widget. Usually this is not needed unless this ScrollPane is meant to be used with a SelectBox.  
+![panel1](https://user-images.githubusercontent.com/12948924/104683721-5bd54800-56ac-11eb-8690-47254c16beff.png)
 
-"corner" appears in the bottom-right corner of the widget if the knobs are specified.
+"corner" appears in the bottom-right corner of the widget if the knobs are specified. This is not commonly used or necessary.  
+![scrollbar-corner](https://user-images.githubusercontent.com/12948924/104683664-3ba58900-56ac-11eb-89cf-53b2e480115c.png)
 
 You need to specify the knobs if you want the user to able to click and drag the scroll bar on desktop. See "hScrollKnob" for horizontal scrolling and "vScrollKnob" for vertical scrolling.  
 ![horizontal-scrollbar-knob](https://user-images.githubusercontent.com/12948924/104683452-cafe6c80-56ab-11eb-91b4-4a87afdbfbe0.png)
