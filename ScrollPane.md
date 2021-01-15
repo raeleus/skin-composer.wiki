@@ -1,6 +1,13 @@
-When you have content that can be of an unexpected size, it is a great idea to stick it into a ScrollPane. It automatically crops the content and adds scrollbars for panning. You can also use flick scrolling for a more mobile feel. 
+When you have content that can be of an unexpected size, it is a great idea to stick it into a ScrollPane. It automatically crops the content and adds scrollbars for panning. You can also use flick scrolling for a more mobile feel. ScrollPane is also a component of SelectBox.
 
 # ScrollPaneStyle
+"background" is the drawable that will contain the entire widget. Usually this is not needed unless this ScrollPane is meant to be used with a SelectBox.
+
+"corner" appears in the bottom-right corner of the widget if the knobs are specified.
+
+You need to specify the knobs if you want the user to able to click and drag the scroll bar on desktop. See "hScrollKnob" for horizontal scrolling and "vScrollKnob" for vertical scrolling.
+
+If you want to have a background for those knobs, specify "hScroll" and "vScroll"
 
 # ScrollPane Layout
 
@@ -57,7 +64,7 @@ scrollPane.updateVisualScroll(); //remove this line to animate the movement
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104681447-309c2a00-56a7-11eb-9747-c944fb8ee28d.png)
 
-You can use ScrollPane for unorthodox uses such as a way to pan a map. There are a multitude of options to test.
+You can use ScrollPane for unorthodox uses such as a way to pan a map. There are a multitude of options to test to achieve different effects.
 ```java
 Image image = new Image(new Texture(Gdx.files.internal("map.jpg")));
 ScrollPane scrollPane = new ScrollPane(image);
