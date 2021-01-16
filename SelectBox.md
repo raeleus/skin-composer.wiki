@@ -34,6 +34,23 @@ root.add(selectBox);
 ![image](https://user-images.githubusercontent.com/12948924/104816587-06df2200-57d1-11eb-97a3-1b73637bb5bf.png)
 
 Having a SelectBox of a specific type can be very useful when you need to use the selected Object to do a task.
+```java
+final SelectBox<Drawable> selectBox = new SelectBox(skin);
+selectBox.setItems(new Drawable[] {skin.getDrawable("checkbox"), skin.getDrawable("radio"), skin.getDrawable("button-normal")});
+root.add(selectBox);
+
+root.row();
+final Image image = new Image();
+root.add(image).space(10);
+
+selectBox.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        image.setDrawable(selectBox.getSelected());
+    }
+});
+```
+![8tFZPn92sF](https://user-images.githubusercontent.com/12948924/104821138-b676bd00-57ee-11eb-8acd-2161e45e49dc.gif)
 
 I use a special listener to apply a hand image when mousing over a widget.
 
