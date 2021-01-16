@@ -25,9 +25,13 @@ You can also change the settings of the ScrollPane that contains the List.
 selectBox.getScrollPane().setFadeScrollBars(true);
 ```
 
-You can actually select multiple items in a single SelectBox.
-
 As with List, SelectBox accepts any kind of object as the array of items, but only implements them as text via Object#toString(). You can't add drawables or widgets to a SelectBox and expect them to display inside the list.
+```java
+SelectBox selectBox = new SelectBox<>(skin);
+selectBox.setItems(new Object[] {"string", new Label("label", skin), skin.getDrawable("button-normal")});
+root.add(selectBox);
+```
+![image](https://user-images.githubusercontent.com/12948924/104816587-06df2200-57d1-11eb-97a3-1b73637bb5bf.png)
 
 Having a SelectBox of a specific type can be very useful when you need to use the selected Object to do a task.
 
