@@ -8,6 +8,7 @@ SelectBox<String> selectBox = new SelectBox<>(skin);
 selectBox.setItems(new String[] {"selection one", "selection two", "selection three"});
 root.add(selectBox);
 ```
+![3HBpNwGx0x](https://user-images.githubusercontent.com/12948924/104815728-207d6b00-57cb-11eb-8310-04bc3d8276a7.gif)
 
 You can set the alignment of the text in the SelectBox. As every SelectBox contains a List, you should set the alignment of the List as well.
 ```java
@@ -17,6 +18,7 @@ selectBox.setAlignment(Align.center);
 selectBox.getList().setAlignment(Align.center);
 root.add(selectBox);
 ```
+![D2okl0JV7f](https://user-images.githubusercontent.com/12948924/104815635-a0ef9c00-57ca-11eb-9672-c261505dc75c.gif)
 
 You can also change the settings of the ScrollPane that contains the List.
 
