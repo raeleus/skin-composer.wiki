@@ -74,7 +74,7 @@ Sometimes you have a fancy knob that you don't want to stretch to match the visi
 ```java
 scrollPane.setVariableSizeKnobs(false);
 ```
-![image](https://user-images.githubusercontent.com/12948924/104815884-55d68880-57cc-11eb-8e76-7c4b23b7882f.png)
+![image](https://user-images.githubusercontent.com/12948924/104815934-a9e16d00-57cc-11eb-9dde-292f72a8b576.png)
 
 You can use ScrollPane for unorthodox uses such as a way to pan a map. There are a multitude of options to test to achieve different effects.
 ```java
