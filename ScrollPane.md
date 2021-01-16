@@ -70,6 +70,12 @@ scrollPane.updateVisualScroll(); //remove this line to animate the movement
 ```
 ![image](https://user-images.githubusercontent.com/12948924/104681447-309c2a00-56a7-11eb-9747-c944fb8ee28d.png)
 
+Sometimes you have a fancy knob that you don't want to stretch to match the visible area. This makes for a nice stylized handle.
+```java
+scrollPane.setVariableSizeKnobs(false);
+```
+![image](https://user-images.githubusercontent.com/12948924/104815884-55d68880-57cc-11eb-8e76-7c4b23b7882f.png)
+
 You can use ScrollPane for unorthodox uses such as a way to pan a map. There are a multitude of options to test to achieve different effects.
 ```java
 Image image = new Image(new Texture(Gdx.files.internal("map.jpg")));
