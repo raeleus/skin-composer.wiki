@@ -21,6 +21,9 @@ root.add(selectBox);
 ![D2okl0JV7f](https://user-images.githubusercontent.com/12948924/104815635-a0ef9c00-57ca-11eb-9672-c261505dc75c.gif)
 
 You can also change the settings of the ScrollPane that contains the List.
+```java
+selectBox.getScrollPane().setFadeScrollBars(true);
+```
 
 You can actually select multiple items in a single SelectBox.
 
