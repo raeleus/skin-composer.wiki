@@ -52,7 +52,7 @@ selectBox.addListener(new ChangeListener() {
 ```
 ![8tFZPn92sF](https://user-images.githubusercontent.com/12948924/104821138-b676bd00-57ee-11eb-8acd-2161e45e49dc.gif)
 
-I use a special listener to apply a hand image when mousing over a widget.
+I use a special listener to apply a hand image when mousing over a widget. This class is compatible with the LWJGL3 backend.
 ```java
 public class HandListener extends ClickListener {
     public HandListener() {
@@ -75,6 +75,15 @@ public class HandListener extends ClickListener {
 ```
 
 If you want to apply a listener like that with a SelectBox, you need to apply it to its child widget as well.
+```java
+HandListener handListener = new HandListener();
+SelectBox<String> selectBox = new SelectBox<>(skin);
+selectBox.setItems(new String[] {"selection one", "selection two", "selection three"});
+selectBox.addListener(handListener);
+selectBox.getList().addListener(handListener);
+root.add(selectBox);
+```
+![fLJkr26jGu](https://user-images.githubusercontent.com/12948924/104821255-6ba97500-57ef-11eb-9150-90b074b567f9.gif)
 
 
 
