@@ -1,6 +1,8 @@
 # SelectBoxStyle
-"scrollStyle" points to an existing ScrollPane style and "listStyle" points to an existing List style. Make sure to follow those guides to make something acceptable for a SelectBox. Usually the List needs to not have a background. Apply the background to the ScrollPane so the scroll knob does not hang outside of it awkwardly.  
+"scrollStyle" points to an existing ScrollPane style and "listStyle" points to an existing [List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List#liststyle) style. Make sure to follow those guides to make something acceptable for a SelectBox. Usually the List needs to not have a background. Apply the background to the ScrollPane so the scroll knob does not hang outside of it awkwardly.  
 ![image](https://user-images.githubusercontent.com/12948924/104821561-972d5f00-57f1-11eb-8b6d-a37a43e33c9c.png)
+
+
 
 # SelectBox Layout
 This is a simple SelectBox.
