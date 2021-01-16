@@ -1,8 +1,10 @@
 # SelectBoxStyle
-"scrollStyle" points to an existing ScrollPane style and "listStyle" points to an existing [List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List#liststyle) style. Make sure to follow those guides to make something acceptable for a SelectBox. Usually the List needs to not have a background. Apply the background to the ScrollPane so the scroll knob does not hang outside of it awkwardly.  
+"scrollStyle" points to an existing [ScrollPane](https://github.com/raeleus/skin-composer/wiki/ScrollPane#scrollpanestyle) style and "listStyle" points to an existing [List](https://github.com/raeleus/skin-composer/wiki/Tree-and-List#liststyle) style. Make sure to follow those guides to make something acceptable for a SelectBox. Usually the List needs to not have a background. Apply the background to the ScrollPane so the scroll knob does not hang outside of it awkwardly.  
 ![image](https://user-images.githubusercontent.com/12948924/104821561-972d5f00-57f1-11eb-8b6d-a37a43e33c9c.png)
 
+Make sure "font" matches the font style of your List or it will look disjointed. Setting a "fontColor" and "disabledFontColor" will color the text inside of the SelectBox only.
 
+The main portion of the SelectBox is the background. This is what the user clicks on and specifies the content area for the text. Specify the "backgroundOver", "backgroundOpen", and "backgroundDisabled" to represent the corresponding states.
 
 # SelectBox Layout
 This is a simple SelectBox.
