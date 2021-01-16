@@ -53,6 +53,26 @@ selectBox.addListener(new ChangeListener() {
 ![8tFZPn92sF](https://user-images.githubusercontent.com/12948924/104821138-b676bd00-57ee-11eb-8acd-2161e45e49dc.gif)
 
 I use a special listener to apply a hand image when mousing over a widget.
+```java
+public class HandListener extends ClickListener {
+    public HandListener() {
+        super();
+    }
+    
+    @Override
+    public void exit(InputEvent event, float x, float y, int pointer, Actor toActor) {
+        if (pointer == -1) {
+            Gdx.graphics.setSystemCursor(Cursor.SystemCursor.Arrow);
+        }
+    }
+    
+    @Override
+    public void enter(InputEvent event, float x, float y, int pointer, Actor fromActor) {
+        if (!(event.getListenerActor() instanceof Disableable) || !((Disableable) event.getListenerActor()).isDisabled())
+            Gdx.graphics.setSystemCursor(Cursor.SystemCursor.Hand);
+    }
+}
+```
 
 If you want to apply a listener like that with a SelectBox, you need to apply it to its child widget as well.
 
