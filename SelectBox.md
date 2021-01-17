@@ -4,11 +4,14 @@
 
 Make sure "font" matches the font style of your List or it will look disjointed. Setting a "fontColor" and "disabledFontColor" will color the text inside of the SelectBox only.
 
-The main portion of the SelectBox is the "background". This is what the user clicks on and specifies the content area for the text. Specify the "backgroundOver", "backgroundOpen", and "backgroundDisabled" to represent the corresponding states.  
+The main portion of the SelectBox is the "background". This is what the user clicks on and specifies the content area for the text. Specify the "backgroundOver", "backgroundOpen", and "backgroundDisabled" to represent the corresponding states. SelectBoxes usually have a symbol on the right to symbolize that that it has a list of content. This is often a triangle, ellipses, two triangles facing upside down.  
 ![select-box](https://user-images.githubusercontent.com/12948924/104851695-70cbfa00-58ab-11eb-96e0-141adba85674.png)
 ![select-box-over](https://user-images.githubusercontent.com/12948924/104851701-7d505280-58ab-11eb-8888-75d6df616c95.png)
 ![select-box-pressed](https://user-images.githubusercontent.com/12948924/104851705-850ff700-58ab-11eb-9f5a-d9094cf7f6b7.png)
-![image](https://user-images.githubusercontent.com/12948924/104851732-aa9d0080-58ab-11eb-9aa3-940f47e11151.png)
+![select-box](https://user-images.githubusercontent.com/12948924/104851790-eafc7e80-58ab-11eb-9c9f-2522af93f460.png)  
+![image](https://user-images.githubusercontent.com/12948924/104852076-79bdcb00-58ad-11eb-8618-e86826f67bcb.png)  
+![image](https://user-images.githubusercontent.com/12948924/104852060-60b51a00-58ad-11eb-820c-67e5a125cfe6.png)  
+![image](https://user-images.githubusercontent.com/12948924/104852091-8cd09b00-58ad-11eb-9113-0cc9c725bf1a.png)
 
 # SelectBox Layout
 This is a simple SelectBox.
