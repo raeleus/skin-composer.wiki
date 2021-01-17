@@ -4,7 +4,11 @@
 
 Make sure "font" matches the font style of your List or it will look disjointed. Setting a "fontColor" and "disabledFontColor" will color the text inside of the SelectBox only.
 
-The main portion of the SelectBox is the background. This is what the user clicks on and specifies the content area for the text. Specify the "backgroundOver", "backgroundOpen", and "backgroundDisabled" to represent the corresponding states.
+The main portion of the SelectBox is the "background". This is what the user clicks on and specifies the content area for the text. Specify the "backgroundOver", "backgroundOpen", and "backgroundDisabled" to represent the corresponding states.  
+![select-box](https://user-images.githubusercontent.com/12948924/104851695-70cbfa00-58ab-11eb-96e0-141adba85674.png)
+![select-box-over](https://user-images.githubusercontent.com/12948924/104851701-7d505280-58ab-11eb-8888-75d6df616c95.png)
+![select-box-pressed](https://user-images.githubusercontent.com/12948924/104851705-850ff700-58ab-11eb-9f5a-d9094cf7f6b7.png)
+![image](https://user-images.githubusercontent.com/12948924/104851732-aa9d0080-58ab-11eb-9aa3-940f47e11151.png)
 
 # SelectBox Layout
 This is a simple SelectBox.
