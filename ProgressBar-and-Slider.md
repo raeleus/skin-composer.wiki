@@ -1,4 +1,5 @@
 # ProgressBarStyle
+"background" is 
 ## Zero width/height drawables
 ## Tiling
 ## Mana Orbs
