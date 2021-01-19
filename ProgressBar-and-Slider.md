@@ -33,7 +33,7 @@ root.add(progressBar);
 ```
 ![361WNhaY7K](https://user-images.githubusercontent.com/12948924/104990940-82f48800-59d2-11eb-9a8a-9525842760e4.gif)
 ```java
-ProgressBar progressBar = new ProgressBar(0, 100, 25, false, skin);
+ProgressBar progressBar = new ProgressBar(0, 100, .1f, false, skin);
 root.add(progressBar);
 ```
 ![dt5sSa0bpE](https://user-images.githubusercontent.com/12948924/104991048-b7684400-59d2-11eb-8944-8e95c9e6d7a3.gif)
