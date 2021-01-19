@@ -1,15 +1,24 @@
+In many games you will need to demonstrate loading progress, experience points, or even player health. These all can be displayed with the use of a ProgressBar. A Slider is an interactive version of ProgressBar. This is useful for quickly getting numeric input from a user without forcing them to type a precise number.
+
 # ProgressBarStyle
-"background" is 
+"background" is the empty bar portion of the widget. This is what the widget would look like at a value of 0. It is advised to use a 9patch or TenPatch here to ensure the widget can be stretched. This also allows you to specify the content area where the bar will be filled.
+
+"knobBefore" is the part of the bar that stretches to the width of the widget's content area as the bar is filled. You must make sure that the drawable allows you to specify a MinWidth of 0 or you will have visual errors when the ProgressBar is set to its minimum.
+
+Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You can achieve this same affect by using "knobAfter" instead of "knobBefore".
+
+"knob" is the icon at the tip of the ProgressBar. This isn't usually used.
+
 ## Zero width/height drawables
 ## Tiling
 ## Mana Orbs
 ## Rounded Corners
 # ProgressBar Layout
 # SliderStyle
-Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. It consists of the same Drawables as its parent with the addition of "knobOver" and "knobDown".
+Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".
 
 # Slider Layout
 # Further Steps
-To see my humorous take on explaining the ProgressBar, read [The Man Who Killed Hitler and then the Progress Bar](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar).
+To see my humorous take on explaining the ProgressBar, read [The Man Who Killed Hitler and then the Progress Bar](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar). This article goes over some more advanced techniques worth learning.
 
 The next chapter is [09 - SplitPane, HorizontalGroup, and VerticalGroup](https://github.com/raeleus/skin-composer/wiki/SplitPane-HorizontalGroup-and-VerticalGroup). You can also return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
