@@ -16,7 +16,6 @@ You can specify disabled states for the widget: "disabledKnob", "disabledKnobBef
 ![slider-h-knob](https://user-images.githubusercontent.com/12948924/104993538-d917fa00-59d7-11eb-9334-35869b5e4d35.png)  
 ![progress-bar](https://user-images.githubusercontent.com/12948924/104993689-11b7d380-59d8-11eb-934d-89f4ab9028f8.png)
 
-
 ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical". Make sure to supply both if you plan on using them.  
 ![progress-bar-back](https://user-images.githubusercontent.com/12948924/104992861-bdf8ba80-59d6-11eb-9036-4b86d5505875.png)
 ![image](https://user-images.githubusercontent.com/12948924/104993326-88a09c80-59d7-11eb-847f-6b779cc1276a.png)
@@ -46,7 +45,7 @@ root.add(progressBar);
 ```
 ![dt5sSa0bpE](https://user-images.githubusercontent.com/12948924/104991048-b7684400-59d2-11eb-8944-8e95c9e6d7a3.gif)
 
-You can set the animation duration to smooth out the movements of the bar.
+You can set the animation duration to smooth out the movements of the bar. This is helpful if your loading progress is broken up in large chunks.
 ```java
 progressBar.setAnimateDuration(.25f);
 ```
