@@ -52,6 +52,14 @@ progressBar.setAnimateDuration(.25f);
 ```
 ![yaCueCGnJW](https://user-images.githubusercontent.com/12948924/104991769-61949b80-59d4-11eb-96a2-43196edea841.gif)
 
+Setting the ProgressBar to vertical results in an error if the "defaultVertical" style does not exist.
+```java
+ProgressBar progressBar = new ProgressBar(0, 100, 1, false, skin);
+```
+```
+Exception in thread "main" com.badlogic.gdx.utils.GdxRuntimeException: No com.badlogic.gdx.scenes.scene2d.ui.ProgressBar$ProgressBarStyle registered with name: default-vertical
+```
+
 # SliderStyle
 Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown". These two states don't usually need to be different.  
 ![slider-knob](https://user-images.githubusercontent.com/12948924/104993838-4f1c6100-59d8-11eb-98f0-6fda0bad9971.png)
