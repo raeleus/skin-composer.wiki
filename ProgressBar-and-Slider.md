@@ -12,8 +12,8 @@ Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You 
 "knob" is the icon at the tip of the ProgressBar. This isn't usually used.  
 ![slider-h-knob](https://user-images.githubusercontent.com/12948924/104992650-56db0600-59d6-11eb-9247-ae5fa3cb05b6.png)
 
-You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".
-![image](https://user-images.githubusercontent.com/12948924/104993176-5000c300-59d7-11eb-84f1-118384281ab9.png)
+You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".  
+![image](https://user-images.githubusercontent.com/12948924/104993500-c3a2d000-59d7-11eb-9cf7-5cc9cee1b5d5.png)
 
 ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical". Make sure to supply both if you plan on using them.  
 ![progress-bar-back](https://user-images.githubusercontent.com/12948924/104992861-bdf8ba80-59d6-11eb-9036-4b86d5505875.png)
