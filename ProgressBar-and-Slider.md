@@ -9,10 +9,11 @@ Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You 
 
 "knob" is the icon at the tip of the ProgressBar. This isn't usually used.
 
-## Zero width/height drawables
-## Tiling
-## Mana Orbs
-## Rounded Corners
+You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".
+
+## Advanced Techniques
+
+
 # ProgressBar Layout
 # SliderStyle
 Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".
