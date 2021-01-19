@@ -13,9 +13,11 @@ Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You 
 ![slider-h-knob](https://user-images.githubusercontent.com/12948924/104992650-56db0600-59d6-11eb-9247-ae5fa3cb05b6.png)
 
 You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".
+![image](https://user-images.githubusercontent.com/12948924/104993176-5000c300-59d7-11eb-84f1-118384281ab9.png)
 
 ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical". Make sure to supply both if you plan on using them.  
-![progress-bar-vertical](https://user-images.githubusercontent.com/12948924/104992685-66f2e580-59d6-11eb-9c69-e019d6e27fc9.png)
+![progress-bar-back](https://user-images.githubusercontent.com/12948924/104992861-bdf8ba80-59d6-11eb-9036-4b86d5505875.png)
+![image](https://user-images.githubusercontent.com/12948924/104993326-88a09c80-59d7-11eb-847f-6b779cc1276a.png)
 
 ## Advanced Styles
 There are advanced techniques to achieving a ProgressBar with a repeating pattern or rounded corners. See the discourse and tutorial [here](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar).
@@ -49,10 +51,15 @@ progressBar.setAnimateDuration(.25f);
 ![yaCueCGnJW](https://user-images.githubusercontent.com/12948924/104991769-61949b80-59d4-11eb-96a2-43196edea841.gif)
 
 # SliderStyle
-Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".
+Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".  
+![slider-h-knob](https://user-images.githubusercontent.com/12948924/104992650-56db0600-59d6-11eb-9247-ae5fa3cb05b6.png)
 
 # Slider Layout
 Slider is laid out in pretty much the same way as ProgressBar above.
+
+Getting the value while it is being dragged is a simple process.
+
+
 
 # Further Steps
 To see my humorous take on explaining the ProgressBar, read [The Man Who Killed Hitler and then the Progress Bar](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar). This article goes over some more advanced techniques worth learning.
