@@ -27,12 +27,24 @@ root.add(progressBar);
 ![image](https://user-images.githubusercontent.com/12948924/104983601-ede99300-59c1-11eb-8180-c14eb87072fb.png)
 
 The step size determines how staggered the *notches* are between each visual position.
+```java
+ProgressBar progressBar = new ProgressBar(0, 100, 25, false, skin);
+root.add(progressBar);
+```
+![361WNhaY7K](https://user-images.githubusercontent.com/12948924/104990940-82f48800-59d2-11eb-9a8a-9525842760e4.gif)
+```java
+ProgressBar progressBar = new ProgressBar(0, 100, 25, false, skin);
+root.add(progressBar);
+```
+![dt5sSa0bpE](https://user-images.githubusercontent.com/12948924/104991048-b7684400-59d2-11eb-8944-8e95c9e6d7a3.gif)
 
 
 # SliderStyle
 Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".
 
 # Slider Layout
+Slider is laid out in pretty much the same way as ProgressBar above.
+
 # Further Steps
 To see my humorous take on explaining the ProgressBar, read [The Man Who Killed Hitler and then the Progress Bar](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar). This article goes over some more advanced techniques worth learning.
 
