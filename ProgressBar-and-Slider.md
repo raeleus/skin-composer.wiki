@@ -38,6 +38,12 @@ root.add(progressBar);
 ```
 ![dt5sSa0bpE](https://user-images.githubusercontent.com/12948924/104991048-b7684400-59d2-11eb-8944-8e95c9e6d7a3.gif)
 
+You can set the animation duration to smooth out the movements of the bar.
+```java
+progressBar.setAnimateDuration(.25f);
+```
+![yaCueCGnJW](https://user-images.githubusercontent.com/12948924/104991769-61949b80-59d4-11eb-96a2-43196edea841.gif)
+
 
 # SliderStyle
 Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".
