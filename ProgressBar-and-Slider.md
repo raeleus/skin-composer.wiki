@@ -54,7 +54,8 @@ progressBar.setAnimateDuration(.25f);
 
 # SliderStyle
 Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".  
-![slider-h-knob](https://user-images.githubusercontent.com/12948924/104992650-56db0600-59d6-11eb-9247-ae5fa3cb05b6.png)
+![slider-knob](https://user-images.githubusercontent.com/12948924/104993838-4f1c6100-59d8-11eb-98f0-6fda0bad9971.png)
+![slider-knob-over](https://user-images.githubusercontent.com/12948924/104993870-5e9baa00-59d8-11eb-94c7-2634bc27dba8.png)
 
 # Slider Layout
 Slider is laid out in pretty much the same way as ProgressBar above.
