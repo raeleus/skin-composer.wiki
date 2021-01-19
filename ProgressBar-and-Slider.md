@@ -11,8 +11,10 @@ Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You 
 
 You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".
 
-## Advanced Techniques
+## Advanced Styles
+There are advanced techniques to achieving a ProgressBar with a repeating pattern or rounded corners. See the discourse and tutorial [here](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar).
 
+You can use a progress bar to make something like a mana orb from Diablo given these methods.
 
 # ProgressBar Layout
 # SliderStyle
