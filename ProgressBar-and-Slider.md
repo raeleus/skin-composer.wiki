@@ -11,12 +11,24 @@ Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You 
 
 You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".
 
+ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical". Make sure to supply both if you plan on using them.
+
 ## Advanced Styles
 There are advanced techniques to achieving a ProgressBar with a repeating pattern or rounded corners. See the discourse and tutorial [here](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar).
 
 You can use a progress bar to make something like a mana orb from Diablo given these methods.
 
 # ProgressBar Layout
+A simple ProgressBar can be added with a few parameters. The min, max, and stepSize depend on what you plan on doing with the bar. If you are making a loading bar for the asset manager for example, you'll want to set the min to 0, the max to 1, and the step to something like .01f. A health bar would go from 0 to maximum player health.
+```java
+ProgressBar progressBar = new ProgressBar(0, 100, 1, false, skin);
+root.add(progressBar);
+```
+![image](https://user-images.githubusercontent.com/12948924/104983601-ede99300-59c1-11eb-8180-c14eb87072fb.png)
+
+The step size determines how staggered the *notches* are between each visual position.
+
+
 # SliderStyle
 Slider is a kind of improved version of ProgressBar with the addition of a sliding knob that reacts to a user click. This means that you should specify a "knob" drawable so the user knows that they can click on it. Slider consists of the same drawables as its parent with the addition of "knobOver" and "knobDown".
 
