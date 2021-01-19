@@ -2,10 +2,10 @@ In many games you will need to demonstrate loading progress, experience points, 
 
 # ProgressBarStyle
 "background" is the empty bar portion of the widget. This is what the widget would look like at a value of 0. It is advised to use a 9patch or TenPatch here to ensure the widget can be stretched. This also allows you to specify the content area where the bar will be filled.  
-![progress-bar](https://user-images.githubusercontent.com/12948924/104992579-3743dd80-59d6-11eb-8dcf-e60ddcec56f6.png)
+![progress-bar-back](https://user-images.githubusercontent.com/12948924/104992861-bdf8ba80-59d6-11eb-9036-4b86d5505875.png)
 
 "knobBefore" is the part of the bar that stretches to the width of the widget's content area as the bar is filled. You must make sure that the drawable allows you to specify a MinWidth of 0 or you will have visual errors when the ProgressBar is set to its minimum.  
-![progress-bar-knob](https://user-images.githubusercontent.com/12948924/104992604-4591f980-59d6-11eb-844a-6c016919a655.png)
+![progress-bar](https://user-images.githubusercontent.com/12948924/104992892-cb15a980-59d6-11eb-9cbb-018e0e75634a.png)
 
 Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You can achieve this same affect by using "knobAfter" instead of "knobBefore".
 
