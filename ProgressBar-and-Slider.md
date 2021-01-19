@@ -1,20 +1,20 @@
 In many games you will need to demonstrate loading progress, experience points, or even player health. These all can be displayed with the use of a ProgressBar. A Slider is an interactive version of ProgressBar. This is useful for quickly getting numeric input from a user without forcing them to type a precise number.
 
 # ProgressBarStyle
-"background" is the empty bar portion of the widget. This is what the widget would look like at a value of 0. It is advised to use a 9patch or TenPatch here to ensure the widget can be stretched. This also allows you to specify the content area where the bar will be filled.
+"background" is the empty bar portion of the widget. This is what the widget would look like at a value of 0. It is advised to use a 9patch or TenPatch here to ensure the widget can be stretched. This also allows you to specify the content area where the bar will be filled.  
 ![progress-bar](https://user-images.githubusercontent.com/12948924/104992579-3743dd80-59d6-11eb-8dcf-e60ddcec56f6.png)
 
-"knobBefore" is the part of the bar that stretches to the width of the widget's content area as the bar is filled. You must make sure that the drawable allows you to specify a MinWidth of 0 or you will have visual errors when the ProgressBar is set to its minimum.
+"knobBefore" is the part of the bar that stretches to the width of the widget's content area as the bar is filled. You must make sure that the drawable allows you to specify a MinWidth of 0 or you will have visual errors when the ProgressBar is set to its minimum.  
 ![progress-bar-knob](https://user-images.githubusercontent.com/12948924/104992604-4591f980-59d6-11eb-844a-6c016919a655.png)
 
 Think of Street Fighter. Player 2's health bar is reversed from Player 1's. You can achieve this same affect by using "knobAfter" instead of "knobBefore".
 
-"knob" is the icon at the tip of the ProgressBar. This isn't usually used.
+"knob" is the icon at the tip of the ProgressBar. This isn't usually used.  
 ![slider-h-knob](https://user-images.githubusercontent.com/12948924/104992650-56db0600-59d6-11eb-9247-ae5fa3cb05b6.png)
 
 You can specify disabled states for the widget: "disabledKnob", "disabledKnobBefore", and "disabledKnobAfter".
 
-ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical". Make sure to supply both if you plan on using them.
+ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical". Make sure to supply both if you plan on using them.  
 ![progress-bar-vertical](https://user-images.githubusercontent.com/12948924/104992685-66f2e580-59d6-11eb-9c69-e019d6e27fc9.png)
 
 ## Advanced Styles
