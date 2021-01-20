@@ -66,10 +66,21 @@ Slider is a kind of improved version of ProgressBar with the addition of a slidi
 
 # Slider Layout
 Slider is laid out in pretty much the same way as ProgressBar above.
+```java
+Slider slider = new Slider(0, 100, 1, false, skin);
+root.add(slider);
+```
 
 Getting the value while it is being dragged is a simple process.
-
-
+```java
+slider.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        Slider slider = (Slider) actor;
+        System.out.println(slider.getValue());
+    }
+});
+```
 
 # Further Steps
 To see my humorous take on explaining the ProgressBar, read [The Man Who Killed Hitler and then the Progress Bar](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar). This article goes over some more advanced techniques worth learning.
