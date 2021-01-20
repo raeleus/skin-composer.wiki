@@ -23,8 +23,8 @@ ProgressBar takes two default styles: "defaultHorizontal" and "defaultVertical".
 ## Advanced Styles
 There are advanced techniques to achieving a ProgressBar with a repeating pattern or rounded corners. See the discourse and tutorial [here](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar).
 
-You can use a progress bar to make something like a mana orb from Diablo given these methods.
-![image](https://user-images.githubusercontent.com/12948924/105191166-a19a7200-5aeb-11eb-926a-b5e10d6baae8.png)
+You can use a progress bar to make something like a mana orb from Diablo given these methods, for example. The possibilities are endless.  
+![image](https://user-images.githubusercontent.com/12948924/105191247-b4ad4200-5aeb-11eb-952e-123974747a97.png)
 
 # ProgressBar Layout
 A simple ProgressBar can be added with a few parameters. The min, max, and stepSize depend on what you plan on doing with the bar. If you are making a loading bar for the asset manager for example, you'll want to set the min to 0, the max to 1, and the step to something like .01f. A health bar would go from 0 to maximum player health.
