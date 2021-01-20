@@ -69,6 +69,7 @@ Slider is a kind of improved version of ProgressBar with the addition of a slidi
 Slider is laid out in pretty much the same way as ProgressBar above.
 ```java
 Slider slider = new Slider(0, 100, 1, false, skin);
+slider.setValue(50);
 root.add(slider);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105192323-d3f89f00-5aec-11eb-868b-e44049c6303b.png)
