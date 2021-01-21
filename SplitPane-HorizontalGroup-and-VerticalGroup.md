@@ -54,6 +54,54 @@ splitPane.setMaxSplitAmount(.75f);
 
 You can use an advanced listener to apply an arrow resize mouse icon. This is compatible with the LWJGL3 backend.
 ```java
+public class ResizeArrowListener extends DragListener {
+    private boolean draggingCursor;
+    private boolean vertical;
+    
+    public ResizeArrowListener(boolean vertical) {
+        this.draggingCursor = false;
+        this.vertical = vertical;
+    }
+    
+    @Override
+    public void exit(InputEvent event, float x, float y, int pointer,
+                     Actor toActor) {
+        if (!draggingCursor && event.getListenerActor().equals(event.getTarget())) {
+            Gdx.graphics.setSystemCursor(Cursor.SystemCursor.Arrow);
+        }
+    }
+    
+    @Override
+    public void enter(InputEvent event, float x, float y, int pointer,
+                      Actor fromActor) {
+        if (!draggingCursor && event.getListenerActor().equals(event.getTarget())) {
+            if (vertical) {
+                Gdx.graphics.setSystemCursor(Cursor.SystemCursor.VerticalResize);
+            } else {
+                Gdx.graphics.setSystemCursor(Cursor.SystemCursor.HorizontalResize);
+            }
+        }
+    }
+    
+    @Override
+    public void dragStop(InputEvent event, float x, float y, int pointer) {
+        Gdx.graphics.setSystemCursor(Cursor.SystemCursor.Arrow);
+        draggingCursor = false;
+    }
+    
+    @Override
+    public void dragStart(InputEvent event, float x, float y,
+                          int pointer) {
+        if (!draggingCursor && event.getListenerActor().equals(event.getTarget())) {
+            if (vertical) {
+                Gdx.graphics.setSystemCursor(Cursor.SystemCursor.VerticalResize);
+            } else {
+                Gdx.graphics.setSystemCursor(Cursor.SystemCursor.HorizontalResize);
+            }
+            draggingCursor = true;
+        }
+    }
+}
 ```
 
 
