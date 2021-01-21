@@ -18,7 +18,22 @@ root.add(splitPane).growX();
 ```
 ![qhUcyNz7bF](https://user-images.githubusercontent.com/12948924/105367546-66fd0c00-5bb5-11eb-8507-bec64eebe042.gif)
 
-Notice that you can't actually make the widget smaller than the minWidth of the associated widgets. If that's important to you, stick them into ScrollPanes. ScrollPane has a minWidth of 0.
+Notice that you can't actually make the widget smaller than the minWidth of the associated widgets. If that's important to you, stick them into ScrollPanes. ScrollPane has a minWidth of 0. This allows users to scroll the contents of the pane when you squish them beyond their minimum size.
+```java
+TextButton textButton1 = new TextButton("test1", skin);
+ScrollPane scrollPane1 = new ScrollPane(textButton1, skin);
+scrollPane1.setFadeScrollBars(false);
+TextButton textButton2 = new TextButton("test2", skin);
+ScrollPane scrollPane2 = new ScrollPane(textButton2, skin);
+scrollPane2.setFadeScrollBars(false);
+SplitPane splitPane = new SplitPane(scrollPane1, scrollPane2, false, skin);
+root.add(splitPane).growX();
+```
+![X9Q8zi2S4N](https://user-images.githubusercontent.com/12948924/105369211-2f8f5f00-5bb7-11eb-8416-4c1d615ccd7c.gif)
+
+If you don't care about allowing users to scroll the contents, you can just use Containers.
+```java
+```
 
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
