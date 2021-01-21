@@ -9,7 +9,16 @@ SplitPane does not use a "default" style. Make sure to supply a "defaultHorizont
 ![split-pane-vertical](https://user-images.githubusercontent.com/12948924/105256537-c66a0600-5b3a-11eb-95cf-7b9bc63d6e1e.png)
 
 # SplitPane Layout
+This is a simple horizontal SplitPane that attaches two TextButtons. You can add any widget you desire into the two child slots.
+```java
+TextButton textButton1 = new TextButton("test1", skin);
+TextButton textButton2 = new TextButton("test2", skin);
+SplitPane splitPane = new SplitPane(textButton1, textButton2, false, skin);
+root.add(splitPane).growX();
+```
+![qhUcyNz7bF](https://user-images.githubusercontent.com/12948924/105367546-66fd0c00-5bb5-11eb-8507-bec64eebe042.gif)
 
+Notice that you can't actually make the widget smaller than the minWidth of the associated widgets. If that's important to you, stick them into ScrollPanes. ScrollPane has a minWidth of 0.
 
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
