@@ -52,6 +52,11 @@ splitPane.setMaxSplitAmount(.75f);
 ```
 ![TbUyEfOAch](https://user-images.githubusercontent.com/12948924/105373779-e261bc00-5bbb-11eb-8d7b-efb233b41422.gif)
 
+You can use an advanced listener to apply an arrow resize mouse icon. This is compatible with the LWJGL3 backend.
+```java
+```
+
+
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
 
