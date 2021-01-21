@@ -33,7 +33,16 @@ root.add(splitPane).growX();
 
 If you don't care about allowing users to scroll the contents, you can just use Containers.
 ```java
+TextButton textButton1 = new TextButton("test1", skin);
+Container container1 = new Container(textButton1);
+container1.fill().minWidth(0);
+TextButton textButton2 = new TextButton("test2", skin);
+Container container2 = new Container(textButton2);
+container2.fill().minWidth(0);
+SplitPane splitPane = new SplitPane(container1, container2, false, skin);
+root.add(splitPane).growX();
 ```
+![z1GOGJTg6J](https://user-images.githubusercontent.com/12948924/105373107-2bfdd700-5bbb-11eb-94ed-3dcf066353a0.gif)
 
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
