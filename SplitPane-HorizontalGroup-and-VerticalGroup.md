@@ -44,6 +44,14 @@ root.add(splitPane).growX();
 ```
 ![z1GOGJTg6J](https://user-images.githubusercontent.com/12948924/105373107-2bfdd700-5bbb-11eb-94ed-3dcf066353a0.gif)
 
+You can set the initial split amount and the min/max. These are values from 0 to 1 with 1 being completely full.
+```java
+splitPane.setSplitAmount(.75f);
+splitPane.setMinSplitAmount(.25f);
+splitPane.setMaxSplitAmount(.75f);
+```
+![TbUyEfOAch](https://user-images.githubusercontent.com/12948924/105373779-e261bc00-5bbb-11eb-8d7b-efb233b41422.gif)
+
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
 
