@@ -52,7 +52,7 @@ splitPane.setMaxSplitAmount(.75f);
 ```
 ![TbUyEfOAch](https://user-images.githubusercontent.com/12948924/105373779-e261bc00-5bbb-11eb-8d7b-efb233b41422.gif)
 
-You can use an advanced listener to apply an arrow resize mouse icon. This is compatible with the LWJGL3 backend.
+You can use an advanced listener to apply an arrow resize mouse icon. This is compatible with the LWJGL3 backend. If the widgets you use are not Touchable.enabled by default, make sure to set it.
 ```java
 public class ResizeArrowListener extends DragListener {
     private boolean draggingCursor;
@@ -103,7 +103,11 @@ public class ResizeArrowListener extends DragListener {
     }
 }
 ```
-
+```java
+ResizeArrowListener resizeArrowListener = new ResizeArrowListener(false);
+splitPane.addListener(resizeArrowListener);
+```
+![X5bzzIqbsu](https://user-images.githubusercontent.com/12948924/105428855-27f6a700-5c05-11eb-847c-50d889345bf3.gif)
 
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
