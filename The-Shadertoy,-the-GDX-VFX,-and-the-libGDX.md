@@ -1,12 +1,12 @@
 480x480 demo
 ```java
 public class DesktopLauncher {
-	public static void main (String[] arg) {
-		Lwjgl3ApplicationConfiguration config = new Lwjgl3ApplicationConfiguration();
-		config.setWindowedMode(480, 480);
-		config.setBackBufferConfig(8, 8, 8, 8, 16, 0, 5);
-		new Lwjgl3Application(new Core(), config);
-	}
+    public static void main(String[] arg) {
+        Lwjgl3ApplicationConfiguration config = new Lwjgl3ApplicationConfiguration();
+        config.setWindowedMode(480, 480);
+        config.setBackBufferConfig(8, 8, 8, 8, 16, 0, 5);
+        new Lwjgl3Application(new Core(), config);
+    }
 }
 ```
 
