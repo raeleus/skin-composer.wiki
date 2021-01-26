@@ -1,3 +1,15 @@
+480x480 demo
+```java
+public class DesktopLauncher {
+	public static void main (String[] arg) {
+		Lwjgl3ApplicationConfiguration config = new Lwjgl3ApplicationConfiguration();
+		config.setWindowedMode(480, 480);
+		config.setBackBufferConfig(8, 8, 8, 8, 16, 0, 5);
+		new Lwjgl3Application(new Core(), config);
+	}
+}
+```
+
 Magnificent black screen
 ```java
 package com.ray3k.demonstration;
@@ -32,6 +44,7 @@ public class Core extends ApplicationAdapter {
 ![image](https://user-images.githubusercontent.com/12948924/105901532-5cd27780-5fd2-11eb-94fa-de9781afbb79.png)
 
 Jungle scene
+![jungle](https://user-images.githubusercontent.com/12948924/105901973-dff3cd80-5fd2-11eb-8826-009d8bf04bc5.png)
 ```java
 ```
 
