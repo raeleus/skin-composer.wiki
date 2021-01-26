@@ -87,4 +87,53 @@ convert to GDX shader
 
 GDX-VFX
 ```java
+public class Core extends ApplicationAdapter {
+    Texture jungleTexture;
+    Texture peachTexture;
+    SpriteBatch batch;
+    VfxManager vfxManager;
+    ChainVfxEffect vfxEffect;
+    
+    @Override
+    public void create() {
+        vfxManager = new VfxManager(Format.RGB888);
+        vfxEffect = new WaterDistortionEffect(10f, .5f);
+        vfxManager.addEffect(vfxEffect);
+        
+        jungleTexture = new Texture("jungle.png");
+        peachTexture = new Texture("peach.png");
+        batch = new SpriteBatch();
+    }
+    
+    @Override
+    public void render() {
+        Gdx.gl.glClearColor(0, 0, 0, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        
+        vfxEffect.update(Gdx.graphics.getDeltaTime());
+        vfxManager.cleanUpBuffers();
+        vfxManager.beginInputCapture();
+        batch.begin();
+        batch.draw(jungleTexture, 0, 0);
+        batch.draw(peachTexture, 150, 150);
+        batch.end();
+        vfxManager.endInputCapture();
+        vfxManager.applyEffects();
+        vfxManager.renderToScreen();
+    }
+    
+    @Override
+    public void resize(int width, int height) {
+        vfxManager.resize(width, height);
+    }
+    
+    @Override
+    public void dispose() {
+        jungleTexture.dispose();
+        peachTexture.dispose();
+        batch.dispose();
+        vfxManager.dispose();
+        vfxEffect.dispose();
+    }
+}
 ```
