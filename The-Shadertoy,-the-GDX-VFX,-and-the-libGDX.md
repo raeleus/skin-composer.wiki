@@ -31,11 +31,6 @@ public class Core extends ApplicationAdapter {
     }
     
     @Override
-    public void resize(int width, int height) {
-    
-    }
-    
-    @Override
     public void dispose () {
         
     }
@@ -65,13 +60,22 @@ public void render () {
     batch.draw(jungleTexture, 0, 0);
     batch.end();
 }
+
+@Override
+public void dispose () {
+    jungleTexture.dispose();
+    batch.dispose();
+}
 ...
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105902741-e767a680-5fd3-11eb-8acf-a1a0f1ffd7cb.png)
 
-character
+character  
+![peach](https://user-images.githubusercontent.com/12948924/105903375-a7ed8a00-5fd4-11eb-84b5-adc9e7bf4b22.png)
 ```java
+batch.draw(peachTexture, 150, 150);
 ```
+![image](https://user-images.githubusercontent.com/12948924/105903578-e71bdb00-5fd4-11eb-8ac1-4cf7f926c923.png)
 
 shadertoy
 ```java
