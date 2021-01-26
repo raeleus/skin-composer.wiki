@@ -46,12 +46,13 @@ public class Core extends ApplicationAdapter {
 Jungle scene  
 ![jungle](https://user-images.githubusercontent.com/12948924/105901973-dff3cd80-5fd2-11eb-8826-009d8bf04bc5.png)
 ```java
-Texture texture;
+...
+Texture jungleTexture;
 SpriteBatch batch;
 
 @Override
 public void create () {
-    texture = new Texture("jungle.png");
+    jungleTexture = new Texture("jungle.png");
     batch = new SpriteBatch();
 }
 
@@ -61,9 +62,10 @@ public void render () {
     Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
     
     batch.begin();
-    batch.draw(texture, 0, 0);
+    batch.draw(jungleTexture, 0, 0);
     batch.end();
 }
+...
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105902741-e767a680-5fd3-11eb-8acf-a1a0f1ffd7cb.png)
 
