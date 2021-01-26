@@ -192,5 +192,6 @@ public class Core extends ApplicationAdapter {
         vfxManager.dispose();
         bloomEffect.dispose();
     }
-}```
+}
+```
 ![161b9vDwMo](https://user-images.githubusercontent.com/12948924/105922054-ac26a100-5fee-11eb-814c-030ec9d27bfc.gif)
