@@ -110,7 +110,7 @@ public class Core extends ApplicationAdapter {
         Gdx.gl.glClearColor(0, 0, 0, 1);
         Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
         
-        vfxEffect.update(Gdx.graphics.getDeltaTime());
+        vfxManager.update(Gdx.graphics.getDeltaTime());
         vfxManager.cleanUpBuffers();
         vfxManager.beginInputCapture();
         batch.begin();
