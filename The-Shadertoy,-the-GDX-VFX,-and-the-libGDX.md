@@ -73,7 +73,7 @@ public void dispose () {
 character  
 ![peach](https://user-images.githubusercontent.com/12948924/105903375-a7ed8a00-5fd4-11eb-84b5-adc9e7bf4b22.png)
 ```java
-batch.draw(peachTexture, 150, 150);
+batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105903578-e71bdb00-5fd4-11eb-8ac1-4cf7f926c923.png)
 
@@ -115,7 +115,7 @@ public class Core extends ApplicationAdapter {
         vfxManager.beginInputCapture();
         batch.begin();
         batch.draw(jungleTexture, 0, 0);
-        batch.draw(peachTexture, 150, 150);
+        batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
         batch.end();
         vfxManager.endInputCapture();
         vfxManager.applyEffects();
