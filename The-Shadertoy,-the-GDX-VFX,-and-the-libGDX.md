@@ -138,3 +138,58 @@ public class Core extends ApplicationAdapter {
 }
 ```
 ![bvpTYjkPnG](https://user-images.githubusercontent.com/12948924/105906284-57782b80-5fd8-11eb-9a39-dbe54e57dc05.gif)
+
+bloom example
+```java
+public class Core extends ApplicationAdapter {
+    Texture jungleTexture;
+    Texture peachTexture;
+    SpriteBatch batch;
+    VfxManager vfxManager;
+    BloomEffect bloomEffect;
+    
+    @Override
+    public void create() {
+        vfxManager = new VfxManager(Format.RGB888);
+        bloomEffect = new BloomEffect();
+        vfxManager.addEffect(bloomEffect);
+        
+        jungleTexture = new Texture("jungle.png");
+        peachTexture = new Texture("peach.png");
+        batch = new SpriteBatch();
+    }
+    
+    @Override
+    public void render() {
+        Gdx.gl.glClearColor(0, 0, 0, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        
+        bloomEffect.setBloomIntensity((float) Gdx.input.getX() / Gdx.graphics.getWidth() * 20);
+        vfxManager.update(Gdx.graphics.getDeltaTime());
+        
+        vfxManager.cleanUpBuffers();
+        vfxManager.beginInputCapture();
+        batch.begin();
+        batch.setColor(Color.WHITE);
+        batch.draw(jungleTexture, 0, 0);
+        batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
+        batch.end();
+        vfxManager.endInputCapture();
+        vfxManager.applyEffects();
+        vfxManager.renderToScreen();
+    }
+    
+    @Override
+    public void resize(int width, int height) {
+        vfxManager.resize(width, height);
+    }
+    
+    @Override
+    public void dispose() {
+        jungleTexture.dispose();
+        peachTexture.dispose();
+        batch.dispose();
+        vfxManager.dispose();
+        bloomEffect.dispose();
+    }
+}```
