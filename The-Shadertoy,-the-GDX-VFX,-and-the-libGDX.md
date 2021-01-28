@@ -1,7 +1,10 @@
 The goal of this tutorial is to show you how to convert a shader from Shadertoy to one that is compatible with libGDX. Then, you can implement GDX-VFX and create your own visual effects.
 
-# Desktop Project
-We're going to make a small LWJGL3 project to demonstrate the power of shaders. Or more specifically, how to *borrow* a shader and copypasta to your project. Make sure your desktop project looks something like this.
+# Sample Project Setup
+We're going to make a small LWJGL3 project to demonstrate the power of shaders. Or more specifically, how to *borrow* a shader and copypasta to your project.
+
+## Desktop Project
+Make sure your desktop project looks something like this.
 ```java
 public class DesktopLauncher {
     public static void main(String[] arg) {
@@ -12,7 +15,8 @@ public class DesktopLauncher {
 }
 ```
 
-Magnificent black screen
+## Core Project
+Make a basic game as seen below. Let's ignore Screen, Viewport, Camera, Stage, and all those regular niceties. We're doing game design on the cheap today.
 ```java
 package com.ray3k.demonstration;
 
@@ -40,7 +44,7 @@ public class Core extends ApplicationAdapter {
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105901532-5cd27780-5fd2-11eb-94fa-de9781afbb79.png)
 
-Jungle scene  
+Add the following jungle image to your project's assets. This will serve as our *epic* background.  
 ![jungle](https://user-images.githubusercontent.com/12948924/105901973-dff3cd80-5fd2-11eb-8826-009d8bf04bc5.png)
 ```java
 ...
