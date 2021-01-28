@@ -1,10 +1,12 @@
-480x480 demo
+The goal of this tutorial is to show you how to convert a shader from Shadertoy to one that is compatible with libGDX. Then, you can implement GDX-VFX and create your own visual effects.
+
+# Desktop Project
+We're going to make a small LWJGL3 project to demonstrate the power of shaders. Or more specifically, how to *borrow* a shader and copypasta to your project. Make sure your desktop project looks something like this.
 ```java
 public class DesktopLauncher {
     public static void main(String[] arg) {
         Lwjgl3ApplicationConfiguration config = new Lwjgl3ApplicationConfiguration();
         config.setWindowedMode(480, 480);
-        config.setBackBufferConfig(8, 8, 8, 8, 16, 0, 5);
         new Lwjgl3Application(new Core(), config);
     }
 }
