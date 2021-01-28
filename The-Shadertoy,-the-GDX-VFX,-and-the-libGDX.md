@@ -101,9 +101,46 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-convert to GDX shader
+use in GDX
 ```java
 ```
+
+convert to GDX shader
+```glsl
+#ifdef GL_ES
+	#define PRECISION mediump
+	precision PRECISION float;
+	precision PRECISION int;
+#else
+	#define PRECISION
+#endif
+```
+
+```glsl
+varying vec2 v_texCoords;
+uniform sampler2D u_texture0;
+uniform float u_amount;
+uniform float u_speed;
+uniform float u_time;
+```
+
+```glsl
+void main () {
+```
+
+```glsl
+vec2 uv = v_texCoords;
+```
+
+```glsl
+uv.y += (cos((uv.y + (u_time * 0.04 * u_speed)) * 45.0) * 0.0019 * u_amount) + (cos((uv.y + (u_time * 0.1 * u_speed)) * 10.0) * 0.002 * u_amount);
+```
+
+```glsl
+uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (sin((uv.y + (u_time * 0.1 * u_speed)) * 15.0) * 0.002 * u_amount);
+```
+
+Remove useless for loop and tint
 
 GDX-VFX
 ```java
