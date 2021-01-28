@@ -78,14 +78,14 @@ public void dispose () {
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105902741-e767a680-5fd3-11eb-8acf-a1a0f1ffd7cb.png)
 
-Our protagonist is the brave peach.  
+And now it is time for our brave protagonist. She'll follow the mouse for some smooth, fruit action. She's so nice, she's a peach!  
 ![peach](https://user-images.githubusercontent.com/12948924/105903375-a7ed8a00-5fd4-11eb-84b5-adc9e7bf4b22.png)
 ```java
 batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105903578-e71bdb00-5fd4-11eb-8ac1-4cf7f926c923.png)
 
-shadertoy https://www.shadertoy.com/view/4ltSDB
+So now we're going to get into shaders. Shaders are programs that basically render everything you see and allow you to add some wicked visual effects. We'll *borrow* this one from [shadertoy.com](https://www.shadertoy.com/). Shadertoy has quite the selection of freely available shaders, but most of them are not useful to us game designers. We'll focus on [this one](https://www.shadertoy.com/view/4ltSDB) that adds an underwater or drunk effect. Stop tipping that bottle!  
 ```glsl
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
 {
