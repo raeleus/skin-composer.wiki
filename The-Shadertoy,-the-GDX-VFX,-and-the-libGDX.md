@@ -77,8 +77,28 @@ batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.gr
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105903578-e71bdb00-5fd4-11eb-8ac1-4cf7f926c923.png)
 
-shadertoy
-```java
+shadertoy https://www.shadertoy.com/view/4ltSDB
+```glsl
+void mainImage( out vec4 fragColor, in vec2 fragCoord )
+{
+    vec2 uv = fragCoord.xy / iResolution.xy;
+    
+    uv.y += (cos((uv.y + (iTime * 0.04)) * 45.0) * 0.0019) +
+        (cos((uv.y + (iTime * 0.1)) * 10.0) * 0.002);
+
+    uv.x += (sin((uv.y + (iTime * 0.07)) * 15.0) * 0.0029) +
+        (sin((uv.y + (iTime * 0.1)) * 15.0) * 0.002);
+    
+    vec4 tex_color = texture(iChannel0, uv);
+    
+    for(int k = 0 ; k < 9 ; ++k){
+        
+    }
+    
+    tex_color+= vec4(0,26./256.,51./256.,1.);
+    
+    fragColor = tex_color;
+}
 ```
 
 convert to GDX shader
@@ -195,3 +215,7 @@ public class Core extends ApplicationAdapter {
 }
 ```
 ![161b9vDwMo](https://user-images.githubusercontent.com/12948924/105922054-ac26a100-5fee-11eb-814c-030ec9d27bfc.gif)
+
+Create your own VFX effect.
+```java
+```
