@@ -46,6 +46,8 @@ public class Core extends ApplicationAdapter {
 
 Add the following jungle image to your project's assets. This will serve as our *epic* background.  
 ![jungle](https://user-images.githubusercontent.com/12948924/105901973-dff3cd80-5fd2-11eb-8826-009d8bf04bc5.png)
+
+It's pretty simple to draw the jungle background with SpriteBatch if you ignore all the best practices of libGDX.
 ```java
 ...
 Texture jungleTexture;
@@ -76,7 +78,7 @@ public void dispose () {
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105902741-e767a680-5fd3-11eb-8acf-a1a0f1ffd7cb.png)
 
-character  
+Our protagonist is the brave peach.  
 ![peach](https://user-images.githubusercontent.com/12948924/105903375-a7ed8a00-5fd4-11eb-84b5-adc9e7bf4b22.png)
 ```java
 batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
