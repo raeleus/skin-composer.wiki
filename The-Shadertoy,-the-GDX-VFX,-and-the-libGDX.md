@@ -85,6 +85,7 @@ batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.gr
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105903578-e71bdb00-5fd4-11eb-8ac1-4cf7f926c923.png)
 
+## Playing with Shaders
 So now we're going to get into shaders. Shaders are programs that basically render everything you see and allow you to add some wicked visual effects. We'll *borrow* this one from [shadertoy.com](https://www.shadertoy.com/). Shadertoy has quite the selection of freely available shaders, but most of them are not useful to us game designers. We'll focus on [this one](https://www.shadertoy.com/view/4ltSDB) that adds an underwater or drunk effect. Stop tipping that bottle!  
 ```glsl
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
@@ -109,11 +110,11 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-use in GDX
+Save the above as a text file called "underwater.frag" in your assets folder. This is what we call a fragment shader, which operates on each pixel for the purposes of our example. I could go into the finer details of vertex shaders and other technical crap, but I don't care. Just read about it [here](https://github.com/libgdx/libgdx/wiki/Shaders), [here](https://thebookofshaders.com/), and [here](https://www.2dshaders.com/books/01-foundations/). Anyway, this is how we load that shader in GDX.
 ```java
 ```
 
-convert to GDX shader
+"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully you enabled debugging to see some of the issues.
 ```glsl
 #ifdef GL_ES
 	#define PRECISION mediump
