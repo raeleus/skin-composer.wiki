@@ -133,7 +133,7 @@ public void dispose() {
 }
 ```
 
-"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you enabled debugging to see some of the issues.  
+"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you logged the errors to the console.  
 ![image](https://user-images.githubusercontent.com/12948924/106214581-ec6b5800-6183-11eb-8e6f-bf9cfa81b0c8.png)
 
 Lets break down how we will adjust the shader so it will work with the sample project. At the very top of the file we need to add the following. 
@@ -147,10 +147,6 @@ Lets break down how we will adjust the shader so it will work with the sample pr
 #endif
 ```
 This ensures that your shader will work on GWT as well as other backends. HTML5 requires you to define the precision of your variables.
-
-We need to supply some parameters to libGDX from the game.
-```java
-```
 
 ```glsl
 varying vec2 v_texCoords;
@@ -177,6 +173,10 @@ uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (
 ```
 
 Remove useless for loop and tint. 1.0 instead of 1.
+
+We need to supply some parameters to libGDX from the game.
+```java
+```
 
 GDX-VFX
 ```java
