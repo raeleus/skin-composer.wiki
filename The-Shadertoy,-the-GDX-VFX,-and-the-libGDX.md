@@ -78,7 +78,7 @@ public void dispose () {
 ```
 ![image](https://user-images.githubusercontent.com/12948924/105902741-e767a680-5fd3-11eb-8acf-a1a0f1ffd7cb.png)
 
-And now it is time for our brave protagonist. She'll follow the mouse for some smooth, fruit action. She's so nice, she's a peach!  
+And now it is time for our brave protagonist. She'll follow the mouse for some smooth, fruit action. She's so nice, she's a peach! Add the following image to your assets and load the texture as before. Render it at the following calculated coordinates.  
 ![peach](https://user-images.githubusercontent.com/12948924/105903375-a7ed8a00-5fd4-11eb-84b5-adc9e7bf4b22.png)
 ```java
 batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
@@ -114,7 +114,7 @@ Save the above as a text file called "underwater.frag" in your assets folder. Th
 ```java
 ```
 
-"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully you enabled debugging to see some of the issues.
+"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you enabled debugging to see some of the issues. Lets break down how we will adjust the shader so it will work with the sample project.
 ```glsl
 #ifdef GL_ES
 	#define PRECISION mediump
@@ -123,6 +123,10 @@ Save the above as a text file called "underwater.frag" in your assets folder. Th
 #else
 	#define PRECISION
 #endif
+```
+
+We need to supply some parameters to libGDX from the game.
+```java
 ```
 
 ```glsl
