@@ -112,18 +112,41 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 
 Save the above as a text file called "underwater.frag" in your assets folder. This is what we call a fragment shader, which operates on each pixel for the purposes of our example. I could go into the finer details of vertex shaders and other technical crap, but I don't care. Just read about it [here](https://github.com/libgdx/libgdx/wiki/Shaders), [here](https://thebookofshaders.com/), and [here](https://www.2dshaders.com/books/01-foundations/). Anyway, this is how we load that shader in GDX.
 ```java
+...
+
+ShaderProgram shader;
+
+@Override
+public void create() {
+    ...
+    shader = new ShaderProgram(DefaultShader.getDefaultVertexShader(), Gdx.files.internal("underwater.frag").toString());
+    System.out.println(shader.getLog());
+    batch.setShader(shader);
+}
+
+...
+
+@Override
+public void dispose() {
+    ...
+    shader.dispose();
+}
 ```
 
-"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you enabled debugging to see some of the issues. Lets break down how we will adjust the shader so it will work with the sample project.
+"Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you enabled debugging to see some of the issues.  
+![image](https://user-images.githubusercontent.com/12948924/106214581-ec6b5800-6183-11eb-8e6f-bf9cfa81b0c8.png)
+
+Lets break down how we will adjust the shader so it will work with the sample project. At the very top of the file we need to add the following. 
 ```glsl
 #ifdef GL_ES
-	#define PRECISION mediump
-	precision PRECISION float;
-	precision PRECISION int;
+    #define PRECISION mediump
+    precision PRECISION float;
+    precision PRECISION int;
 #else
-	#define PRECISION
+    #define PRECISION
 #endif
 ```
+This ensures that your shader will work on GWT as well as other backends. HTML5 requires you to define the precision of your variables.
 
 We need to supply some parameters to libGDX from the game.
 ```java
@@ -153,7 +176,7 @@ uv.y += (cos((uv.y + (u_time * 0.04 * u_speed)) * 45.0) * 0.0019 * u_amount) + (
 uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (sin((uv.y + (u_time * 0.1 * u_speed)) * 15.0) * 0.002 * u_amount);
 ```
 
-Remove useless for loop and tint
+Remove useless for loop and tint. 1.0 instead of 1.
 
 GDX-VFX
 ```java
