@@ -136,7 +136,7 @@ public void dispose() {
 "Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you logged the errors to the console.  
 ![image](https://user-images.githubusercontent.com/12948924/106214581-ec6b5800-6183-11eb-8e6f-bf9cfa81b0c8.png)
 
-Lets break down how we will adjust the shader so it will work with the sample project. At the very top of the file we need to add the following. 
+Lets break down how we will adjust the shader so it will work with the sample project. At the very top of the "underwater.frag" file, we need to add the following. 
 ```glsl
 #ifdef GL_ES
     #define PRECISION mediump
@@ -148,6 +148,7 @@ Lets break down how we will adjust the shader so it will work with the sample pr
 ```
 This ensures that your shader will work on GWT as well as other backends. HTML5 requires you to define the precision of your variables.
 
+We need to specify variables to interact with the shader. Shadertoy adds its own common variables silently in the background, much to the dismay of the lazy GDX programmer who just wants a working shader.
 ```glsl
 varying vec2 v_texCoords;
 uniform sampler2D u_texture0;
@@ -156,6 +157,7 @@ uniform float u_speed;
 uniform float u_time;
 ```
 
+Change the mainImage method to the cleaner header that GDX requires.
 ```glsl
 void main () {
 ```
