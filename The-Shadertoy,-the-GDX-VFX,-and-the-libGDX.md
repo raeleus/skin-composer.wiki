@@ -157,11 +157,12 @@ uniform float u_speed;
 uniform float u_time;
 ```
 
-Change the mainImage method to the cleaner header that GDX requires.
+Change the mainImage method to the cleaner method header that GDX requires.
 ```glsl
 void main () {
 ```
 
+Shadertoy has you do some math to figure out the UV coordinates (the normalized. This is just directly available in GDX.
 ```glsl
 vec2 uv = v_texCoords;
 ```
