@@ -162,19 +162,45 @@ Change the mainImage method to the cleaner method header that GDX requires.
 void main () {
 ```
 
-Shadertoy has you do some math to figure out the UV coordinates (the normalized. This is just directly available in GDX.
+Shadertoy has you do some math to figure out UV coordinates (the normalized coordinates on the texture). This is just directly available in GDX.
 ```glsl
 vec2 uv = v_texCoords;
 ```
 
+In Shadertoy, you would just tweak the values directly in the code and recompile to change the appearance of the shader. We don't have that luxury in libGDX. We add variables to control the speed of the animation and the amount of the distortion and pass those values during runtime. We also have to change the weirdly named variables from Shadertoy to the equivalents that we defined. `iTime --> u_time` for example.
 ```glsl
 uv.y += (cos((uv.y + (u_time * 0.04 * u_speed)) * 45.0) * 0.0019 * u_amount) + (cos((uv.y + (u_time * 0.1 * u_speed)) * 10.0) * 0.002 * u_amount);
-```
-
-```glsl
 uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (sin((uv.y + (u_time * 0.1 * u_speed)) * 15.0) * 0.002 * u_amount);
 ```
 
+This is actually a poorly written shader. What is that loop doing? Erase that. We'll also erase the line that tints the output because that can be added by another effect later.
+```glsl
+#ifdef GL_ES
+	#define PRECISION mediump
+	precision PRECISION float;
+	precision PRECISION int;
+#else
+	#define PRECISION
+#endif
+
+varying vec2 v_texCoords;
+uniform sampler2D u_texture0;
+uniform float u_amount;
+uniform float u_speed;
+uniform float u_time;
+
+void main () {
+    vec2 uv = v_texCoords;
+
+    uv.y += (cos((uv.y + (u_time * 0.04 * u_speed)) * 45.0) * 0.0019 * u_amount) + (cos((uv.y + (u_time * 0.1 * u_speed)) * 10.0) * 0.002 * u_amount);
+
+    uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (sin((uv.y + (u_time * 0.1 * u_speed)) * 15.0) * 0.002 * u_amount);
+
+    gl_FragColor = texture2D(u_texture0, uv);
+}
+```
+
+There are some other differences that you need to be mindful of.
 Remove useless for loop and tint. 1.0 instead of 1.
 
 We need to supply some parameters to libGDX from the game.
