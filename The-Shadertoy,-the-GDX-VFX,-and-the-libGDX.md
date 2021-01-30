@@ -167,13 +167,13 @@ Shadertoy has you do some math to figure out UV coordinates (the normalized coor
 vec2 uv = v_texCoords;
 ```
 
-In Shadertoy, you would just tweak the values directly in the code and recompile to change the appearance of the shader. We don't have that luxury in libGDX. We add variables to control the speed of the animation and the amount of the distortion and pass those values during runtime. We also have to change the weirdly named variables from Shadertoy to the equivalents that we defined. `iTime --> u_time` for example.
+In Shadertoy, you would just tweak the values directly in the code and recompile to change the appearance of the shader. We don't have that luxury in libGDX. We add variables to control the speed of the animation and the amount of the distortion. We'll pass those values during runtime. We also have to change the weirdly named variables from Shadertoy to the equivalents that we defined. `iTime --> u_time` for example.
 ```glsl
 uv.y += (cos((uv.y + (u_time * 0.04 * u_speed)) * 45.0) * 0.0019 * u_amount) + (cos((uv.y + (u_time * 0.1 * u_speed)) * 10.0) * 0.002 * u_amount);
 uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (sin((uv.y + (u_time * 0.1 * u_speed)) * 15.0) * 0.002 * u_amount);
 ```
 
-This is actually a poorly written shader. What is that loop doing? Erase that. We'll also erase the line that tints the output because that can be added by another effect later.
+This is actually a poorly written shader. What is that loop doing? Erase that. We'll also erase the line that tints the output because that can be added by another effect later. This is the complete shader now.
 ```glsl
 #ifdef GL_ES
 	#define PRECISION mediump
@@ -200,10 +200,9 @@ void main () {
 }
 ```
 
-There are some other differences that you need to be mindful of.
-Remove useless for loop and tint. 1.0 instead of 1.
+There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture0, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for, but that is an exercise for the reader. In other words, I couldn't be arsed.
 
-We need to supply some parameters to libGDX from the game.
+Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters.
 ```java
 ```
 
