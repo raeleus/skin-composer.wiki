@@ -209,8 +209,28 @@ void main () {
 
 There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for, but that is an exercise for the reader. In other words, I couldn't be arsed to explain it to you.
 
-Don't get excited just yet. Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters.
+Whoa, whoa whoa. Hold your horses, bud. Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters. Check out this updated code
 ```java
+...
+float time;
+...
+
+@Override
+public void render() {
+    Gdx.gl.glClearColor(0, 0, 0, 1);
+    Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+    
+    time += Gdx.graphics.getDeltaTime();
+    batch.setShader(shader);
+    batch.begin();
+    shader.setUniformf("u_amount", 10);
+    shader.setUniformf("u_speed", .5f);
+    shader.setUniformf("u_time", time);
+    batch.draw(jungleTexture, 0, 0);
+    batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f,
+            Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
+    batch.end();
+}
 ```
 
 GDX-VFX
