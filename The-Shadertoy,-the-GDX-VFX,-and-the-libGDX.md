@@ -232,6 +232,7 @@ public void render() {
     batch.end();
 }
 ```
+![bvpTYjkPnG](https://user-images.githubusercontent.com/12948924/105906284-57782b80-5fd8-11eb-9a39-dbe54e57dc05.gif)
 
 What if you want the shader to only apply to certain textures? You can switch shaders between textures, applying the effect only to the peach. `null` is the default shader.
 ```java
@@ -247,7 +248,9 @@ batch.end();
 ```
 ![11HMGHpnkY](https://user-images.githubusercontent.com/12948924/106362397-7546d880-62d7-11eb-9929-58d22536b8aa.gif)
 
-GDX-VFX
+## GDX-VFX
+Messing with shaders directly is all well and good, but it gets pretty hairy when you try to layer several effects on top of each other. Say you wanted to apply an underwater effect, tint it green, add some bloom, and make it look like a CRT. Now think about adding/removing those effects dynamically during gameplay. That would be pretty wild to code in a single fragment shader. Enter [GDX-VFX](https://github.com/crashinvaders/gdx-vfx). This library provides a wealth of commonly used shaders and a mechanism to automatically stack the effects. No more grotesque shader management.
+
 ```java
 public class Core extends ApplicationAdapter {
     Texture jungleTexture;
@@ -301,7 +304,7 @@ public class Core extends ApplicationAdapter {
 ```
 ![bvpTYjkPnG](https://user-images.githubusercontent.com/12948924/105906284-57782b80-5fd8-11eb-9a39-dbe54e57dc05.gif)
 
-bloom example
+Nice of them to include a water distortion effect, ehh? There are many different ones to toy with. Check out bloom, for example
 ```java
 public class Core extends ApplicationAdapter {
     Texture jungleTexture;
