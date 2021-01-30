@@ -119,18 +119,25 @@ ShaderProgram shader;
 @Override
 public void create() {
     ...
-    shader = new ShaderProgram(DefaultShader.getDefaultVertexShader(), Gdx.files.internal("underwater.frag").readString());
+    batch = new SpriteBatch();
+    shader = new ShaderProgram(batch.getShader().getVertexShaderSource(), Gdx.files.internal("underwater.frag").readString());
     System.out.println(shader.getLog());
-    batch.setShader(shader);
 }
 
-...
+@Override
+public void render() {
+    ...
+    batch.setShader(shader);
+    batch.begin();
+    ...
+}
 
 @Override
 public void dispose() {
     ...
     shader.dispose();
 }
+...
 ```
 
 "Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you logged the errors to the console.  
@@ -151,7 +158,7 @@ This ensures that your shader will work on GWT as well as other backends. HTML5 
 We need to specify variables to interact with the shader. Shadertoy adds its own common variables silently in the background, much to the dismay of the lazy GDX programmer who just wants a working shader.
 ```glsl
 varying vec2 v_texCoords;
-uniform sampler2D u_texture0;
+uniform sampler2D u_texture;
 uniform float u_amount;
 uniform float u_speed;
 uniform float u_time;
@@ -184,7 +191,7 @@ This is actually a poorly written shader. What is that loop doing? Erase that. W
 #endif
 
 varying vec2 v_texCoords;
-uniform sampler2D u_texture0;
+uniform sampler2D u_texture;
 uniform float u_amount;
 uniform float u_speed;
 uniform float u_time;
@@ -196,11 +203,11 @@ void main () {
 
     uv.x += (sin((uv.y + (u_time * 0.07 * u_speed)) * 15.0) * 0.0029 * u_amount) + (sin((uv.y + (u_time * 0.1 * u_speed)) * 15.0) * 0.002 * u_amount);
 
-    gl_FragColor = texture2D(u_texture0, uv);
+    gl_FragColor = texture2D(u_texture, uv);
 }
 ```
 
-There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture0, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for, but that is an exercise for the reader. In other words, I couldn't be arsed.
+There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for, but that is an exercise for the reader. In other words, I couldn't be arsed.
 
 Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters.
 ```java
@@ -244,17 +251,17 @@ public class Core extends ApplicationAdapter {
     }
     
     @Override
-    public void resize(int width, int height) {
-        vfxManager.resize(width, height);
-    }
-    
-    @Override
     public void dispose() {
         jungleTexture.dispose();
         peachTexture.dispose();
         batch.dispose();
         vfxManager.dispose();
         vfxEffect.dispose();
+    }
+
+    @Override
+    public void resize(int width, int height) {
+        vfxManager.resize(width, height);
     }
 }
 ```
