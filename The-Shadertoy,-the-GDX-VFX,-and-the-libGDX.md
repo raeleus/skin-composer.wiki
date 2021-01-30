@@ -134,7 +134,7 @@ public void dispose() {
 ```
 
 "Why didn't that work?" you must be thinking to yourself. Did you really think you could just copy paste that code into libGDX and expect it to work? You fool! Thankfully, you logged the errors to the console.  
-![image](https://user-images.githubusercontent.com/12948924/106343745-c913dc00-625b-11eb-93db-0f21ff98234d.png)
+![image](https://user-images.githubusercontent.com/12948924/106343779-f1033f80-625b-11eb-8412-16684bdeee1b.png)
 
 Lets break down how we will adjust the shader so it will work with the sample project. At the very top of the "underwater.frag" file, we need to add the following. 
 ```glsl
