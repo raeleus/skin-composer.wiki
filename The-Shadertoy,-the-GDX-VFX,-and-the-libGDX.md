@@ -119,7 +119,7 @@ ShaderProgram shader;
 @Override
 public void create() {
     ...
-    shader = new ShaderProgram(DefaultShader.getDefaultVertexShader(), Gdx.files.internal("underwater.frag").toString());
+    shader = new ShaderProgram(DefaultShader.getDefaultVertexShader(), Gdx.files.internal("underwater.frag").readString());
     System.out.println(shader.getLog());
     batch.setShader(shader);
 }
