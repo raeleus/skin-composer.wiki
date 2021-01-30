@@ -209,7 +209,7 @@ void main () {
 
 There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for, but that is an exercise for the reader. In other words, I couldn't be arsed to explain it to you.
 
-Whoa, whoa whoa. Hold your horses, bud. Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters. Check out this updated code
+Whoa, whoa whoa. Hold your horses, bud. Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters. These values can be modified during runtime to make animated effects. Check out this updated code:
 ```java
 ...
 float time;
@@ -257,13 +257,13 @@ public class Core extends ApplicationAdapter {
     Texture peachTexture;
     SpriteBatch batch;
     VfxManager vfxManager;
-    ChainVfxEffect vfxEffect;
+    WaterDistortionEffect waterEffect;
     
     @Override
     public void create() {
         vfxManager = new VfxManager(Format.RGB888);
-        vfxEffect = new WaterDistortionEffect(10f, .5f);
-        vfxManager.addEffect(vfxEffect);
+        waterEffect = new WaterDistortionEffect(10f, .5f);
+        vfxManager.addEffect(waterEffect);
         
         jungleTexture = new Texture("jungle.png");
         peachTexture = new Texture("peach.png");
@@ -293,9 +293,9 @@ public class Core extends ApplicationAdapter {
         peachTexture.dispose();
         batch.dispose();
         vfxManager.dispose();
-        vfxEffect.dispose();
+        waterEffect.dispose();
     }
-
+    
     @Override
     public void resize(int width, int height) {
         vfxManager.resize(width, height);
