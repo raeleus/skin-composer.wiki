@@ -249,7 +249,7 @@ batch.end();
 ![11HMGHpnkY](https://user-images.githubusercontent.com/12948924/106362397-7546d880-62d7-11eb-9929-58d22536b8aa.gif)
 
 ## GDX-VFX
-Messing with shaders directly is all well and good, but it gets pretty hairy when you try to layer several effects on top of each other. Say you wanted to apply an underwater effect, tint it green, add some bloom, and make it look like a CRT. Now think about adding/removing those effects dynamically during gameplay. That would be pretty wild to code in a single fragment shader. Enter [GDX-VFX](https://github.com/crashinvaders/gdx-vfx). This library provides a wealth of commonly used shaders and a mechanism to automatically stack the effects. No more grotesque shader management.
+Messing with shaders directly is all well and good, but it gets pretty hairy when you try to layer several effects on top of each other. Say you wanted to apply an underwater effect, tint it green, add some bloom, and make it look like a CRT. Now think about adding/removing those effects dynamically during gameplay. That would be pretty wild to code in a single fragment shader. Enter [GDX-VFX](https://github.com/crashinvaders/gdx-vfx#how-to-use). This library provides a wealth of commonly used shaders and a mechanism to automatically stack the effects. No more grotesque shader management. Follow the linked instructions to setup the lib and then copy the following example project.
 
 ```java
 public class Core extends ApplicationAdapter {
@@ -360,6 +360,67 @@ public class Core extends ApplicationAdapter {
 }
 ```
 ![161b9vDwMo](https://user-images.githubusercontent.com/12948924/105922054-ac26a100-5fee-11eb-814c-030ec9d27bfc.gif)
+
+Now combine them.
+```java
+public class Core extends ApplicationAdapter {
+    Texture jungleTexture;
+    Texture peachTexture;
+    SpriteBatch batch;
+    VfxManager vfxManager;
+    WaterDistortionEffect waterEffect;
+    BloomEffect bloomEffect;
+    
+    @Override
+    public void create() {
+        vfxManager = new VfxManager(Format.RGB888);
+        waterEffect = new WaterDistortionEffect(10f, .5f);
+        vfxManager.addEffect(waterEffect);
+        
+        bloomEffect = new BloomEffect();
+        vfxManager.addEffect(bloomEffect);
+        
+        jungleTexture = new Texture("jungle.png");
+        peachTexture = new Texture("peach.png");
+        batch = new SpriteBatch();
+    }
+    
+    @Override
+    public void render() {
+        Gdx.gl.glClearColor(0, 0, 0, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+    
+        bloomEffect.setBloomIntensity((float) Gdx.input.getX() / Gdx.graphics.getWidth() * 20);
+        vfxManager.update(Gdx.graphics.getDeltaTime());
+        
+        vfxManager.cleanUpBuffers();
+        vfxManager.beginInputCapture();
+        batch.begin();
+        batch.draw(jungleTexture, 0, 0);
+        batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
+        batch.end();
+        vfxManager.endInputCapture();
+        vfxManager.applyEffects();
+        vfxManager.renderToScreen();
+    }
+    
+    @Override
+    public void dispose() {
+        jungleTexture.dispose();
+        peachTexture.dispose();
+        batch.dispose();
+        vfxManager.dispose();
+        waterEffect.dispose();
+        bloomEffect.dispose();
+    }
+    
+    @Override
+    public void resize(int width, int height) {
+        vfxManager.resize(width, height);
+    }
+}
+```
+![ahITZrmPRq](https://user-images.githubusercontent.com/12948924/106362906-3f572380-62da-11eb-8add-83a72a23f529.gif)
 
 Create your own VFX effect.
 ```java
