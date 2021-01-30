@@ -221,17 +221,31 @@ public void render() {
     Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
     
     time += Gdx.graphics.getDeltaTime();
-    batch.setShader(shader);
-    batch.begin();
     shader.setUniformf("u_amount", 10);
     shader.setUniformf("u_speed", .5f);
     shader.setUniformf("u_time", time);
+    batch.setShader(shader);
+    batch.begin();
     batch.draw(jungleTexture, 0, 0);
     batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f,
             Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
     batch.end();
 }
 ```
+
+What if you want the shader to only apply to certain textures? You can switch shaders between textures, applying the effect only to the peach. `null` is the default shader.
+```java
+...
+batch.setShader(null);
+batch.begin();
+batch.draw(jungleTexture, 0, 0);
+batch.setShader(shader);
+batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f,
+        Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
+batch.end();
+...
+```
+![11HMGHpnkY](https://user-images.githubusercontent.com/12948924/106362397-7546d880-62d7-11eb-9929-58d22536b8aa.gif)
 
 GDX-VFX
 ```java
