@@ -86,7 +86,7 @@ batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.gr
 ![image](https://user-images.githubusercontent.com/12948924/105903578-e71bdb00-5fd4-11eb-8ac1-4cf7f926c923.png)
 
 ## Playing with Shaders
-So now we're going to get into shaders. Shaders are programs that basically render everything you see and allow you to add some wicked visual effects. We'll *borrow* one from [shadertoy.com](https://www.shadertoy.com/). Shadertoy has quite the selection of freely available shaders, but most of them are not useful to us game designers. We'll focus on [this one](https://www.shadertoy.com/view/4ltSDB) that adds an underwater or drunk effect. Stop tipping that bottle!  
+So now we're going to get into shaders. Shaders are programs that basically render everything you see and allow you to add some wicked visual effects. We'll *take inspiration* from [shadertoy.com](https://www.shadertoy.com/). Shadertoy has quite the selection of freely available shaders, but a lot of them are psychedellic color displays not useful to us game designers. We'll focus on [this one](https://www.shadertoy.com/view/4ltSDB) that adds an underwater or drunk effect. Stop tipping that bottle!  
 ```glsl
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
 {
