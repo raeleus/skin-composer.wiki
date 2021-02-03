@@ -1,7 +1,7 @@
 Shadertoy is host to a plethora of awesome shader effects that you can apply to your game. It's not as simple as copy and paste, however. The goal of this tutorial is not to show you the finer details of shaders. No. There are tons of books on this subject that you can read, and you frankly won't be much closer to actually implementing something useful in your game. The aim of this tutorial is to show you how to convert a shader from Shadertoy to one that is compatible with libGDX. Then, you can implement GDX-VFX to streamline and combine your effects.
 
 # Sample Project Setup
-We're going to make a small LWJGL3 project to demonstrate the power of shaders. Or more specifically, how to *borrow* a shader and copypasta to your project.
+We're going to make a small LWJGL3 project to demonstrate the power of shaders. Or more specifically, how to *borrow* a shader and profit.
 
 ## Desktop Project
 Make sure your desktop project looks something like this.
