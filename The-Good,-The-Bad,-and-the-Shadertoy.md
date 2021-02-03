@@ -422,7 +422,7 @@ public class Core extends ApplicationAdapter {
 ```
 ![ahITZrmPRq](https://user-images.githubusercontent.com/12948924/106362906-3f572380-62da-11eb-8add-83a72a23f529.gif)
 
-How about bloom in the background and tripping balls foreground? The secret is that you have to make sure to enable blending: `vfxManager.setBlendingEnabled(true);'
+How about bloom in the background and tripping balls foreground? The secret is that you have to make sure to enable blending: `vfxManager.setBlendingEnabled(true);`
 ```java
 public class Core extends ApplicationAdapter {
     Texture jungleTexture;
