@@ -261,7 +261,7 @@ public class Core extends ApplicationAdapter {
     
     @Override
     public void create() {
-        vfxManager = new VfxManager(Format.RGB888);
+        vfxManager = new VfxManager(Format.RGBA8888);
         waterEffect = new WaterDistortionEffect(10f, .5f);
         vfxManager.addEffect(waterEffect);
         
@@ -315,7 +315,7 @@ public class Core extends ApplicationAdapter {
     
     @Override
     public void create() {
-        vfxManager = new VfxManager(Format.RGB888);
+        vfxManager = new VfxManager(Format.RGBA8888);
         bloomEffect = new BloomEffect();
         vfxManager.addEffect(bloomEffect);
         
@@ -373,7 +373,7 @@ public class Core extends ApplicationAdapter {
     
     @Override
     public void create() {
-        vfxManager = new VfxManager(Format.RGB888);
+        vfxManager = new VfxManager(Format.RGBA8888);
         waterEffect = new WaterDistortionEffect(10f, .5f);
         vfxManager.addEffect(waterEffect);
         
@@ -421,6 +421,77 @@ public class Core extends ApplicationAdapter {
 }
 ```
 ![ahITZrmPRq](https://user-images.githubusercontent.com/12948924/106362906-3f572380-62da-11eb-8add-83a72a23f529.gif)
+
+How about bloom in the background and tripping balls foreground? The secret is that you have to make sure to enable blending: `vfxManager.setBlendingEnabled(true);'
+```java
+public class Core extends ApplicationAdapter {
+    Texture jungleTexture;
+    Texture peachTexture;
+    SpriteBatch batch;
+    VfxManager vfxManager;
+    WaterDistortionEffect waterEffect;
+    BloomEffect bloomEffect;
+
+    @Override
+    public void create() {
+        vfxManager = new VfxManager(Format.RGBA8888);
+        waterEffect = new WaterDistortionEffect(10f, .5f);
+        bloomEffect = new BloomEffect();
+
+        jungleTexture = new Texture("jungle.png");
+        peachTexture = new Texture("peach.png");
+        batch = new SpriteBatch();
+        vfxManager.setBlendingEnabled(true);
+    }
+
+    @Override
+    public void render() {
+        Gdx.gl.glClearColor(0, 0, 0, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+
+        bloomEffect.setBloomIntensity((float) Gdx.input.getX() / Gdx.graphics.getWidth() * 20);
+        bloomEffect.update(Gdx.graphics.getDeltaTime());
+        waterEffect.update(Gdx.graphics.getDeltaTime());
+        
+        vfxManager.cleanUpBuffers();
+        vfxManager.beginInputCapture();
+        vfxManager.addEffect(bloomEffect);
+        batch.begin();
+        batch.draw(jungleTexture, 0, 0);
+        batch.end();
+        vfxManager.endInputCapture();
+        vfxManager.applyEffects();
+        vfxManager.renderToScreen();
+        vfxManager.removeEffect(bloomEffect);
+    
+        vfxManager.cleanUpBuffers();
+        vfxManager.beginInputCapture();
+        vfxManager.addEffect(waterEffect);
+        batch.begin();
+        batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
+        batch.end();
+        vfxManager.endInputCapture();
+        vfxManager.applyEffects();
+        vfxManager.renderToScreen();
+        vfxManager.removeEffect(waterEffect);
+    }
+
+    @Override
+    public void dispose() {
+        jungleTexture.dispose();
+        peachTexture.dispose();
+        batch.dispose();
+        vfxManager.dispose();
+        waterEffect.dispose();
+        bloomEffect.dispose();
+    }
+
+    @Override
+    public void resize(int width, int height) {
+        vfxManager.resize(width, height);
+    }
+}
+```
 
 Create your own VFX effect.
 ```java
