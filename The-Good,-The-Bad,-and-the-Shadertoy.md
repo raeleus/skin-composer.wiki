@@ -207,7 +207,7 @@ void main () {
 }
 ```
 
-There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for, but that is an exercise for the reader. In other words, I couldn't be arsed to explain it to you.
+There are some other differences that you need to be mindful of. If you ever see any values listed with a trailing decimal point, add a 0 at the end. `1.0` instead of `1.` `gl_FragColor` instead of `fragColor`. `texture2d(u_texture, uv)` instead of `texture(iChannel0, uv)`. There are other things to look out for like variables not allowed in for loops on webgl, but that is an exercise for the reader. In other words, I couldn't be arsed to explain it to you.
 
 Whoa, whoa whoa. Hold your horses, bud. Those new values need to come from somewhere, right? We'll pass them from GDX to the shader as parameters. These values can be modified during runtime to make animated effects. Check out this updated code in your core project:
 ```java
@@ -494,7 +494,7 @@ public class Core extends ApplicationAdapter {
 ```
 ![4u3TaDnPXo](https://user-images.githubusercontent.com/12948924/106692612-a5b59d80-6589-11eb-80ff-639bb3b03a7a.gif)
 
-These default effects are all well and good, but they're meant for general purpose use. Sometimes you'll want something more complicated. Something more specic to your game. This is how you make your own VFX compatible shader. Take this glitch shader, for example.
+These default effects are nice and cozy, but they're meant for general purpose use. Sometimes you'll want something more complicated. Something more specic to your game. This is how you make your own VFX compatible shader. Take this [glitch shader](https://www.shadertoy.com/view/MtXBDs), for example.
 ```glsl
 //2D (returns 0 - 1)
 float random2d(vec2 n) { 
@@ -552,5 +552,74 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
     }
        
 	fragColor = vec4(outCol,1.0);
+}
+```
+
+We'll take the techniques mentioned previously to convert the shader to a GDX compatible version. This time, we'll get texture input from `u_texture0` instead of `u_texture` because GDX-VFX allows input from multiple textures.
+```glsl
+// Originally based on
+// https://www.shadertoy.com/view/MtXBDs
+
+#ifdef GL_ES
+precision mediump float;
+#endif
+
+varying vec2 v_texCoords;
+uniform sampler2D u_texture0;
+
+uniform float u_time;
+uniform float u_speed;
+uniform float u_amount;
+uniform vec2 u_viewport;
+uniform vec2 u_position;
+
+//2D (returns 0 - 1)
+float random2d(vec2 n) {
+    return fract(sin(dot(n, vec2(12.9898, 4.1414))) * 43758.5453);
+}
+
+float randomRange (in vec2 seed, in float min, in float max) {
+    return min + random2d(seed) * (max - min);
+}
+
+// return 1 if v inside 1d range
+float insideRange(float v, float bottom, float top) {
+   return step(bottom, v) - step(top, v);
+}
+
+void main()
+{
+    float time = floor(u_time * u_speed * 60.0);
+
+    //copy orig
+    vec3 outCol = texture2D(u_texture0, v_texCoords).rgb;
+
+    //randomly offset slices horizontally
+    float maxOffset = u_amount/2.0;
+    for (float i = 0.0; i < 2.0; i += 1.0) {
+        float sliceY = random2d(vec2(time, 2345.0 + float(i)));
+        float sliceH = random2d(vec2(time, 9035.0 + float(i))) * 0.25;
+        float hOffset = randomRange(vec2(time, 9625.0 + float(i)), -maxOffset, maxOffset);
+        vec2 uvOff = v_texCoords;
+        uvOff.x += hOffset;
+        if (insideRange(v_texCoords.y, sliceY, fract(sliceY+sliceH)) == 1.0){
+        	outCol = texture2D(u_texture0, uvOff).rgb;
+        }
+    }
+
+    //do slight offset on one entire channel
+    float maxColOffset = u_amount / 6.0;
+    float rnd = random2d(vec2(time , 9545.0));
+    vec2 colOffset = vec2(randomRange(vec2(time , 9545.0), -maxColOffset, maxColOffset),
+                       randomRange(vec2(time , 7205.0), -maxColOffset, maxColOffset));
+    if (rnd < 0.33) {
+        outCol.r = texture2D(u_texture0, v_texCoords + colOffset).r;
+    } else if (rnd < 0.66) {
+        outCol.g = texture2D(u_texture0, v_texCoords + colOffset).g;
+    } else {
+        outCol.b = texture2D(u_texture0, v_texCoords + colOffset).b;
+    }
+
+	gl_FragColor = vec4(outCol, 1.0);
 }
 ```
