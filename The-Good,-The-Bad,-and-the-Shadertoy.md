@@ -555,7 +555,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-We'll take the techniques mentioned previously to convert the shader to a GDX compatible version. This time, we'll get texture input from `u_texture0` instead of `u_texture` because GDX-VFX allows input from multiple textures.
+We'll take the techniques mentioned previously to convert the shader to a GDX compatible version. This time, we'll get texture input from `u_texture0` instead of `u_texture` because GDX-VFX allows input from multiple textures. Save this shader file in your assets folder as "glitch.frag".
 ```glsl
 // Originally based on
 // https://www.shadertoy.com/view/MtXBDs
@@ -637,7 +637,7 @@ public class GlitchEffect extends ShaderVfxEffect implements ChainVfxEffect {
     private float time = 0f;
 
     public GlitchEffect() {
-        super(VfxGLUtils.compileShader(Gdx.files.classpath("gdxvfx/shaders/screenspace.vert"), Gdx.files.internal("shaders/glitch.frag")));
+        super(VfxGLUtils.compileShader(Gdx.files.classpath("gdxvfx/shaders/screenspace.vert"), Gdx.files.internal("glitch.frag")));
         rebind();
     }
     
@@ -697,4 +697,6 @@ public class GlitchEffect extends ShaderVfxEffect implements ChainVfxEffect {
 }
 ```
 
-`gdxvfx/shaders/screenspace.vert` is a vertex shader provided by GDX-VFX. Besides that, the effect is largely just getters and setters for the provided values. `rebind()` is called whenever those values need to be updated to the shader.
+`gdxvfx/shaders/screenspace.vert` is a vertex shader provided by GDX-VFX. Besides that, the effect is largely just getters and setters for the provided values. `rebind()` is called whenever those values need to be updated to the shader. `render()` binds the texture and applies the shader. All very basic stuff. Now you can add this effect like any other effect.
+```java
+```
