@@ -699,4 +699,55 @@ public class GlitchEffect extends ShaderVfxEffect implements ChainVfxEffect {
 
 `gdxvfx/shaders/screenspace.vert` is a vertex shader provided by GDX-VFX. Besides that, the effect is largely just getters and setters for the provided values. `rebind()` is called whenever those values need to be updated to the shader. `render()` binds the texture and applies the shader. All very basic stuff. Now you can add this effect like any other effect.
 ```java
+public class Core extends ApplicationAdapter {
+    Texture jungleTexture;
+    Texture peachTexture;
+    SpriteBatch batch;
+    VfxManager vfxManager;
+    GlitchEffect glitchEffect;
+
+    @Override
+    public void create() {
+        vfxManager = new VfxManager(Format.RGBA8888);
+        glitchEffect = new GlitchEffect();
+
+        jungleTexture = new Texture("jungle.png");
+        peachTexture = new Texture("peach.png");
+        batch = new SpriteBatch();
+        vfxManager.setBlendingEnabled(true);
+        vfxManager.addEffect(glitchEffect);
+    }
+
+    @Override
+    public void render() {
+        Gdx.gl.glClearColor(0, 0, 0, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+    
+        vfxManager.cleanUpBuffers();
+        vfxManager.beginInputCapture();
+        batch.begin();
+        batch.draw(jungleTexture, 0, 0);
+        batch.draw(peachTexture, Gdx.input.getX() - peachTexture.getWidth() / 2f, Gdx.graphics.getHeight() - Gdx.input.getY() - peachTexture.getHeight() / 2f);
+        batch.end();
+        vfxManager.endInputCapture();
+        vfxManager.update(Gdx.graphics.getDeltaTime());
+        vfxManager.applyEffects();
+        vfxManager.renderToScreen();
+    }
+
+    @Override
+    public void dispose() {
+        jungleTexture.dispose();
+        peachTexture.dispose();
+        batch.dispose();
+        vfxManager.dispose();
+        glitchEffect.dispose();
+    }
+
+    @Override
+    public void resize(int width, int height) {
+        vfxManager.resize(width, height);
+    }
+}
 ```
+![9HOUeZPQyT](https://user-images.githubusercontent.com/12948924/106906897-7f3f5180-66b2-11eb-8b55-5e7e595e194e.gif)
