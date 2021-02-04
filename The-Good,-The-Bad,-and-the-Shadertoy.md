@@ -696,3 +696,5 @@ public class GlitchEffect extends ShaderVfxEffect implements ChainVfxEffect {
     }
 }
 ```
+
+`gdxvfx/shaders/screenspace.vert` is a vertex shader provided by GDX-VFX. Besides that, the effect is largely just getters and setters for the provided values. `rebind()` is called whenever those values need to be updated to the shader.
