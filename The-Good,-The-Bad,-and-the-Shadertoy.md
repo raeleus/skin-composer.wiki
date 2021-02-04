@@ -754,4 +754,4 @@ public class Core extends ApplicationAdapter {
 ```
 ![9HOUeZPQyT](https://user-images.githubusercontent.com/12948924/106906897-7f3f5180-66b2-11eb-8b55-5e7e595e194e.gif)
 
-That's my process from taking a shader from ShaderToy and applying it to GDX-VFX. I suggest testing the shader directly in very basic GDX project first before transforming it into a ChainVfxEffect. Make sure it runs well on HTML5 if you plan to target that platform. Good luck, my FX hungry friends!
+That's my process from taking a shader from ShaderToy and applying it to GDX-VFX. I suggest testing the shader directly in very basic GDX project first before transforming it into a ChainVfxEffect. Read the errors in the log and google them damn thangs. Make sure it runs well on HTML5 if you plan to target that platform. Good luck, my FX hungry friends!
