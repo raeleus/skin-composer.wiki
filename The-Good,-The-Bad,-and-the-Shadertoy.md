@@ -123,7 +123,9 @@ public void create() {
     ...
     batch = new SpriteBatch();
     shader = new ShaderProgram(batch.getShader().getVertexShaderSource(), Gdx.files.internal("underwater.frag").readString());
-    System.out.println(shader.getLog());
+    if (!shader.isCompiled()){
+        System.out.println(shader.getLog());
+    }
 }
 
 @Override
@@ -234,7 +236,8 @@ public void render() {
     batch.end();
 }
 ```
-![bvpTYjkPnG](https://user-images.githubusercontent.com/12948924/105906284-57782b80-5fd8-11eb-9a39-dbe54e57dc05.gif)
+![bvpTYjkPnG](https://user-images.githubusercontent.com/12948924/105906284-57782b80-5fd8-11eb-9a39-dbe54e57dc05.gif)  
+Note that when you're experimenting with variables, you may get strange errors about variables not existing even though you have clearly wrote them in the shader. That's because GDX strips variables that aren't directly used in the shader. You can avoid this headache by calling `ShaderProgram.pedantic = false;`
 
 What if you want the shader to only apply to certain textures? You can switch shaders between textures, applying the effect only to the peach. `null` is the default shader.
 ```java
