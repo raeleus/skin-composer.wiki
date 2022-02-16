@@ -148,6 +148,21 @@ horizontalGroup.reverse();
 
 ![image](https://user-images.githubusercontent.com/12948924/154196905-e3e75954-69b9-4fd0-8deb-1feae25e1b43.png)
 
+Notice that the width of each "cell" conforms to the minWidth of the widget in a HorizontalGroup.
+
+![large](https://user-images.githubusercontent.com/12948924/154197620-c2dbad22-b809-46c5-8d6b-8abad2f5c356.png) ![medium](https://user-images.githubusercontent.com/12948924/154197617-b505e1fb-5d7a-41d5-9ef2-7cafeed2e135.png) ![small](https://user-images.githubusercontent.com/12948924/154197618-94ae973b-d045-4445-9949-d5beb04ff140.png)
+
+```java
+HorizontalGroup horizontalGroup = new HorizontalGroup();
+table.add(horizontalGroup);
+
+horizontalGroup.addActor(widgetLarge);
+horizontalGroup.addActor(widgetMedium);
+horizontalGroup.addActor(widgetSmall);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154198003-e96445f4-e791-47e0-901c-96e4a6bdf6e6.png)
+
 alignment
 
 You can also use it to automatically wrap its children to the next row if elements overflow the available width.
