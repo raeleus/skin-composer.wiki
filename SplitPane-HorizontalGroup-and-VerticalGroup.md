@@ -221,9 +221,15 @@ horizontalGroup.wrap();
 
 ![image](https://user-images.githubusercontent.com/12948924/154201500-fee38084-9b86-4783-ba63-ec745b131356.png)
 
-wrap space
+You can reverse the order of the rows or columns if you desire.
 
-wrapreverse
+```java
+horizontalGroup.wrapReverse();
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154201674-2fa18b5a-6d31-4cbf-b923-fd0d11a01586.png)
+
+wrap space
 
 expand fill grow
 
