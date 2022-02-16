@@ -163,7 +163,7 @@ horizontalGroup.addActor(widgetSmall);
 
 ![image](https://user-images.githubusercontent.com/12948924/154198003-e96445f4-e791-47e0-901c-96e4a6bdf6e6.png)
 
-When the HorizontalGroup/VerticalGroup fills a large space, you can set the alignment of the contents.
+When the HorizontalGroup/VerticalGroup fills a large space, you can set the alignment of the contents. Beware that HorizontalGroup defaults to Align.left.
 
 ```java
 HorizontalGroup horizontalGroup = new HorizontalGroup();
@@ -178,12 +178,6 @@ horizontalGroup.align(Align.top);
 ![image](https://user-images.githubusercontent.com/12948924/154198692-f7990153-ffe1-4512-a1a6-1a9d155570c4.png)
 
 ```java
-HorizontalGroup horizontalGroup = new HorizontalGroup();
-table.add(horizontalGroup).grow();
-
-horizontalGroup.addActor(widgetLarge);
-horizontalGroup.addActor(widgetMedium);
-horizontalGroup.addActor(widgetSmall);
 horizontalGroup.align(Align.bottom);
 ```
 
@@ -192,17 +186,31 @@ horizontalGroup.align(Align.bottom);
 Notice that each individual widget is not aligned. When your child widgets are not uniform size, you can set the row alignment of each child in the HorizontalGroup. It's important to know the difference between align() and rowAlign(). Set column alignment in VerticalGroup.
 
 ```java
-HorizontalGroup horizontalGroup = new HorizontalGroup();
-table.add(horizontalGroup).grow();
-
-horizontalGroup.addActor(widgetLarge);
-horizontalGroup.addActor(widgetMedium);
-horizontalGroup.addActor(widgetSmall);
 horizontalGroup.align(Align.center);
 horizontalGroup.rowAlign(Align.bottom);
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/154199557-de29d464-03e5-4d73-8f7f-7bb65334fe32.png)
+
+Given an abundance of child widgets, you'll eventually run out of room and exceed the available space of the stage.
+
+```java
+HorizontalGroup horizontalGroup = new HorizontalGroup();
+table.add(horizontalGroup);
+
+horizontalGroup.addActor(widgetA);
+horizontalGroup.addActor(widgetB);
+horizontalGroup.addActor(widgetC);
+horizontalGroup.addActor(widgetD);
+horizontalGroup.addActor(widgetE);
+horizontalGroup.addActor(widgetF);
+horizontalGroup.addActor(widgetG);
+horizontalGroup.addActor(widgetH);
+horizontalGroup.addActor(widgetI);
+horizontalGroup.addActor(widgetJ);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154200776-f9556af6-f455-4dd4-8a18-6f5b6f36f563.png)
 
 You can also use it to automatically wrap its children to the next row if elements overflow the available width.
 
