@@ -126,6 +126,20 @@ horizontalGroup.addActor(widgetD);
 
 ![image](https://user-images.githubusercontent.com/12948924/154196670-40579f27-2569-4ac4-934a-38d39b2a1685.png)
 
+HorizontalGroups go from left to right. VerticalGroups go from top to bottom.
+
+```java
+VerticalGroup verticalGroup = new VerticalGroup();
+table.add(verticalGroup);
+
+verticalGroup.addActor(widgetA);
+verticalGroup.addActor(widgetB);
+verticalGroup.addActor(widgetC);
+verticalGroup.addActor(widgetD);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154197184-4a8da181-5515-4a6c-9264-dbf8a7e1643f.png)
+
 You can reverse the order of the elements by simply calling reverse().
 
 ```java
