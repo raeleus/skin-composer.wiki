@@ -110,11 +110,35 @@ splitPane.addListener(resizeArrowListener);
 ![X5bzzIqbsu](https://user-images.githubusercontent.com/12948924/105428855-27f6a700-5c05-11eb-847c-50d889345bf3.gif)
 
 # HorizontalGroup/VerticalGroup Layout
-HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table.
+HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table. But why would you want to use a HorizontalGroup instead of a Table? Horizontal group is a lot easier to add and remove elements to it. You don't have to think about rows or columns. You simply add actors to it.
 
-Why would you want to use a HorizontalGroup instead of a Table? It's easier to add and remove elements to it.
+```java
+HorizontalGroup horizontalGroup = new HorizontalGroup();
+table.add(horizontalGroup);
+
+![letter-a](https://user-images.githubusercontent.com/12948924/154196322-0564ab04-19b6-4154-b389-d569c5612651.png) ![letter-b](https://user-images.githubusercontent.com/12948924/154196324-8e16d519-7e33-4dbb-9325-367de293ff83.png) ![letter-c](https://user-images.githubusercontent.com/12948924/154196325-dc68b887-f673-4de5-904a-a27f762cc284.png) ![letter-d](https://user-images.githubusercontent.com/12948924/154196326-e34a2594-058d-4b1f-a94b-8d8e4734a27d.png)
+
+horizontalGroup.addActor(widgetA);
+horizontalGroup.addActor(widgetB);
+horizontalGroup.addActor(widgetC);
+horizontalGroup.addActor(widgetD);
+```
+
+reverse
+
+alignment
 
 You can also use it to automatically wrap its children to the next row if elements overflow the available width.
+
+row alignment
+
+wrap space
+
+wrapreverse
+
+expand fill grow
+
+padding and spacing
 
 # Further Steps
 Proceed with the next chapter, [10 - Images](https://github.com/raeleus/skin-composer/wiki/Images) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
