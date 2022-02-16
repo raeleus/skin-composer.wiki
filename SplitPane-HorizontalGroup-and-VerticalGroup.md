@@ -166,13 +166,16 @@ horizontalGroup.addActor(widgetSmall);
 When the HorizontalGroup/VerticalGroup fills a large space, you can set the alignment of the contents.
 
 ```java
+HorizontalGroup horizontalGroup = new HorizontalGroup();
+table.add(horizontalGroup).grow();
 
+horizontalGroup.addActor(widgetLarge);
+horizontalGroup.addActor(widgetMedium);
+horizontalGroup.addActor(widgetSmall);
+horizontalGroup.align(Align.top);
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/154198692-f7990153-ffe1-4512-a1a6-1a9d155570c4.png)
-
-
-When your child widgets are not uniform size, you can set the vertical alignment of each child in the HorizontalGroup. Set horizontal alignment in VerticalGroup.
 
 ```java
 HorizontalGroup horizontalGroup = new HorizontalGroup();
@@ -182,6 +185,14 @@ horizontalGroup.addActor(widgetLarge);
 horizontalGroup.addActor(widgetMedium);
 horizontalGroup.addActor(widgetSmall);
 horizontalGroup.align(Align.top);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154199170-0cb0a8ea-3d96-4463-861c-be79b0771c4b.png)
+
+When your child widgets are not uniform size, you can set the vertical alignment of each child in the HorizontalGroup. Set horizontal alignment in VerticalGroup.
+
+```java
+
 ```
 
 You can also use it to automatically wrap its children to the next row if elements overflow the available width.
