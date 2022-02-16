@@ -112,11 +112,11 @@ splitPane.addListener(resizeArrowListener);
 # HorizontalGroup/VerticalGroup Layout
 HorizontalGroup and VerticalGroup do not have a style at all because it is strictly used for layout very much like Table. But why would you want to use a HorizontalGroup instead of a Table? Horizontal group is a lot easier to add and remove elements to it. You don't have to think about rows or columns. You simply add actors to it.
 
+![letter-a](https://user-images.githubusercontent.com/12948924/154196322-0564ab04-19b6-4154-b389-d569c5612651.png) ![letter-b](https://user-images.githubusercontent.com/12948924/154196324-8e16d519-7e33-4dbb-9325-367de293ff83.png) ![letter-c](https://user-images.githubusercontent.com/12948924/154196325-dc68b887-f673-4de5-904a-a27f762cc284.png) ![letter-d](https://user-images.githubusercontent.com/12948924/154196326-e34a2594-058d-4b1f-a94b-8d8e4734a27d.png)
+
 ```java
 HorizontalGroup horizontalGroup = new HorizontalGroup();
 table.add(horizontalGroup);
-
-![letter-a](https://user-images.githubusercontent.com/12948924/154196322-0564ab04-19b6-4154-b389-d569c5612651.png) ![letter-b](https://user-images.githubusercontent.com/12948924/154196324-8e16d519-7e33-4dbb-9325-367de293ff83.png) ![letter-c](https://user-images.githubusercontent.com/12948924/154196325-dc68b887-f673-4de5-904a-a27f762cc284.png) ![letter-d](https://user-images.githubusercontent.com/12948924/154196326-e34a2594-058d-4b1f-a94b-8d8e4734a27d.png)
 
 horizontalGroup.addActor(widgetA);
 horizontalGroup.addActor(widgetB);
@@ -124,7 +124,15 @@ horizontalGroup.addActor(widgetC);
 horizontalGroup.addActor(widgetD);
 ```
 
-reverse
+![image](https://user-images.githubusercontent.com/12948924/154196670-40579f27-2569-4ac4-934a-38d39b2a1685.png)
+
+You can reverse the order of the elements by simply calling reverse().
+
+```java
+horizontalGroup.reverse();
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154196905-e3e75954-69b9-4fd0-8deb-1feae25e1b43.png)
 
 alignment
 
