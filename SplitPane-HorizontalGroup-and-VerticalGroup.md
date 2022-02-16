@@ -196,7 +196,7 @@ Given an abundance of child widgets, you'll eventually run out of room and excee
 
 ```java
 HorizontalGroup horizontalGroup = new HorizontalGroup();
-table.add(horizontalGroup);
+table.add(horizontalGroup).grow();
 
 horizontalGroup.addActor(widgetA);
 horizontalGroup.addActor(widgetB);
@@ -208,13 +208,18 @@ horizontalGroup.addActor(widgetG);
 horizontalGroup.addActor(widgetH);
 horizontalGroup.addActor(widgetI);
 horizontalGroup.addActor(widgetJ);
+horizontalGroup.align(Align.center);
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/154200776-f9556af6-f455-4dd4-8a18-6f5b6f36f563.png)
 
-You can also use it to automatically wrap its children to the next row if elements overflow the available width.
+You can set wrap so that the elements will flow to the next available row given the available space.
 
-row alignment
+```java
+horizontalGroup.wrap();
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154201500-fee38084-9b86-4783-ba63-ec745b131356.png)
 
 wrap space
 
