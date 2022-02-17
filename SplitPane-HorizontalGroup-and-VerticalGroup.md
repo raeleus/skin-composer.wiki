@@ -192,6 +192,14 @@ horizontalGroup.rowAlign(Align.bottom);
 
 ![image](https://user-images.githubusercontent.com/12948924/154199557-de29d464-03e5-4d73-8f7f-7bb65334fe32.png)
 
+If you want to stretch the widgets to make up the difference in size, you can use grow().
+
+```java
+horizontalGroup.grow();
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154397796-d9cb9bda-6dae-4f8d-b947-7c3ada4bef10.png)
+
 Given an abundance of child widgets, you'll eventually run out of room and exceed the available space of the stage.
 
 ```java
@@ -258,8 +266,6 @@ horizontalGroup.pad(150);
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/154397320-6e67124e-bf80-45db-8529-7abb29f9d280.png)
-
-expand fill grow
 
 # Further Steps
 Proceed with the next chapter, [10 - Images](https://github.com/raeleus/skin-composer/wiki/Images) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
