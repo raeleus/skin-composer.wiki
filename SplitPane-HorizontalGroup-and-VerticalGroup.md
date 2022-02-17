@@ -229,11 +229,37 @@ horizontalGroup.wrapReverse();
 
 ![image](https://user-images.githubusercontent.com/12948924/154201674-2fa18b5a-6d31-4cbf-b923-fd0d11a01586.png)
 
-wrap space
+Let's talk about spacing and padding now. Spacing is the distance between each individual widget. In the case of HorizontalGroup, it's the horizontal space between each element on a row.
+
+```java
+horizontalGroup.space(50);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154396374-2eab33d8-2660-4c59-b9f8-f8c775be5bc7.png)
+
+Notice that it doesn't affect the vertical space between each row. To change that, you need to set the wrap space.
+
+```java
+horizontalGroup.wrapSpace(20);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154396709-ca7f1581-b76f-41f3-9fcf-b1ca9b4ae1dc.png)
+
+Padding is the extra space around the entire HorizontalGroup/VerticalGroup. This may not seem intuitive because of how padding/spacing can be used with table cells.
+
+```java
+horizontalGroup.pad(50);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154397365-5fda13da-c1a9-4501-aca7-c3be3dcb507e.png)
+
+```java
+horizontalGroup.pad(150);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/154397320-6e67124e-bf80-45db-8529-7abb29f9d280.png)
 
 expand fill grow
-
-padding and spacing
 
 # Further Steps
 Proceed with the next chapter, [10 - Images](https://github.com/raeleus/skin-composer/wiki/Images) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
