@@ -42,6 +42,10 @@ See the [guide on the Ten Patch Editor](https://github.com/raeleus/skin-composer
 
 Often times you'll want to add a white, 1x1 pixel texture region to your atlas for effects or simple UI drawables. Now you can add these in Skin Composer without needing a source texture. You can specify the tint color and minimum size as well.
 
+## TinyVG Drawables
+
+See the [guide on implementing TinyVG](https://github.com/raeleus/skin-composer/wiki/TinyVG). TinyVG is an alternative to SVG that allows you to draw vector illustrations in your game.
+
 ## Custom Drawables
 
 Sometimes you want to create a drawable via code or you may have created your own drawable class in your project. To integrate these into your skin, you should use a custom drawable as a placeholder. Click the *Custom* button in the Drawables dialog. Enter a valid name and click *OK*. Unfortunately, Skin Composer can not render your custom drawable code. Instead you'll have a red box. Make sure to replace this drawable class before loading your skin in libGDX. You can also see the [custom classes](https://github.com/raeleus/skin-composer/wiki/Custom-Classes) option in Skin Composer.
