@@ -18,6 +18,7 @@ Thank you for choosing Skin Composer! Creating user interfaces can be fun and ea
 [Drawables](https://github.com/raeleus/skin-composer/wiki/Drawables)  
 [Nine Patches](https://github.com/raeleus/skin-composer/wiki/Nine-Patches)  
 [Ten Patches](https://github.com/raeleus/skin-composer/wiki/Ten-Patches)  
+[TinyVG](https://github.com/raeleus/skin-composer/wiki/TinyVG)
 [Classes, Styles, and the Preview Panel](https://github.com/raeleus/skin-composer/wiki/Classes,-Styles,-and-the-Preview-Panel)  
 [Custom Classes](https://github.com/raeleus/skin-composer/wiki/Custom-Classes)  
 [Exporting](https://github.com/raeleus/skin-composer/wiki/Exporting)  
