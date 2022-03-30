@@ -16,7 +16,7 @@ gdx-TinyVG is libGDX's implementation of TinyVG created by [Lyze](https://lyze.d
 
 Implementing the TinyVGDrawable in Skin Composer is easy enough, but the exported Skin will crash your game unless you use a custom JSON Loader. First, setup your project to include the gdx-TinyVG dependencies, then choose one of the following loaders:
 
-## TinyVGDrawable JSON Loader
+## TinyVGDrawable Custom Serializer
 
 The TinyVGDrawable is the most flexible implementation of TinyVG. However, it is resource intensive and will increase the number of draw calls every time it's used. The custom JSON loader overrides the default behavior of the Skin loader and properly creates a Drawable based on Skin Composer's output format. Use the following code to create the loader:
 
@@ -50,7 +50,7 @@ skin = new Skin(Gdx.files.internal("path/to/skin.json")) {
 };
 ```
 
-## TinyVGRegionDrawable JSON Loader
+Use your Skin like normal and your widgets will function with fully scalable vector art!
 
 
 
