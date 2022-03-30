@@ -22,32 +22,32 @@ The TinyVGDrawable is the most flexible implementation of TinyVG. However, it is
 
 ```java
 TinyVGShapeDrawer drawer = new TinyVGShapeDrawer(spriteBatch);
-        TinyVGAssetLoader loader = new TinyVGAssetLoader();
-        
-        skin = new Skin(Gdx.files.internal("skin/test.json")) {
-            //Override json loader to process TinyVGDrawables from skin JSON
+TinyVGAssetLoader loader = new TinyVGAssetLoader();
+
+skin = new Skin(Gdx.files.internal("skin/test.json")) {
+    //Override json loader to process TinyVGDrawables from skin JSON
+    @Override
+    protected Json getJsonLoader(final FileHandle skinFile) {
+        Json json = super.getJsonLoader(skinFile);
+        final Skin skin = this;
+    
+        json.setSerializer(TinyVGDrawable.class, new Json.ReadOnlySerializer<TinyVGDrawable>() {
             @Override
-            protected Json getJsonLoader(final FileHandle skinFile) {
-                Json json = super.getJsonLoader(skinFile);
-                final Skin skin = this;
-            
-                json.setSerializer(TinyVGDrawable.class, new Json.ReadOnlySerializer<TinyVGDrawable>() {
-                    @Override
-                    public TinyVGDrawable read(Json json, JsonValue jsonData, Class type) {
-                        String file = json.readValue("file", String.class, jsonData);
-                        jsonData.remove("file");
-                        
-                        boolean clipBasedOnTVGsize = json.readValue("clipBasedOnTVGsize",Boolean.class, jsonData);
-                        jsonData.remove("clipBasedOnTVGsize");
-                        
-                        TinyVG tinyVG = loader.load(file);
-                        return new TinyVGDrawable(tinyVG, drawer);
-                    }
-                });
-            
-                return json;
+            public TinyVGDrawable read(Json json, JsonValue jsonData, Class type) {
+                String file = json.readValue("file", String.class, jsonData);
+                jsonData.remove("file");
+                
+                boolean clipBasedOnTVGsize = json.readValue("clipBasedOnTVGsize",Boolean.class, jsonData);
+                jsonData.remove("clipBasedOnTVGsize");
+                
+                TinyVG tinyVG = loader.load(file);
+                return new TinyVGDrawable(tinyVG, drawer);
             }
-        };
+        });
+    
+        return json;
+    }
+};
 ```
 
 ## TinyVGRegionDrawable JSON Loader
