@@ -24,12 +24,11 @@ The TinyVGDrawable is the most flexible implementation of TinyVG. However, it is
 TinyVGShapeDrawer drawer = new TinyVGShapeDrawer(spriteBatch);
 TinyVGAssetLoader loader = new TinyVGAssetLoader();
 
-skin = new Skin(Gdx.files.internal("skin/test.json")) {
+skin = new Skin(Gdx.files.internal("path/to/skin.json")) {
     //Override json loader to process TinyVGDrawables from skin JSON
     @Override
     protected Json getJsonLoader(final FileHandle skinFile) {
         Json json = super.getJsonLoader(skinFile);
-        final Skin skin = this;
     
         json.setSerializer(TinyVGDrawable.class, new Json.ReadOnlySerializer<TinyVGDrawable>() {
             @Override
@@ -41,6 +40,7 @@ skin = new Skin(Gdx.files.internal("skin/test.json")) {
                 jsonData.remove("clipBasedOnTVGsize");
                 
                 TinyVG tinyVG = loader.load(file);
+                tinyVG.setClipBasedOnTVGSize(clipBasedOnTVGsize);
                 return new TinyVGDrawable(tinyVG, drawer);
             }
         });
