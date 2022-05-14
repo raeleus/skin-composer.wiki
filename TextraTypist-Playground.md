@@ -4,7 +4,7 @@ TextraTypist Playground is a module of Skin Composer used to help construct the 
 
 # Preparation
 
-Using the latest version of Skin Composer, create a new project or open an existing one. If you wish to use your own fonts with TextraTypist, go to Project >> Fonts and create the fonts you want to use. Note that TextraTypist only allows for up to 15 fonts in a single family, so Playground will only recognize the first 15 that you have created. These can be Bitmap or FreeType fonts.
+Using the latest version of Skin Composer, create a new project or open an existing one. If you wish to use your own fonts with TextraTypist, go to Project >> Fonts and create the fonts that you want to use. Note that TextraTypist only allows for up to 15 fonts in a single family, so Playground will only recognize the first 15 that you have created. These can be Bitmap or FreeType fonts.
 
 To implement TextraTypist in your own libGDX project, follow the [setup guide on GitHub](https://github.com/tommyettinger/textratypist#how-do-i-get-it). Create a TypingLabel and implement it in your UI layout. The text you create in Playground will be copied and pasted into these labels.
 
