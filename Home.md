@@ -26,6 +26,7 @@ Thank you for choosing Skin Composer! Creating user interfaces can be fun and ea
 [Saving / Loading](https://github.com/raeleus/skin-composer/wiki/Saving---Loading)  
 [VisUI Skins](https://github.com/raeleus/skin-composer/wiki/VisUI-Skins)  
 [Tips and Tricks](https://github.com/raeleus/skin-composer/wiki/Tips-and-Tricks)  
+[TextraTypist Playground](https://github.com/raeleus/skin-composer/wiki/TextraTypist-Playground)  
 
 ## Scene Composer
 
