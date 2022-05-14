@@ -1,1 +1,3 @@
-content
+TextraTypist is an advanced text rendering library created by Tommy Ettinger to be used with Scene2D. This enables the ability to mark text with font effects like bold, italics, and underlining. See TextraLabel as a replacement for Label. The library also includes a modified version of Rafa's TypingLabel
+
+TextraTypist Playground is a utility to help construct the markup necessary for rendering a TextraLabel or TypingLabel. Silmply write text in the code textfield, then apply formatting to selected parts of the text by clicking the formatting buttons along the top. With every keystroke, you will see a live preview of the TypingLabel. Click the code "copy" button and paste it into your project.
