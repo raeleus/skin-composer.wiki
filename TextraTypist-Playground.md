@@ -140,3 +140,22 @@ You can drag your custom colors into your preferred order. Drag a custom color a
 
 Click "OK" to choose your custom color. "Cancel" to exit the dialog.
 
+# Implementing Text
+
+View the preview of your TypingLabel in the bottom portion of the window.
+
+Click the color button to choose a different background. It is best to test your text against a background that closely matches what will be seen in game.
+
+Once you are satisfied with the result, click the copy button under "Code". This copies the tokenized text to the clipboard.
+
+In your code, prepare a TypingLabel or TextraLabel as specified in the [TextraTypist documentation](https://github.com/tommyettinger/textratypist#how-do-i-get-it). Note that TextraLabel does not display animated typing effects.
+
+Paste the text as a parameter to the constructor of your label. Ensure that the text is quoted and escaped correctly.
+
+To copy the plain text version without tokens, return to Skin Composer and click the copy button under "Preview".
+
+# Finishing Up
+
+To return to Skin Composer, click "File" and select "Quit to Skin Composer.
+
+Note that your text is not persisted when you return to the Playground and it is not saved with your Skin Composer Project. Custom colors, however, are persisted between all sessions.
