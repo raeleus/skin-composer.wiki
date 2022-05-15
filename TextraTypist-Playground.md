@@ -22,7 +22,33 @@ The menu buttons allow you to navigate through the different screens.
 
 The Formatting Bar contains all the functions available for applying effects and formatting to your text.
 
-The Code text area allows you to type your text and modify the formatting tags on the fly.
+The Code text area allows you to type your text and modify the formatting tokens on the fly.
 
 The Preview label shows you a live preview of the TypingLabel. It is updated automatically and repeats the animation with every new key stroke in the Code text area.
+
+## Basic Formatting
+
+Type text in the Code text area, then highlight the text that you want to modify.
+
+Click the "B" button to apply bold. Notice that tokens have been added to the beginning and end of the selection. That means the formatting will only apply to that selection.
+
+Another technique is to single click where you want formatting to begin, then click the "B" button.
+
+This time, a single token has been added. All text from this point on will be bold.
+
+You can combine various tokens to achieve multiple appearances very much like a typical rich text editor.
+
+Applies bold formatting, making the text look thicker and creates emphasis.
+
+Applies italics formatting, slanting the text and creating a different kind of emphasis.
+
+Superscript decreases the font size and elevates the text above the line. This is often used for exponents in math.
+
+Subscript decreases the font size and lowers the text below the line. This is often used in chemical formulas.
+
+Midscript decreases the font size and places text at the center of the line. This is an in-between of superscript and subscript.
+
+
+
+Alternatively, you can just type your own tokens if you happen to know the names. See the [token documentation](https://github.com/tommyettinger/textratypist#and-now-its-got-style).
 
