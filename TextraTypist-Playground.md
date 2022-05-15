@@ -48,6 +48,10 @@ Subscript decreases the font size and lowers the text below the line. This is of
 
 Midscript decreases the font size and places text at the center of the line. This is an in-between of superscript and subscript.
 
+Applies underlining to the text. This can draw attention to a particular phrase. The line is created from the underline character specified in the font.
+
+Applies a strikethrough to the text. This can invalidate a phrase without deleting it entirely. The line is created from the dash character specified in the font.
+
 
 
 Alternatively, you can just type your own tokens if you happen to know the names. See the [token documentation](https://github.com/tommyettinger/textratypist#and-now-its-got-style).
