@@ -1,4 +1,4 @@
-TextraTypist is an advanced text rendering library created by Tommy Ettinger to be used with Scene2D. This enables the ability to mark text with font effects like bold, italics, and underlining. See TextraLabel as a replacement for Label. The library also includes a modified version of Rafa's TypingLabel for many typing effects.
+[TextraTypist](https://github.com/tommyettinger/textratypist#textratypist) is an advanced text rendering library created by Tommy Ettinger to be used with Scene2D. This enables the ability to mark text with font effects like bold, italics, and underlining. See TextraLabel as a replacement for Label. The library also includes a modified version of Rafa's [TypingLabel](https://github.com/rafaskb/typing-label#typinglabel) for many typing effects.
 
 TextraTypist Playground is a module of Skin Composer used to help construct the markup necessary for rendering a TextraLabel or TypingLabel. By following this guide, you will be able to use the utility to type your text, apply formatting, and then copy the resulting code to your own project.
 
@@ -64,4 +64,28 @@ Alternatively, you can just type your own tokens if you happen to know the names
 
 ## Effects
 
-Click the "FX" button to open the effects preview
+Click the "FX" button to open the effects preview.
+
+You can choose an effect from the select box.
+
+You can change the values by typing a new one in the field or using the buttons to the right. The preview will update as you make changes.
+
+Boolean values can be activated or deactivated by clicking on them.
+
+For effects that require colors, click the swatch to open the color picker.
+
+"Var" and "Event" take text input to link your typing animation with your game code.
+
+Click "OK" to insert the token into the text.
+
+If you've made changes to the default values, the token will include your parameters.
+
+Otherwise, the default token name will be used.
+
+If you have a range of text selected, opening and closing tokens will be created.
+
+Select the "Reset" effect to reset all effects to the default typing effect.
+
+Refer to [Rafa's documentation](https://github.com/rafaskb/typing-label/wiki/Tokens) to learn more about effects and their parameters.
+
+## Fonts
