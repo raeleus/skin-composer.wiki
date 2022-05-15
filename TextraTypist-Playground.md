@@ -118,3 +118,25 @@ Traditional fonts will look blurry at larger scales.
 
 ## Color
 
+Click "Select a color..."
+
+Choosing a named color will insert the corresponding color token into the text.
+
+If you have a range of text selected, opening and closing tokens will be created.
+
+Select "Default" to reset the color to the label's default color.
+
+Choose "More colors..." to open the color picker.
+
+You can mix a color using any of the available color models.
+
+You can also enter a six or eight digit hexadecimal value in the field.
+
+Or you can select a color from the swatches menu.
+
+To store your currently mixed color for selection later, click the "+" button under "Custom".
+
+You can drag your custom colors into your preferred order. Drag a custom color away to remove it.
+
+Click "OK" to choose your custom color. "Cancel" to exit the dialog.
+
