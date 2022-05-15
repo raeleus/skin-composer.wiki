@@ -102,3 +102,19 @@ The function of fonts in your game is dependent on the correct font family being
 
 ## Size
 
+Click "Select a size..."
+
+Choosing a size inserts the token into the text.
+
+If you have a range of text selected, opening and closing tokens will be created.
+
+You can change the size of the text to a more precise number by changing the value in the token. The size is capped at a maximum of 375%.
+
+Select "Default" to reset the size to the label's default size.
+
+The appearance of scaled fonts is dependent on the font chosen. If a font has been configured for distance field, it will scale up without any artifacts.
+
+Traditional fonts will look blurry at larger scales.
+
+## Color
+
