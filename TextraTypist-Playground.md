@@ -89,3 +89,16 @@ Select the "Reset" effect to reset all effects to the default typing effect.
 Refer to [Rafa's documentation](https://github.com/rafaskb/typing-label/wiki/Tokens) to learn more about effects and their parameters.
 
 ## Fonts
+
+Click "Select a font..." to open the font menu. The available fonts depend on the chosen font family when Playground was launched.
+
+Choosing a font inserts the token into the text.
+
+If you have a range of text selected, opening and closing tokens will be created.
+
+Select "Default" to reset the font to the label's default font.
+
+The function of fonts in your game is dependent on the correct font family being loaded and/or created in code. See the [font section](https://github.com/tommyettinger/textratypist#but-wait-theres-fonts) of the TextraTypist documentation.
+
+## Size
+
