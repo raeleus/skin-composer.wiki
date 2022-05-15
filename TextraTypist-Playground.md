@@ -158,4 +158,4 @@ To copy the plain text version without tokens, return to Skin Composer and click
 
 To return to Skin Composer, click "File" and select "Quit to Skin Composer.
 
-Note that your text is not persisted when you return to the Playground and it is not saved with your Skin Composer Project. Custom colors, however, are persisted between all sessions.
+Note that your text is not persisted when you return to the Playground and it is not saved with your Skin Composer project. Custom colors, however, are persisted between all sessions.
