@@ -52,7 +52,16 @@ Applies underlining to the text. This can draw attention to a particular phrase.
 
 Applies a strikethrough to the text. This can invalidate a phrase without deleting it entirely. The line is created from the dash character specified in the font.
 
+Uppercase Mode makes all text appear as capital despite whatever case they are written in.
 
+Lowercase Mode makes all text appear as lowercase despite whatever case they are written in.
+
+Capitalize Each Word Mode capitalizes the first letter of each word despite whatever case they are written in.
+
+Resets all formatting and effects to the defaults of the label.
 
 Alternatively, you can just type your own tokens if you happen to know the names. See the [token documentation](https://github.com/tommyettinger/textratypist#and-now-its-got-style).
 
+## Effects
+
+Click the "FX" button to open the effects preview
