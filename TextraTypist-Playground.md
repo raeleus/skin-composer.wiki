@@ -46,11 +46,21 @@ The Preview label shows you a live preview of the TypingLabel. It is updated aut
 
 Type text in the Code text area, then highlight the text that you want to modify.
 
-Click the "B" button to apply bold. Notice that tokens have been added to the beginning and end of the selection. That means the formatting will only apply to that selection.
+![image](https://user-images.githubusercontent.com/12948924/168634418-259b16ca-1201-4cfe-b287-be75b901dbb3.png)
 
-Another technique is to single click where you want formatting to begin, then click the "B" button.
+Click the "B" button to apply bold.
 
-This time, a single token has been added. All text from this point on will be bold.
+![image](https://user-images.githubusercontent.com/12948924/168634529-913a0b38-d95a-4e5c-8342-9337619e5e05.png)
+
+Notice that tokens have been added to the beginning and end of the selection. That means the formatting will only apply to that selection.
+
+![image](https://user-images.githubusercontent.com/12948924/168634612-cb24bdd8-a1bb-486b-88ec-70b587d12d4d.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168634733-3dd7bca9-d455-4a67-be89-7fe63ef0d334.png)
+
+Another technique is to single click where you want formatting to begin, then click the "B" button. This time, a single token has been added. All text from this point on will be bold.
+
+
 
 You can combine various tokens to achieve multiple appearances very much like a typical rich text editor.
 
