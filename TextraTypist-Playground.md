@@ -1,3 +1,5 @@
+![](https://github.com/tommyettinger/textratypist/raw/main/images/logo_animated.gif)
+
 [TextraTypist](https://github.com/tommyettinger/textratypist#textratypist) is an advanced text rendering library created by Tommy Ettinger to be used with Scene2D. This enables the ability to mark text with font effects like bold, italics, and underlining. See TextraLabel as a replacement for Label. The library also includes a modified version of Rafa's [TypingLabel](https://github.com/rafaskb/typing-label#typinglabel) for many typing effects.
 
 TextraTypist Playground is a module of Skin Composer used to help construct the markup necessary for rendering a TextraLabel or TypingLabel. By following this guide, you will be able to use the utility to type your text, apply formatting, and then copy the resulting code to your own project.
@@ -10,7 +12,11 @@ To implement TextraTypist in your own libGDX project, follow the [setup guide on
 
 # Creating Text
 
-To begin, go to Project >> TextraTypist Playground. You will be prompted to choose a Standard Font Family or a Skin Font Family. The font family controls what fonts you will have available to you when you use Playground and indicate which fonts are going to be used in the Label.
+To begin, go to Project >> TextraTypist Playground. You will be prompted to choose a Standard Font Family or a Skin Font Family.
+
+![image](https://user-images.githubusercontent.com/12948924/168624071-3b7d3c03-1c41-4237-9243-cbef9d08cd58.png)
+
+The font family controls what fonts you will have available to you when you use Playground and indicate which fonts are going to be used in the Label.
 
 * Standard Font Family allows you to use the fonts bundled with TextraTypist. These are always available and easiest to implement. There are more font families available including distance field fonts, however these have been omitted from Playground for ease of use. It is an exercise for the user to implement these.
 
