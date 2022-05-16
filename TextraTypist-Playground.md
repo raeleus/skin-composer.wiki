@@ -32,7 +32,7 @@ The menu buttons allow you to navigate through the different screens.
 
 The Formatting Bar contains all the functions available for applying effects and formatting to your text.
 
-![image](https://user-images.githubusercontent.com/12948924/168633859-e7f61205-4ba6-4e1e-b570-efe0725e6eaa.png)
+![image](https://user-images.githubusercontent.com/12948924/168634166-e4df252e-4282-48cf-a579-32c2fed04080.png)
 
 The Code text area allows you to type your text and modify the formatting tokens on the fly.
 
