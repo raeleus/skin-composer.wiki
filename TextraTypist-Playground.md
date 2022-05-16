@@ -14,7 +14,7 @@ To implement TextraTypist in your own libGDX project, follow the [setup guide on
 
 To begin, go to Project >> TextraTypist Playground. You will be prompted to choose a Standard Font Family or a Skin Font Family.
 
-![image](https://user-images.githubusercontent.com/12948924/168624071-3b7d3c03-1c41-4237-9243-cbef9d08cd58.png)
+![image](https://user-images.githubusercontent.com/12948924/168633540-534bf734-2c8a-40a0-9a9c-0c060110f9c6.png)
 
 The font family controls what fonts you will have available to you when you use Playground and indicate which fonts are going to be used in the Label.
 
@@ -24,13 +24,23 @@ The font family controls what fonts you will have available to you when you use 
 
 You will come to the "Home" screen of the TextraTypist Playground.
 
+![image](https://user-images.githubusercontent.com/12948924/168633670-df2c7754-6ee3-4c56-a01e-ea79c64226f1.png)
+
 The menu buttons allow you to navigate through the different screens.
+
+![image](https://user-images.githubusercontent.com/12948924/168633744-bacf4d23-03aa-4f92-aee1-0673585756b2.png)
 
 The Formatting Bar contains all the functions available for applying effects and formatting to your text.
 
+![image](https://user-images.githubusercontent.com/12948924/168633859-e7f61205-4ba6-4e1e-b570-efe0725e6eaa.png)
+
 The Code text area allows you to type your text and modify the formatting tokens on the fly.
 
+![image](https://user-images.githubusercontent.com/12948924/168633925-c4899cbb-68cd-49d2-a494-7db036f50543.png)
+
 The Preview label shows you a live preview of the TypingLabel. It is updated automatically and repeats the animation with every new key stroke in the Code text area.
+
+![image](https://user-images.githubusercontent.com/12948924/168633988-4d4b1778-634c-4292-8523-a9d54e50a27f.png)
 
 ## Basic Formatting
 
