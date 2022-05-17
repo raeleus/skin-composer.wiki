@@ -174,17 +174,35 @@ The function of fonts in your game is dependent on the correct font family being
 
 Click "Select a size..."
 
+![image](https://user-images.githubusercontent.com/12948924/168835346-29bed269-abe8-4c11-8bce-f5ee8345a0a0.png)
+
 Choosing a size inserts the token into the text.
+
+![image](https://user-images.githubusercontent.com/12948924/168835695-fbe70bd5-60b6-44c7-a335-47986039488c.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168835746-95d21771-bf6a-4c12-a66d-65c1faecd650.png)
 
 If you have a range of text selected, opening and closing tokens will be created.
 
+![image](https://user-images.githubusercontent.com/12948924/168835553-7c0e26c4-5563-4f20-92a8-1311a0158cb7.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168835596-c764dd84-15cf-43af-9d05-09bfd6d77a7e.png)
+
 You can change the size of the text to a more precise number by changing the value in the token. The size is capped at a maximum of 375%.
+
+![image](https://user-images.githubusercontent.com/12948924/168835910-67b44abf-0016-4b7d-866f-7acb2f1fa960.png)
 
 Select "Default" to reset the size to the label's default size.
 
+![image](https://user-images.githubusercontent.com/12948924/168835959-d0b911b7-59a2-4784-aaba-a700279f49ca.png)
+
 The appearance of scaled fonts is dependent on the font chosen. If a font has been configured for distance field, it will scale up without any artifacts.
 
+![image](https://user-images.githubusercontent.com/12948924/168836056-a152a931-c6c9-4a3b-9637-8d896f4f24b2.png)
+
 Traditional fonts will look blurry at larger scales.
+
+![image](https://user-images.githubusercontent.com/12948924/168836367-4f2705db-ffaa-4ace-9502-2d2826fa440a.png)
 
 ## Color
 
