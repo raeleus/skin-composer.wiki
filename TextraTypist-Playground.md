@@ -48,9 +48,7 @@ Type text in the Code text area, then highlight the text that you want to modify
 
 ![image](https://user-images.githubusercontent.com/12948924/168634418-259b16ca-1201-4cfe-b287-be75b901dbb3.png)
 
-Click the "B" button to apply bold.
-
-![image](https://user-images.githubusercontent.com/12948924/168634529-913a0b38-d95a-4e5c-8342-9337619e5e05.png)
+Click the ![image](https://user-images.githubusercontent.com/12948924/168634529-913a0b38-d95a-4e5c-8342-9337619e5e05.png) button to apply bold.
 
 Notice that tokens have been added to the beginning and end of the selection. That means the formatting will only apply to that selection.
 
@@ -102,25 +100,49 @@ Alternatively, you can just type your own tokens if you happen to know the names
 
 Click the ![image](https://user-images.githubusercontent.com/12948924/168826803-0a2255f4-0f61-4264-87cb-f9c4eee5bd40.png) button to open the effects preview.
 
+![image](https://user-images.githubusercontent.com/12948924/168827348-89f0eef3-0a79-4277-a090-3056448c97cd.png)
+
 You can choose an effect from the select box.
+
+![image](https://user-images.githubusercontent.com/12948924/168827463-976ccc52-e1f8-45f6-9562-7978aa099810.png)
 
 You can change the values by typing a new one in the field or using the buttons to the right. The preview will update as you make changes.
 
+![image](https://user-images.githubusercontent.com/12948924/168827644-a1ba8ee7-22c9-479b-bae9-c5078478e2d8.png)
+
+
+
 Boolean values can be activated or deactivated by clicking on them.
+
+![image](https://user-images.githubusercontent.com/12948924/168827734-6bf2f798-7c34-473c-8ecc-747c04667c6a.png)
 
 For effects that require colors, click the swatch to open the color picker.
 
+![image](https://user-images.githubusercontent.com/12948924/168827843-fa9b0934-8e66-4443-aaa1-662c62ffc8fd.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168827943-0ca3c7eb-4a66-4583-8548-01da93beddc2.png)
+
 "Var" and "Event" take text input to link your typing animation with your game code.
 
-Click "OK" to insert the token into the text.
+![image](https://user-images.githubusercontent.com/12948924/168828105-c99076d3-910c-489e-9962-90c991009ef7.png)
 
-If you've made changes to the default values, the token will include your parameters.
+Click "OK" to insert the token into the text. If you've made changes to the default values, the token will include your parameters.
+
+![image](https://user-images.githubusercontent.com/12948924/168829213-b678c36c-f955-4c95-a90e-0e821a27d089.png)
 
 Otherwise, the default token name will be used.
 
+![image](https://user-images.githubusercontent.com/12948924/168829326-b3307c08-01b2-4e32-9777-abbbc1deb840.png)
+
 If you have a range of text selected, opening and closing tokens will be created.
 
+![image](https://user-images.githubusercontent.com/12948924/168829734-3e5bc09b-9c33-42f4-b7a3-756de6ce9273.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168829781-cfc459df-d17e-4daf-af54-2ae6794b9b19.png)
+
 Select the "Reset" effect to reset all effects to the default typing effect.
+
+![image](https://user-images.githubusercontent.com/12948924/168829939-064b2a9f-1048-4847-89fc-fddc038cd251.png)
 
 Refer to [Rafa's documentation](https://github.com/rafaskb/typing-label/wiki/Tokens) to learn more about effects and their parameters.
 
