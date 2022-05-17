@@ -82,7 +82,7 @@ You can combine various tokens to achieve multiple appearances very much like a 
 
 ![image](https://user-images.githubusercontent.com/12948924/168826505-1a01b1cc-1463-4978-b025-d7f6cba7e00d.png) Midscript decreases the font size and places text at the center of the line. This is an in-between of superscript and subscript.
 
-![image](https://user-images.githubusercontent.com/12948924/168826539-f5d6fb73-dc12-451c-8724-4f0446f1c5a6.png) Applies underlining to the text. This can draw attention to a particular phrase. The line is created from the underline character specified in the font.
+![image](https://user-images.githubusercontent.com/12948924/168826539-f5d6fb73-dc12-451c-8724-4f0446f1c5a6.png) Applies underlining to the text. This can draw attention to a particular phrase. The line is created from the underscore character specified in the font.
 
 ![image](https://user-images.githubusercontent.com/12948924/168826581-4a3b7002-dc54-4625-b836-2c3e21863a07.png) Applies a strikethrough to the text. This can invalidate a phrase without deleting it entirely. The line is created from the dash character specified in the font.
 
