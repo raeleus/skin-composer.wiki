@@ -208,23 +208,51 @@ Traditional fonts will look blurry at larger scales.
 
 Click "Select a color..."
 
+![image](https://user-images.githubusercontent.com/12948924/168836920-159739d3-1b77-48f3-bf1c-9dc32a87a558.png)
+
 Choosing a named color will insert the corresponding color token into the text.
+
+![image](https://user-images.githubusercontent.com/12948924/168836998-7a08e42a-f069-4564-91b6-c2a483cabac7.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168837037-3c080810-3fb2-4156-926e-903840a9fda3.png)
 
 If you have a range of text selected, opening and closing tokens will be created.
 
+![image](https://user-images.githubusercontent.com/12948924/168837234-5786621f-02a2-4e10-8efc-2e18c80cfb69.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168837277-d7521a8c-33fe-4e91-8e0d-55b83c439bba.png)
+
 Select "Default" to reset the color to the label's default color.
+
+![image](https://user-images.githubusercontent.com/12948924/168837340-4fee045a-dfdf-4853-887b-b25917ff953f.png)
 
 Choose "More colors..." to open the color picker.
 
+![image](https://user-images.githubusercontent.com/12948924/168837417-e6661bb2-b2ff-4fe7-be06-563aa3d59a33.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168837484-52301553-b1b9-4e47-becd-ea8c2e618113.png)
+
 You can mix a color using any of the available color models.
+
+![image](https://user-images.githubusercontent.com/12948924/168837626-c8439eb6-d3b0-4677-96cb-857685545d7d.png)
 
 You can also enter a six or eight digit hexadecimal value in the field.
 
+![image](https://user-images.githubusercontent.com/12948924/168837737-9acfe350-58b6-426a-ab4a-7b6174863e28.png)
+
 Or you can select a color from the swatches menu.
+
+![image](https://user-images.githubusercontent.com/12948924/168837864-3f97b799-5564-48fb-841a-6150e79660eb.png)
 
 To store your currently mixed color for selection later, click the "+" button under "Custom".
 
+![image](https://user-images.githubusercontent.com/12948924/168837949-b7476d1d-8870-41a1-8e4c-77175cc07142.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168838023-fbe8cc68-80e3-415e-a3c1-2207dffe7290.png)
+
 You can drag your custom colors into your preferred order. Drag a custom color away to remove it.
+
+![image](https://user-images.githubusercontent.com/12948924/168838298-c62736c0-83dd-4bb1-a129-88dc55a6f39e.png)
 
 Click "OK" to choose your custom color. "Cancel" to exit the dialog.
 
