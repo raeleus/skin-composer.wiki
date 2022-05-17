@@ -60,37 +60,47 @@ Notice that tokens have been added to the beginning and end of the selection. Th
 
 Another technique is to single click where you want formatting to begin, then click the "B" button. This time, a single token has been added. All text from this point on will be bold.
 
+![image](https://user-images.githubusercontent.com/12948924/168825640-174b3532-a1af-48b4-a2da-4af0a37583cc.png)
 
+![image](https://user-images.githubusercontent.com/12948924/168825701-8a8f7093-1b0b-4e65-902a-87205a8647ee.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168825770-4e7a25fe-1c91-45e8-9518-c537fb5748a8.png)
 
 You can combine various tokens to achieve multiple appearances very much like a typical rich text editor.
 
-Applies bold formatting, making the text look thicker and creates emphasis.
+![image](https://user-images.githubusercontent.com/12948924/168825915-3d355191-d8da-4a76-994e-077dd569325b.png)
 
-Applies italics formatting, slanting the text and creating a different kind of emphasis.
+![image](https://user-images.githubusercontent.com/12948924/168825967-f7a32c44-7364-4d3b-9771-ae1fa4aaa499.png)
 
-Superscript decreases the font size and elevates the text above the line. This is often used for exponents in math.
+***
 
-Subscript decreases the font size and lowers the text below the line. This is often used in chemical formulas.
+![image](https://user-images.githubusercontent.com/12948924/168826209-2188bf48-4749-40e7-a5fb-06b5f25bf363.png) Applies bold formatting, making the text look thicker and creates emphasis.
 
-Midscript decreases the font size and places text at the center of the line. This is an in-between of superscript and subscript.
+![image](https://user-images.githubusercontent.com/12948924/168826321-9b9db026-c8a8-4d4a-b185-9575f55ab355.png) Applies italics formatting, slanting the text and creating a different kind of emphasis.
 
-Applies underlining to the text. This can draw attention to a particular phrase. The line is created from the underline character specified in the font.
+![image](https://user-images.githubusercontent.com/12948924/168826428-215cf33a-4f1a-4df6-a037-aab4c4a7aa57.png) Superscript decreases the font size and elevates the text above the line. This is often used for exponents in math.
 
-Applies a strikethrough to the text. This can invalidate a phrase without deleting it entirely. The line is created from the dash character specified in the font.
+![image](https://user-images.githubusercontent.com/12948924/168826473-558e9972-d3d3-4d4f-b066-5e01c9b3e1db.png) Subscript decreases the font size and lowers the text below the line. This is often used in chemical formulas.
 
-Uppercase Mode makes all text appear as capital despite whatever case they are written in.
+![image](https://user-images.githubusercontent.com/12948924/168826505-1a01b1cc-1463-4978-b025-d7f6cba7e00d.png) Midscript decreases the font size and places text at the center of the line. This is an in-between of superscript and subscript.
 
-Lowercase Mode makes all text appear as lowercase despite whatever case they are written in.
+![image](https://user-images.githubusercontent.com/12948924/168826539-f5d6fb73-dc12-451c-8724-4f0446f1c5a6.png) Applies underlining to the text. This can draw attention to a particular phrase. The line is created from the underline character specified in the font.
 
-Capitalize Each Word Mode capitalizes the first letter of each word despite whatever case they are written in.
+![image](https://user-images.githubusercontent.com/12948924/168826581-4a3b7002-dc54-4625-b836-2c3e21863a07.png) Applies a strikethrough to the text. This can invalidate a phrase without deleting it entirely. The line is created from the dash character specified in the font.
 
-Resets all formatting and effects to the defaults of the label.
+![image](https://user-images.githubusercontent.com/12948924/168826617-c35eb9f8-ae2c-43bc-8348-b0cc1751579b.png) Uppercase Mode makes all text appear as capital despite whatever case they are written in.
+
+![image](https://user-images.githubusercontent.com/12948924/168826649-a31f9497-43fd-42fc-b50e-02be2e6ba823.png) Lowercase Mode makes all text appear as lowercase despite whatever case they are written in.
+
+![image](https://user-images.githubusercontent.com/12948924/168826686-7c4e21d0-bfda-4195-b63b-64314f6387b8.png) Capitalize Each Word Mode capitalizes the first letter of each word despite whatever case they are written in.
+
+![image](https://user-images.githubusercontent.com/12948924/168826722-dfe2d742-e689-41ea-9f92-b0c820448142.png) Resets all formatting and effects to the defaults of the label.
 
 Alternatively, you can just type your own tokens if you happen to know the names. See the [token documentation](https://github.com/tommyettinger/textratypist#and-now-its-got-style).
 
 ## Effects
 
-Click the "FX" button to open the effects preview.
+Click the ![image](https://user-images.githubusercontent.com/12948924/168826803-0a2255f4-0f61-4264-87cb-f9c4eee5bd40.png) button to open the effects preview.
 
 You can choose an effect from the select box.
 
