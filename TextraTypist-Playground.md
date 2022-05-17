@@ -110,7 +110,7 @@ You can change the values by typing a new one in the field or using the buttons 
 
 ![image](https://user-images.githubusercontent.com/12948924/168827644-a1ba8ee7-22c9-479b-bae9-c5078478e2d8.png)
 
-
+![java_Q5jcTv21Bx](https://user-images.githubusercontent.com/12948924/168830725-1282e01e-d46e-4f70-8f49-4180ddc8158c.gif)
 
 Boolean values can be activated or deactivated by clicking on them.
 
@@ -128,11 +128,11 @@ For effects that require colors, click the swatch to open the color picker.
 
 Click "OK" to insert the token into the text. If you've made changes to the default values, the token will include your parameters.
 
-![image](https://user-images.githubusercontent.com/12948924/168829213-b678c36c-f955-4c95-a90e-0e821a27d089.png)
+![image](https://user-images.githubusercontent.com/12948924/168831209-5fa1952b-ccc5-4e50-9122-e70c88113c6a.png)
 
 Otherwise, the default token name will be used.
 
-![image](https://user-images.githubusercontent.com/12948924/168829326-b3307c08-01b2-4e32-9777-abbbc1deb840.png)
+![image](https://user-images.githubusercontent.com/12948924/168831302-77bad0fa-cbba-4fdc-aba9-db82c42255a7.png)
 
 If you have a range of text selected, opening and closing tokens will be created.
 
@@ -150,11 +150,23 @@ Refer to [Rafa's documentation](https://github.com/rafaskb/typing-label/wiki/Tok
 
 Click "Select a font..." to open the font menu. The available fonts depend on the chosen font family when Playground was launched.
 
+![image](https://user-images.githubusercontent.com/12948924/168831492-721f113b-ee80-4d84-bfcf-69495ab1cfee.png)
+
 Choosing a font inserts the token into the text.
+
+![image](https://user-images.githubusercontent.com/12948924/168831638-90e92f81-f897-4705-9f70-ae848536bc3c.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168832235-ba3580b1-5dfb-4ca7-83cf-8c7b0227501e.png)
 
 If you have a range of text selected, opening and closing tokens will be created.
 
+![image](https://user-images.githubusercontent.com/12948924/168831905-f409ce89-220b-4507-b9fc-f50f1c28a478.png)
+
+![image](https://user-images.githubusercontent.com/12948924/168832137-9f826bdf-45d0-4f91-9ec3-0cc5942b0b53.png)
+
 Select "Default" to reset the font to the label's default font.
+
+![image](https://user-images.githubusercontent.com/12948924/168832082-d6bb0de8-049e-4e69-a21c-22aef4403e3f.png)
 
 The function of fonts in your game is dependent on the correct font family being loaded and/or created in code. See the [font section](https://github.com/tommyettinger/textratypist#but-wait-theres-fonts) of the TextraTypist documentation.
 
