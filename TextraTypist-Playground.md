@@ -280,7 +280,7 @@ To copy the plain text version without tokens, return to Skin Composer and click
 
 # Finishing Up
 
-To return to Skin Composer, click "File" and select "Quit to Skin Composer.
+To return to Skin Composer, click "File" and select "Quit to Skin Composer".
 
 ![image](https://user-images.githubusercontent.com/12948924/168840036-044dbcac-3b0d-4a43-8218-b09d28097407.png)
 
