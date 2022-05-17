@@ -260,18 +260,28 @@ Click "OK" to choose your custom color. "Cancel" to exit the dialog.
 
 View the preview of your TypingLabel in the bottom portion of the window.
 
-Click the color button to choose a different background. It is best to test your text against a background that closely matches what will be seen in game.
+![image](https://user-images.githubusercontent.com/12948924/168839022-87834d6b-4c27-44b2-b5da-9d0cb95611f7.png)
 
-Once you are satisfied with the result, click the copy button under "Code". This copies the tokenized text to the clipboard.
+Click the ![image](https://user-images.githubusercontent.com/12948924/168838884-43ae7851-3b87-42e1-9364-1410f5ddc853.png) button to choose a different background. It is best to test your text against a background that closely matches what will be seen in game.
+
+![image](https://user-images.githubusercontent.com/12948924/168839135-b6539f08-4dfb-4f2f-a23c-87771bca0711.png)
+
+Once you are satisfied with the result, click the ![image](https://user-images.githubusercontent.com/12948924/168839209-a136c0dc-6aef-46b0-b881-f6a9b147feff.png) button under "Code". This copies the tokenized text to the clipboard.
 
 In your code, prepare a TypingLabel or TextraLabel as specified in the [TextraTypist documentation](https://github.com/tommyettinger/textratypist#how-do-i-get-it). Note that TextraLabel does not display animated typing effects.
 
+![image](https://user-images.githubusercontent.com/12948924/168839700-92c167cf-dcd0-45c3-8f14-5e2c2853fad0.png)
+
 Paste the text as a parameter to the constructor of your label. Ensure that the text is quoted and escaped correctly.
 
-To copy the plain text version without tokens, return to Skin Composer and click the copy button under "Preview".
+![image](https://user-images.githubusercontent.com/12948924/168839842-1a0e6ad6-6b92-462a-9a11-7c642f9baa93.png)
+
+To copy the plain text version without tokens, return to Skin Composer and click the ![image](https://user-images.githubusercontent.com/12948924/168839209-a136c0dc-6aef-46b0-b881-f6a9b147feff.png) button under "Preview".
 
 # Finishing Up
 
 To return to Skin Composer, click "File" and select "Quit to Skin Composer.
+
+![image](https://user-images.githubusercontent.com/12948924/168840036-044dbcac-3b0d-4a43-8218-b09d28097407.png)
 
 Note that your text is not persisted when you return to the Playground and it is not saved with your Skin Composer project. Custom colors, however, are persisted between all sessions.
