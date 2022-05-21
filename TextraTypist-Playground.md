@@ -56,9 +56,11 @@ Notice that tokens have been added to the beginning and end of the selection. Th
 
 ![image](https://user-images.githubusercontent.com/12948924/168634733-3dd7bca9-d455-4a67-be89-7fe63ef0d334.png)
 
-Another technique is to single click where you want formatting to begin, then click the "B" button. This time, a single token has been added. All text from this point on will be bold.
+Another technique is to single click where you want formatting to begin.
 
 ![image](https://user-images.githubusercontent.com/12948924/168825640-174b3532-a1af-48b4-a2da-4af0a37583cc.png)
+
+Then click the "B" button. This time, a single token has been added. All text from this point on will be bold.
 
 ![image](https://user-images.githubusercontent.com/12948924/168825701-8a8f7093-1b0b-4e65-902a-87205a8647ee.png)
 
