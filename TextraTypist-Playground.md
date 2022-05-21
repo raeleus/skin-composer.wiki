@@ -278,7 +278,7 @@ Paste the text as a parameter to the constructor of your label. Ensure that the 
 
 ![image](https://user-images.githubusercontent.com/12948924/168839842-1a0e6ad6-6b92-462a-9a11-7c642f9baa93.png)
 
-To copy the plain text version without tokens, return to Skin Composer and click the ![image](https://user-images.githubusercontent.com/12948924/168839209-a136c0dc-6aef-46b0-b881-f6a9b147feff.png) button under "Preview".
+To copy the plain text version without tokens, return to TextraTypist Playground and click the ![image](https://user-images.githubusercontent.com/12948924/168839209-a136c0dc-6aef-46b0-b881-f6a9b147feff.png) button under "Preview".
 
 # Finishing Up
 
