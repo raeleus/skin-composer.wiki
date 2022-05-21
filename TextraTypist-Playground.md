@@ -256,7 +256,7 @@ You can drag your custom colors into your preferred order. Drag a custom color a
 
 ![image](https://user-images.githubusercontent.com/12948924/168838298-c62736c0-83dd-4bb1-a129-88dc55a6f39e.png)
 
-Click "OK" to choose your custom color. "Cancel" to exit the dialog.
+Click "OK" to finalize your color selection. "Cancel" to exit the dialog.
 
 # Implementing Text
 
