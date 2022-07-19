@@ -290,4 +290,4 @@ To return to Skin Composer, click "File" and select "Quit to Skin Composer".
 
 ![image](https://user-images.githubusercontent.com/12948924/168840036-044dbcac-3b0d-4a43-8218-b09d28097407.png)
 
-Note that your text is not persisted when you return to the Playground and it is not saved with your Skin Composer project. Custom colors, however, are persisted between all sessions.
+Note that your text is persisted when you return to the Playground, but it is not saved with your Skin Composer project. Custom colors, however, are persisted between all sessions.
