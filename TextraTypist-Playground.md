@@ -24,7 +24,7 @@ The font family controls what fonts you will have available to you when you use 
 
 You will come to the "Home" screen of the TextraTypist Playground.
 
-![image](https://user-images.githubusercontent.com/12948924/168633670-df2c7754-6ee3-4c56-a01e-ea79c64226f1.png)
+![image](https://user-images.githubusercontent.com/12948924/179783631-89744b12-57cb-412e-8640-8334eb3a5df9.png)
 
 The menu buttons allow you to navigate through the different screens.
 
@@ -40,7 +40,7 @@ The Code text area allows you to type your text and modify the formatting tokens
 
 The Preview label shows you a live preview of the TypingLabel. It is updated automatically and repeats the animation with every new key stroke in the Code text area.
 
-![image](https://user-images.githubusercontent.com/12948924/168633988-4d4b1778-634c-4292-8523-a9d54e50a27f.png)
+![image](https://user-images.githubusercontent.com/12948924/179783500-32b65335-3a1d-47a6-ad04-5b5af732f42d.png)
 
 ## Basic Formatting
 
@@ -262,11 +262,15 @@ Click "OK" to finalize your color selection. "Cancel" to exit the dialog.
 
 View the preview of your TypingLabel in the bottom portion of the window.
 
-![image](https://user-images.githubusercontent.com/12948924/168839022-87834d6b-4c27-44b2-b5da-9d0cb95611f7.png)
+![image](https://user-images.githubusercontent.com/12948924/179784068-32d8f0ad-6645-4128-aefc-ad9a4be53ffb.png)
+
+Click the 
+![image](https://user-images.githubusercontent.com/12948924/179784773-b3f4232c-9ad3-480c-b11f-0e772143e974.png)
+ button to stop the label from automatically animating when the code is changed. This is good for long texts or when you intend to only use a TextraLabel. Clicking it again will re-enable the animation and play it over again.
 
 Click the ![image](https://user-images.githubusercontent.com/12948924/168838884-43ae7851-3b87-42e1-9364-1410f5ddc853.png) button to choose a different background. It is best to test your text against a background that closely matches what will be seen in game.
 
-![image](https://user-images.githubusercontent.com/12948924/168839135-b6539f08-4dfb-4f2f-a23c-87771bca0711.png)
+![image](https://user-images.githubusercontent.com/12948924/179785128-2b545495-bbeb-4f48-bca6-140c019b846e.png)
 
 Once you are satisfied with the result, click the ![image](https://user-images.githubusercontent.com/12948924/168839209-a136c0dc-6aef-46b0-b881-f6a9b147feff.png) button under "Code". This copies the tokenized text to the clipboard.
 
