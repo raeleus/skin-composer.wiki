@@ -146,7 +146,7 @@ Select the "Reset" effect to reset all effects to the default typing effect.
 
 ![image](https://user-images.githubusercontent.com/12948924/168829939-064b2a9f-1048-4847-89fc-fddc038cd251.png)
 
-Refer to [Rafa's documentation](https://github.com/rafaskb/typing-label/wiki/Tokens) to learn more about effects and their parameters.
+Refer to the [TextraTypist documentation](https://github.com/tommyettinger/textratypist/wiki/Tokens) to learn more about effects and their parameters.
 
 ## Fonts
 
