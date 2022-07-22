@@ -22,6 +22,7 @@ Image image = new Image(skin, "someDrawableOrRegionName");
 
 If your layout changes in any way, the image will scale accordingly. How it scales is determined by the Scaling strategy selected.
 ```java
+image.setScaling(Scaling.fit);
 ```
 
 ### stretch, stretchX, stretchY
@@ -35,8 +36,10 @@ If you only want it to scale in one direction, use stretchX or stretchY
 This ensures that no matter what your image is not going to be scaled. This affects the minWidth and minHeight of the image. This is great for smaller images or parts of your interface that don't change.
 
 ### fit
+Fit keeps the image scaled so that it will fit in the dimensions of the widget while maintaining its original aspect ratio. That means it's going to be smaller in one direction if the size of the widget is changed.
 
 ### fill
+Fill keeps the image scaled so that it will fill the entire space of the widget while maintaining its original aspect ratio. That means that some of the image can be cropped off depending on the size of the widget.
 
 ### fillX, fillY
 
