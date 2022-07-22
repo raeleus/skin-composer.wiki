@@ -7,11 +7,22 @@ Any sort of source image will work for our test. Be mindful that your image sour
 ## Creating an Image
 Image requires a Drawable to function. Drawable is typically a TextureRegion from a TextureAtlas, but there are many special use drawables like [NinePatchDrawable](https://javadoc.io/static/com.badlogicgames.gdx/gdx/1.11.0/com/badlogic/gdx/scenes/scene2d/utils/NinePatchDrawable.html), [TenPatchDrawable](https://github.com/raeleus/TenPatch), [TiledDrawable](https://javadoc.io/static/com.badlogicgames.gdx/gdx/1.11.0/com/badlogic/gdx/scenes/scene2d/utils/TiledDrawable.html), etc.
 
+```java
+NinePatchDrawable drawable = new NinePatchDrawable(textureAtlas.createPatch("someRegionName"));
+Image image = new Image(drawable);
+```
+
 If you're just pulling an image from your Skin, use the following constructor:
+
+```java
+Image image = new Image(skin, "someDrawableOrRegionName");
+```
 
 ## Scaling
 
 If your layout changes in any way, the image will scale accordingly. How it scales is determined by the Scaling strategy selected.
+```java
+```
 
 ### stretch, stretchX, stretchY
 Stretch is the default Scaling strategy. It hideously transforms a normal image when the widget is resized. This is not recommended.
@@ -34,6 +45,9 @@ This ensures that no matter what your image is not going to be scaled. This affe
 ## Alignment
 
 You can further refine the appearance of your image by pairing an alignment to your scaling. Given enough space in your layout, you can control the placement of the drawable within the bounds.
+
+```java
+```
 
 Of course if you use a Scaling like fill, you will not see any difference with the alignment you choose.
 
