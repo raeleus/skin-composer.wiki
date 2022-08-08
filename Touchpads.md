@@ -4,6 +4,14 @@ Touchpad is a specialized widget intended for touch screen control. It serves as
 
 ## TouchpadStyle
 
+The style for Touchpad is very simple. It consists of only two drawables:
+
+### background
+
+The background determines the preferred size of the widget. Consider making the image semi-transparent so that gameplay is not obstructed
+
+### knob
+
 ## Implementing Touchpad in your UI
 
 You typically want your game to play underneath your Touchpad. A two viewport solution will work well in this case:
