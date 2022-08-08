@@ -38,12 +38,15 @@ This ensures that no matter what your image is not going to be scaled. This affe
 ### fit
 Fit keeps the image scaled so that it will fit in the dimensions of the widget while maintaining its original aspect ratio. That means it's going to be smaller in one direction if the size of the widget is changed.
 
+### contain
+Contain is like fit, but it will not scale the image if its smaller than the target.
+
 ### fill
 Fill keeps the image scaled so that it will fill the entire space of the widget while maintaining its original aspect ratio. That means that some of the image can be cropped off depending on the size of the widget.
 
 ### fillX, fillY
 
-### contain
+FillX is like fill, but will only make sure that horizontal space is filled. The rest of the image is cropped. FillY is the same for the vertical space.
 
 ## Alignment
 
