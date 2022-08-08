@@ -1,6 +1,14 @@
-# Touchpads
+# Touchpad
 
 Touchpad is a specialized widget intended for touch screen control. It serves as a replacement for a physical joystick. It's mostly implemented in mobile games, but can be used on any platform.
+
+## TouchpadStyle
+
+## Implementing Touchpad in your UI
+
+You typically want your game to play underneath your Touchpad. A two viewport solution will work well in this case:
+
+Check out the video on [Viewports](https://www.youtube.com/watch?v=8N2vw_3h9HU) for more details.
 
 # Further Steps
 
