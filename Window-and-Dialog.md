@@ -12,7 +12,13 @@ Although background is optional, there aren't many practical uses without defini
 
 ###  titleFont
 
+This is the font used to draw the title of the Window. This is used exclusively for the label placed inside the titleTable of the window.
+
+Unfortunately, this is a required value even if you do not intend to create a Window with a title. Nevertheless, you can specify any font here and it won't matter unless you set a title.
+
 ### titleFontColor
+
+This is the color for the title label. Leave 
 
 ### stageBackground
 
