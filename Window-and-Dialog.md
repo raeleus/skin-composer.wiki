@@ -38,6 +38,12 @@ You need to code the button to actually close the window.
 
 ## Modifying the title
 
+Setting a new title is easy.
+
+Setting the alignment of the label is pretty easy too.
+
+You can also control the settings of the title cell for more placement options.
+
 ## Don't use a Window if a Table will do
 
 # Dialog
