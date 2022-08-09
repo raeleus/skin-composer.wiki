@@ -25,7 +25,7 @@ table.add(image);
 If you're just pulling an image from your Skin, use the following constructor:
 
 ```java
-Image image = new Image(skin, "someDrawableOrRegionName");
+Image image = new Image(skin, "tiger");
 table.add(image);
 ```
 
