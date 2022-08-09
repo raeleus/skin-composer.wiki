@@ -10,7 +10,7 @@ Any sort of source image will work for our test. Be mindful that your image sour
 Image requires a Drawable to function. Drawable is typically a TextureRegion from a TextureAtlas, but there are many special use drawables like [NinePatchDrawable](https://javadoc.io/static/com.badlogicgames.gdx/gdx/1.11.0/com/badlogic/gdx/scenes/scene2d/utils/NinePatchDrawable.html), [TenPatchDrawable](https://github.com/raeleus/TenPatch), [TiledDrawable](https://javadoc.io/static/com.badlogicgames.gdx/gdx/1.11.0/com/badlogic/gdx/scenes/scene2d/utils/TiledDrawable.html), etc.
 
 ```java
-NinePatchDrawable drawable = new NinePatchDrawable(textureAtlas.createPatch("someRegionName"));
+TextureRegionDrawable drawable = new TextureRegionDrawable(new Texture(Gdx.files.internal("tiger.jpg")));
 Image image = new Image(drawable);
 table.add(image);
 ```
