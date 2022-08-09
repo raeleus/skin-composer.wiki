@@ -72,6 +72,10 @@ image.setScaling(Scaling.none);
 
 ![demonstration](https://user-images.githubusercontent.com/12948924/183685315-551f845a-43d0-426b-bdbf-ed34050e0cf9.png)
 
+This is not great when the layout is shrunken down below these preferred dimensions.
+
+![demonstration](https://user-images.githubusercontent.com/12948924/183689922-6b5ec1a5-19ff-450c-83c0-2f9b124bd733.png)
+
 ### fit
 Fit keeps the image scaled so that it will fit in the dimensions of the widget while maintaining its original aspect ratio. That means it's going to be smaller in one direction if the size of the widget is changed.
 
@@ -80,6 +84,8 @@ image.setScaling(Scaling.fit);
 ```
 
 ![demonstration](https://user-images.githubusercontent.com/12948924/183686023-611b8c8e-90fa-4e2e-ae82-2c363c17f189.png)
+
+![demonstration](https://user-images.githubusercontent.com/12948924/183689241-0ade3c7c-f2e9-4925-8cdd-1116f0cd8d74.png)
 
 ### contain
 Contain is like fit, but it will not scale the image if its smaller than the target.
