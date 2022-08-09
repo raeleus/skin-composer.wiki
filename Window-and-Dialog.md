@@ -1,6 +1,6 @@
 # Window
 
-Windows are just fancy Tables very much like other widgets in Scene2D. In fact, it's just a table added directly to the stage and given some extraas dfas Window emulates the typical window behavior of operating systems allowing you to create modal dialogs and draggable content.
+Window emulates the typical window behavior of operating systems allowing you to create modal dialogs and draggable content. Window is just a fancy Tables very much like other widgets in Scene2D. In fact, it's just a table added directly to the stage and enhanced with a few input listeners and convenience features.
 
 ## WindowStyle
 
@@ -18,13 +18,25 @@ Unfortunately, this is a required value even if you do not intend to create a Wi
 
 ### titleFontColor
 
-This is the color for the title label. Leave 
+This is the color for the title Label. Leave this as null to use the default color of the font. You must leave the color as null if you intend to use [color markup](https://libgdx.com/wiki/graphics/2d/fonts/color-markup-language) in your text.
 
 ### stageBackground
 
+If you want your Window to stand out from the rest of your UI, set a stageBackground. This will completely obscure any widgets underneath the Window. To only dim the stage slightly, set a semi-transparent stageBackground.
+
 ## Creating a Window with no Title
 
+Although you have to provide a value for the titleFont of the style, you don't have to provide an actual title to the widget. Null will cause a crash, but you can pass in an empty String instead.
+
 ## Adding a Close Button
+
+The title is a Label and that Label is placed in a special Table along the top of the Window called the titleTable.
+
+You can add anything you want to this Table. The most common use is adding a button to close the Window.
+
+You need to code the button to actually close the window.
+
+## Modifying the title
 
 ## Don't use a Window if a Table will do
 
