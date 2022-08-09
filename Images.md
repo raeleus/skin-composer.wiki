@@ -74,7 +74,7 @@ image.setScaling(Scaling.none);
 
 This is not great when the layout is shrunken down below these preferred dimensions.
 
-![demonstration](https://user-images.githubusercontent.com/12948924/183689922-6b5ec1a5-19ff-450c-83c0-2f9b124bd733.png)
+![demonstration](https://user-images.githubusercontent.com/12948924/183690327-bb2a092d-1977-4d71-be0f-7043a9a92574.png)
 
 ### fit
 Fit keeps the image scaled so that it will fit in the dimensions of the widget while maintaining its original aspect ratio. That means it's going to be smaller in one direction if the size of the widget is changed.
@@ -132,7 +132,10 @@ image.setScaling(Scaling.fillY);
 You can further refine the appearance of your image by pairing an alignment to your scaling. Given enough space in your layout, you can control the placement of the drawable within the bounds.
 
 ```java
+image.setAlign(Align.topLeft);
 ```
+
+![demonstration](https://user-images.githubusercontent.com/12948924/183690731-48d58823-f4c5-43c0-ae92-20c5042a2c74.png)
 
 Of course if you use a Scaling like fill, you will not see any difference with the alignment you choose.
 
