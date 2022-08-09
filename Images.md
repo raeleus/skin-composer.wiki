@@ -99,6 +99,8 @@ Fill keeps the image scaled so that it will fill the entire space of the widget 
 image.setScaling(Scaling.fill);
 ```
 
+![demonstration](https://user-images.githubusercontent.com/12948924/183687576-cf5a93b2-0e3c-417d-ba7f-1c2444d1426a.png)
+
 ### fillX, fillY
 
 FillX is like fill, but will only make sure that horizontal space is filled. The rest of the image is cropped. FillY is the same for the vertical space.
@@ -107,9 +109,17 @@ FillX is like fill, but will only make sure that horizontal space is filled. The
 image.setScaling(Scaling.fillX);
 ```
 
+![demonstration](https://user-images.githubusercontent.com/12948924/183688245-46ee27a8-2a4f-4ea5-98a2-528a45a98499.png)
+
+![demonstration](https://user-images.githubusercontent.com/12948924/183688110-472a2525-c0a9-49fb-90d2-c24567953294.png)
+
 ```java
 image.setScaling(Scaling.fillY);
 ```
+
+![demonstration](https://user-images.githubusercontent.com/12948924/183687868-35a15a0f-ae40-44e8-b10d-a06a4e942a44.png)
+
+![demonstration](https://user-images.githubusercontent.com/12948924/183688617-e957d48d-e1c5-4b43-b3bb-3536008b80f0.png)
 
 ## Alignment
 
