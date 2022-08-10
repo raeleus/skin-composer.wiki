@@ -88,4 +88,6 @@ slider.addListener(new ChangeListener() {
 # Further Steps
 To see my humorous take on explaining the ProgressBar, read [The Man Who Killed Hitler and then the Progress Bar](https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar). This article goes over some more advanced techniques worth learning.
 
+I have created a widget called [RangeSlider](https://github.com/raeleus/stripe/wiki/RangeSlider) that allows the user to specify a range instead of a single data point.
+
 The next chapter is [09 - SplitPane, HorizontalGroup, and VerticalGroup](https://github.com/raeleus/skin-composer/wiki/SplitPane-HorizontalGroup-and-VerticalGroup). You can also return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
