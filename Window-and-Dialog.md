@@ -82,9 +82,37 @@ You will soon see that you are basically recreating the features of Window as yo
 
 Dialog is a derivative of Window that gives you various helper methods to make pop up dialogs simple and easy to implement throughout your game. They use the same WindowStyle as Window does.
 
+## Showing and Hiding a Dialog
+
 You don't have to add a dialog to the stage or call `pack()` to resize it. That is automatically handled by `Dialog#show()`.
 
+This uses a Fade transition to add the Dialog to the stage. If you want to use a different Action, you may use the overloaded method.
 
+The same options are available for `Dialog#hide()` if you want to remove the Dialog.
+
+## Adding Widgets
+
+Dialog adds two new convenience Tables to your Window: contentTable and buttonTable. If you incorrectly use the Window technique to add a widget to your Dialog, you will get the following.
+
+Instead, you should call `Dialog#getContentTable()` to add to the right part of the layout.
+
+You can also just use the convenience methods to add labels.
+
+Similarly, there are methods to automatically add text buttons to the buttonTable.
+
+The advantage is that you can string these method calls together if you want to be brief.
+
+`button()` uses the default style for TextButton, but you may want to have more control over their appearance and functionality. You'll still want to register the button with the Dialog so that you can handle the clicks later.
+
+## Handling the Result
+
+What is the point of creating these buttons if they are not going to do anything? You are actually expected to override `Dialog#result()` and interpret the `object` parameter.
+
+What `object` is equal to depends on what value you passed in when you called `button()`. Let's revisit that code and add some options.
+
+Boolean values work well for a typical "OK" and "Cancel" dialog, but what if you have something more complicated?
+
+Integers or an Enum will work well in this case.
 
 # Further Steps
 Proceed with [13 - Advanced Layout](https://github.com/raeleus/skin-composer/wiki/Advanced-Layout) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
