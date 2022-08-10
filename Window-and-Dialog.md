@@ -48,9 +48,13 @@ You can also control the settings of the title cell for more placement options.
 
 By default, the player may move the Window around by clicking and dragging the title Table. You can disable that functionality by calling `Window#setMoveable()`
 
-Perhaps you want to manually position the window through code. Since it's just an actor added directly to the stage, you can set the position using normal methods.
+Perhaps you want to manually position the window through code. It gets positioned to (0,0) by default. Since it's just an actor added directly to the stage, you can set the position using normal methods.
 
 Maybe you just want to make sure that the Window cannot be pushed offscreen. In that case, use the method `Window#setKeepWithinStage()`
+
+Set it to the center of the Stage.
+
+Notice that there is some slight blurring of the edges. That's because `setPosition()` does not automatically round the position to an integer value.
 
 ## Modal
 
@@ -64,7 +68,9 @@ Window does not automatically resize itself after you add children to it. Call `
 
 `pack()` resizes the Window to the preferred size of the widgets. Perhaps you want to have more finite control over the size of the Window. Since the Window is not added to a Table layout, you'll use the direct methods to manipulate it.
 
-### Resize Border
+You can allow the user to change the size of the Window.
+
+It's rather difficult for the user to touch the precise edge of the Window border. You can change the size of the border to make it easier.
 
 ## Don't use a Window if a Table will do
 
@@ -75,6 +81,10 @@ You will soon see that you are basically recreating the features of Window as yo
 # Dialog
 
 Dialog is a derivative of Window that gives you various helper methods to make pop up dialogs simple and easy to implement throughout your game. They use the same WindowStyle as Window does.
+
+You don't have to add a dialog to the stage or call `pack()` to resize it. That is automatically handled by `Dialog#show()`.
+
+
 
 # Further Steps
 Proceed with [13 - Advanced Layout](https://github.com/raeleus/skin-composer/wiki/Advanced-Layout) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
