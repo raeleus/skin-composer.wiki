@@ -114,5 +114,11 @@ Boolean values work well for a typical "OK" and "Cancel" dialog, but what if you
 
 Integers or an Enum will work well in this case.
 
+### Adding Keys
+
+You may want your Dialog to react to the keyboard as well. Commonly, "escape" will dismiss a dialog.
+
+You can add as many keys as you want. You can even string them along with your button or text calls.
+
 # Further Steps
 Proceed with [13 - Advanced Layout](https://github.com/raeleus/skin-composer/wiki/Advanced-Layout) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
