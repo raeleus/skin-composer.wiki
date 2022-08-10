@@ -44,7 +44,33 @@ Setting the alignment of the label is pretty easy too.
 
 You can also control the settings of the title cell for more placement options.
 
+## Moving the Window
+
+By default, the player may move the Window around by clicking and dragging the title Table. You can disable that functionality by calling `Window#setMoveable()`
+
+Perhaps you want to manually position the window through code. Since it's just an actor added directly to the stage, you can set the position using normal methods.
+
+Maybe you just want to make sure that the Window cannot be pushed offscreen. In that case, use the method `Window#setKeepWithinStage()`
+
+## Modal
+
+Commonly in operating systems, a modal dialog will prevent the user from interacting with the rest of an application's interface until the dialog is confirmed or dismissed. The same can be done in Window.
+
+Note that a modal Window will not pause the operation of your game or your UI. It just prevents the player's click event to propagate through to the rest of the Actors on the Stage.
+
+## Resizing the Window
+
+Window does not automatically resize itself after you add children to it. Call `Window#pack()`
+
+`pack()` resizes the Window to the preferred size of the widgets. Perhaps you want to have more finite control over the size of the Window. Since the Window is not added to a Table layout, you'll use the direct methods to manipulate it.
+
+### Resize Border
+
 ## Don't use a Window if a Table will do
+
+As previously stated, Window is just a fancy Table. If you are unsatisfied with the behavior of Window, you can create your own class that extends Table and add that directly to your stage.
+
+You will soon see that you are basically recreating the features of Window as you add more functionality on your own. Nevertheless, having control is sometimes more valuable. That's why I created [PopTable](https://github.com/raeleus/stripe/wiki/PopTable). This covers a variety of my personal needs that weren't met with Window and related classes. Perhaps you too will have a use for its advanced features such as attaching to other actors, highlighting actors for tutorial styled pop ups, and more.
 
 # Dialog
 
