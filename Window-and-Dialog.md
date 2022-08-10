@@ -121,4 +121,7 @@ You may want your Dialog to react to the keyboard as well. Commonly, "escape" wi
 You can add as many keys as you want. You can even string them along with your button or text calls.
 
 # Further Steps
+
+Learn about [PopTable](https://github.com/raeleus/stripe/wiki/PopTable) which is an advanced alternative to Window.
+
 Proceed with [13 - Advanced Layout](https://github.com/raeleus/skin-composer/wiki/Advanced-Layout) or return to [the table of contents](https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials).
