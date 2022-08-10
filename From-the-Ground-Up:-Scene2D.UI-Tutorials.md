@@ -41,7 +41,7 @@ Touchpads and alternative inputs.
 Windows, dialogs, confirmation windows, UI organization strategies.
 
 ## [13 - Advanced Layout](https://github.com/raeleus/skin-composer/wiki/Advanced-Layout)
-Containers, stacks, horizontal groups, vertical groups. 
+Container and Stack
 
 ## [14 - Custom Widgets](https://github.com/raeleus/skin-composer/wiki/Custom-Widgets)
 External libraries, creating your own widgets. 
