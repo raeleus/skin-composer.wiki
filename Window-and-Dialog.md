@@ -28,13 +28,17 @@ This is the color for the title Label. Leave this as null to use the default col
 
 If you want your Window to stand out from the rest of your UI, set a stageBackground. This will completely obscure any widgets underneath the Window. To only dim the stage slightly, set a semi-transparent stageBackground.
 
-![demonstration](https://user-images.githubusercontent.com/12948924/184060413-ec1a51a7-bd00-457a-bdb7-095570e24728.png)
+![demonstration](https://user-images.githubusercontent.com/12948924/184060641-c1d475a1-87da-4776-95a7-0e43f533f938.png)
 
-## Creating a Window with no Title
+## Creating a Window
+
+Create a Window and add it to your Stage.
+
+### A Window with no Title
 
 Although you have to provide a value for the titleFont of the style, you don't have to provide an actual title to the widget. Null will cause a crash, but you can pass in an empty String instead.
 
-## Adding a Close Button
+### Adding a Close Button
 
 The title is a Label and that Label is placed in a special Table along the top of the Window called the titleTable.
 
@@ -42,7 +46,7 @@ You can add anything you want to this Table. The most common use is adding a but
 
 You need to code the button to actually close the window.
 
-## Modifying the title
+### Modifying the title
 
 Setting a new title is easy.
 
@@ -50,7 +54,7 @@ Setting the alignment of the label is pretty easy too.
 
 You can also control the settings of the title cell for more placement options.
 
-## Moving the Window
+### Moving the Window
 
 By default, the player may move the Window around by clicking and dragging the title Table. You can disable that functionality by calling `Window#setMoveable()`
 
@@ -62,13 +66,13 @@ Set it to the center of the Stage.
 
 Notice that there is some slight blurring of the edges. That's because `setPosition()` does not automatically round the position to an integer value.
 
-## Modal
+### Modal
 
 Commonly in operating systems, a modal dialog will prevent the user from interacting with the rest of an application's interface until the dialog is confirmed or dismissed. The same can be done in Window.
 
 Note that a modal Window will not pause the operation of your game or your UI. It just prevents the player's click event to propagate through to the rest of the Actors on the Stage.
 
-## Resizing the Window
+### Resizing the Window
 
 Window does not automatically resize itself after you add children to it. Call `Window#pack()`
 
@@ -78,7 +82,7 @@ You can allow the user to change the size of the Window.
 
 It's rather difficult for the user to touch the precise edge of the Window border. You can change the size of the border to make it easier.
 
-## Don't use a Window if a Table will do
+### Don't use a Window if a Table will do
 
 As previously stated, Window is just a fancy Table. If you are unsatisfied with the behavior of Window, you can create your own class that extends Table and add that directly to your stage.
 
