@@ -8,11 +8,17 @@ Window emulates the typical window behavior of operating systems allowing you to
 
 The background is the main drawable that controls the appearance of the widget. All of your content appears within the bounds of the background. The defined padding of the drawable is applied to the contentTable where the children will be applied. A strange quirk in the design of the class places special importance to the top padding. This defines the area that the titleTable will be placed.
 
+![window.9](https://user-images.githubusercontent.com/12948924/184058263-f5963a00-f460-43ad-9f91-5367c9f3a84d.png)
+[font-window.zip](https://github.com/raeleus/skin-composer/files/9305804/font-window.zip)
+
 Although background is optional, there aren't many practical uses without defining one. Having no background also disables some functionality.
 
 ###  titleFont
 
 This is the font used to draw the title of the Window. This is used exclusively for the label placed inside the titleTable of the window.
+
+![font-window](https://user-images.githubusercontent.com/12948924/184058360-ba1ebd51-1f74-402b-bb69-7d7fa2210dbf.png)
+
 
 Unfortunately, this is a required value even if you do not intend to create a Window with a title. Nevertheless, you can specify any font here and it won't matter unless you set a title.
 
