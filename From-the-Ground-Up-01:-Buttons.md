@@ -33,7 +33,7 @@ You can use this technique to make a switch button that shifts from yes to no, o
 The human brain is easily fooled by UI elements. Even though monitors only display two dimensions, we have trained ourselves to see buttons as having "depth" whenever they have a drop shadow. This signals to the user that this element should be clicked on. Often times this is further conveyed with an imaginary light source from above, causing a kind of highlight or gradient. Making the button actually move through the pseudo-3D space sells the effect even more.  
 ![sunlight](https://user-images.githubusercontent.com/12948924/103334936-35ff4080-4a28-11eb-9539-eb6115480401.png)
 
-Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme your are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.  
+Round corners are a sophisticated kind of polish. They are more friendly to users, though it depends on the theme you are going for. If you have a futuristic action game, you might want buttons with sharp corners for an aggressive feel. Kids' games might want round, soft buttons.  
 ![button](https://user-images.githubusercontent.com/12948924/103335271-5b407e80-4a29-11eb-8b3b-a2173b2322c2.png)
 ![button](https://user-images.githubusercontent.com/12948924/103335172-13b9f280-4a29-11eb-95ab-cabac08766b4.png)
 
