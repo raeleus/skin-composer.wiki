@@ -1,5 +1,5 @@
 # What is Debug Mode?
-The layout of widgets can often be very confusing with invisible padding and complex drawables where it's hard to tell where ones begins and another ends.
+The layout of widgets can often be very confusing with invisible padding and complex drawables where it's hard to tell where one begins and another ends.
 
 The solution to this is enabling debug for your widgets. This makes the edges of all actors (as defined by the stage) clear to see.
 
