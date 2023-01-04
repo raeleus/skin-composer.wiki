@@ -150,6 +150,8 @@ public class Core extends ApplicationAdapter {
 }
 ```
 
+Note that this tutorial purposefully does not use debug lines, however it may be helpful for some people to visualize the bounds of their widgets. See the [appendix on debug lines](https://github.com/raeleus/skin-composer/wiki/Debug-Lines).
+
 ### Adding Content
 
 To add content, we need to simply use the Table#add() method. Be careful to use add() and not addActor(). addActor() is a carry over from the Actor class that you are not meant to use:
