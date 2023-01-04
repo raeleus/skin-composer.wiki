@@ -84,8 +84,8 @@ Green is the color for the actor (0, 1, 0, 1).
 
 ![image](https://user-images.githubusercontent.com/12948924/210474924-4a98056e-8c0d-450e-a469-62639e19a2fe.png)
 
-# Why you shouldn't use debug mode
+# When you shouldn't use debug mode
 
-Debug mode can become a crutch for developers. Remember: if you can't tell where the edge of a widget is supposed to be, your players won't be able to either. If you activate debugAll every time you run your game, you'll never experience your menus like your players will. This can result in issues at release that you should have caught during testing.
+Debug mode can become a crutch for developers. Remember: if you can't tell where the edge of a widget is supposed to be, your players won't be able to either. If you activate debugAll every time you run your game, you'll never experience your menus like your players will. This can result in issues at release that you should have caught during testing. This should only be used as a visual aid to solve padding and alignment issues.
 
 Debug should only be used sparingly. By developing your game menus without the lines activated, you will develop an intuition of where the lines should be. If a widget is not behaving as expected, activate the lines for that one widget alone. This way you can focus on the design of your menus and not have to deal with the clutter of lines everywhere.
