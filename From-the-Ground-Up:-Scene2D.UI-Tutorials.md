@@ -51,3 +51,6 @@ Using Actions to make an animated menu.
 
 ## [16 - Skin JSON](https://github.com/raeleus/skin-composer/wiki/Skin-JSON)
 Exploring Skin JSON's and tricks/techniques with the libGDX skin loader
+
+## [Appendix A - Scene 2D Debug Lines](https://github.com/raeleus/skin-composer/wiki/Debug-Lines)
+Using debug mode to draw lines around widgets
