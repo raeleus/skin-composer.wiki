@@ -68,15 +68,21 @@ table.setDebug(true, true);
 
 Individual widgets like sliders, groups, and images are drawn with the color green. This is actually a slightly transparent green: (0, 1, 0, 0, .85f).
 
+![image](https://user-images.githubusercontent.com/12948924/210474540-c4bdb251-6ceb-4ccc-875c-22d2fbc8234e.png)
+
 This is not the case for Table, which has it's own set of colors.
 
 Blue (0, 0, 1, 1) is the color of the table itself and the padding/spacing of cells.
 
+![image](https://user-images.githubusercontent.com/12948924/210474733-b82f600c-6ccf-4835-8516-99ff5352c0b7.png)
+
 Each cell is colored red (1, 0, 0, 1).
+
+![image](https://user-images.githubusercontent.com/12948924/210474804-a89a1640-80dd-41bc-81b9-b1cbf0a369a7.png)
 
 Green is the color for the actor (0, 1, 0, 1).
 
-This makes more sense when you're using a table with padding vs spacing.
+![image](https://user-images.githubusercontent.com/12948924/210474924-4a98056e-8c0d-450e-a469-62639e19a2fe.png)
 
 # Why you shouldn't use debug mode
 
