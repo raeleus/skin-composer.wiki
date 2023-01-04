@@ -39,7 +39,30 @@ table.setDebug(true);
 
 If you add some padding to the slider cell, you can see the empty space around it.
 
+```java
+root.add(slider).pad(20);
+```
+
 ![image](https://user-images.githubusercontent.com/12948924/210473289-603baf73-9993-451b-ac7a-ba4a89714004.png)
+
+And you can tell how alignment works within the bounds of the cell:
+
+```java
+root.add(slider).pad(20).expand().top();
+```
+
+![image](https://user-images.githubusercontent.com/12948924/210473635-c72386df-3c9e-41cb-868b-1151188e5789.png)
+
+It would be tedious to have to setDebug for every single actor you add to your stage. Instead, you can call it for everything all at once:
+
+```java
+stage.setDebugAll(true);
+```
+
+If you just want to activate debug for a table and its children, do the following:
+```java
+table.setDebug(true, true);
+```
 
 # Debug colors explained
 
