@@ -66,15 +66,15 @@ table.setDebug(true, true);
 
 # Debug colors explained
 
-Individual widgets like sliders, groups, and images are drawn with the color green.
+Individual widgets like sliders, groups, and images are drawn with the color green. This is actually a slightly transparent green: (0, 1, 0, 0, .85f).
 
 This is not the case for Table, which has it's own set of colors.
 
-Blue is the color of the table itself and the padding/spacing of cells.
+Blue (0, 0, 1, 1) is the color of the table itself and the padding/spacing of cells.
 
-Each cell is colored red.
+Each cell is colored red (1, 0, 0, 1).
 
-Green is the color for the actor.
+Green is the color for the actor (0, 1, 0, 1).
 
 This makes more sense when you're using a table with padding vs spacing.
 
