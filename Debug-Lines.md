@@ -8,14 +8,38 @@ The solution to this is enabling debug for your widgets. This makes the edges of
 Let's take a simple table layout with one child.
 
 ```java
-Table root = new Table();
-root.setSize(200, 200);
-root.setPosition(100, 100);
-stage.addActor(root);
+Table table = new Table();
+table.setSize(200, 200);
+table.setPosition(100, 100);
+stage.addActor(table);
 
 Slider slider = new Slider(0, 100, 1, false, skin);
-root.add(slider);
+table.add(slider);
 ```
+
+![image](https://user-images.githubusercontent.com/12948924/210471832-e340394f-0645-451d-95d0-cc645214d175.png)
+
+Note that the table is manually sized and positioned for the purposes of this example. Normally you will use #setFillParent(true) on the table added directly to the stage.
+
+To add debug to a specific widget, use setDebug() on that widget:
+
+```java
+slider.setDebug(true);
+```
+![image](https://user-images.githubusercontent.com/12948924/210472200-b9c7ff96-2888-4eea-980b-d4ab67d6b53a.png)
+
+It is now clear that there is some empty space to the right of the slider because of the drawables used in the style.
+
+You can add debug lines to the table as well:
+```
+table.setDebug(true);
+```
+
+![image](https://user-images.githubusercontent.com/12948924/210472821-47d05ef3-b5c6-4f20-a8ec-d8631d7ccbc2.png)
+
+If you add some padding to the slider cell, you can see the empty space around it.
+
+![image](https://user-images.githubusercontent.com/12948924/210473289-603baf73-9993-451b-ac7a-ba4a89714004.png)
 
 # Debug colors explained
 
@@ -23,7 +47,7 @@ Individual widgets like sliders, groups, and images are drawn with the color gre
 
 This is not the case for Table, which has it's own set of colors.
 
-Blue is the color of the table itself.
+Blue is the color of the table itself and the padding/spacing of cells.
 
 Each cell is colored red.
 
