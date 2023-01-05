@@ -70,7 +70,7 @@ Individual widgets like sliders, groups, and images are drawn with the color gre
 
 ![image](https://user-images.githubusercontent.com/12948924/210474540-c4bdb251-6ceb-4ccc-875c-22d2fbc8234e.png)
 
-This is not the case for Table, which has it's own set of colors.
+This is not the case for Table, which has its own set of colors.
 
 Blue (0, 0, 1, 1) is the color of the table itself and the padding/spacing of cells.
 
