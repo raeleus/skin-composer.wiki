@@ -9,17 +9,13 @@ Let's take a simple table layout with one child.
 
 ```java
 Table table = new Table();
-table.setSize(200, 200);
-table.setPosition(100, 100);
-stage.addActor(table);
+root.add(table).size(200);
 
 Slider slider = new Slider(0, 100, 1, false, skin);
 table.add(slider);
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/210471832-e340394f-0645-451d-95d0-cc645214d175.png)
-
-Note that the table is manually sized and positioned for the purposes of this example. Normally you will use #setFillParent(true) on the table added directly to the stage.
 
 To add debug to a specific widget, use setDebug() on that widget:
 
@@ -40,7 +36,7 @@ table.setDebug(true);
 If you add some padding to the slider cell, you can see the empty space around it.
 
 ```java
-root.add(slider).pad(20);
+table.add(slider).pad(20);
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/210473289-603baf73-9993-451b-ac7a-ba4a89714004.png)
@@ -48,7 +44,7 @@ root.add(slider).pad(20);
 And you can tell how alignment works within the bounds of the cell:
 
 ```java
-root.add(slider).pad(20).expand().top();
+table.add(slider).pad(20).expand().top();
 ```
 
 ![image](https://user-images.githubusercontent.com/12948924/210473635-c72386df-3c9e-41cb-868b-1151188e5789.png)
