@@ -13,7 +13,7 @@ Widgets, like Button, Slider, ProgressBar and more, are largely composed of Draw
 Drawable instances, among other things, are collected and applied to a widget via a Style. Style is a very basic class unique to each widget you use. It is necessary to create a Style before you construct a widget. For instance, a TextButton would require a TextButtonStyle. This can be done programmatically or loaded from file. Skin makes this process much easier as it helps organize all styles and assets related to your UI. Typically, you'll load a Skin from a JSON text file. Sample skins can be found [here](https://ray3k.wordpress.com/artwork/).
 
 ## Stage Example
-The following is an example of a single TextButton added directly to the Stage. Ignore the boiler plate code for now. This example requires the [Metal UI skin](https://ray3k.wordpress.com/metal-ui-skin-for-libgdx/). Ensure that it is copied to your assets folder.
+The following is an example of a single TextButton added directly to the Stage. Ignore the boiler plate code for now. This example requires the [Metal UI skin](https://github.com/raeleus/skin-composer/files/10454389/metalui.zip). Ensure that it is copied to your assets folder.
 ```java
 package com.ray3k.demonstration;
 
