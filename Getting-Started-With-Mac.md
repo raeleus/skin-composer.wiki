@@ -11,7 +11,7 @@ Continue learning about Skin Composer by watching the [tutorial videos](https://
 
 # Install as an App Package
 
-**Update: The App Package technique causes errors in the program and has been discontinued. See the [JAR File](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac/_edit#running-skin-composer-from-jar-file) technique below.**
+**Update: The App Package technique causes errors in the program and has been discontinued. See the [JAR File](https://github.com/raeleus/skin-composer/wiki/Getting-Started-With-Mac/_edit#running-skin-composer-from-jar-file) technique above.**
 
 * Download the latest SkinComposer.app.zip from the [releases page](https://github.com/raeleus/skin-composer/releases)
 * Extract the zip
