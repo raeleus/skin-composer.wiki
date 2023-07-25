@@ -1,6 +1,6 @@
 # Window
 
-Window emulates the typical window behavior of operating systems allowing you to create modal dialogs and draggable content. Window is just a fancy Tables very much like other widgets in Scene2D. In fact, it's just a table added directly to the stage and enhanced with a few input listeners and convenience features.
+Window emulates the typical window behavior of operating systems allowing you to create modal dialogs and draggable content. Window is just a fancy Table very much like other widgets in Scene2D. In fact, it's just a table added directly to the stage and enhanced with a few input listeners and convenience features.
 
 ## WindowStyle
 
