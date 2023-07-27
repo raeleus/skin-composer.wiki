@@ -54,6 +54,8 @@ root.add(label).width(400);
 ```
 ![ellipsis](https://user-images.githubusercontent.com/12948924/103461589-6408ad00-4cd4-11eb-8c0a-23cd37109754.png)
 
+You can use ellipsis with grow() instead of width, but you should also set minWidth(0) to avoid issues when scaling down the label.
+
 Ellipses are fine, but that insufficient for important data that the user needs to see. You can automatically wrap to new lines via the word wrap feature.
 ```java
 Label label = new Label("This is a long label that will not be cut off in some horrible, unspeakable way", skin);
