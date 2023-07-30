@@ -66,10 +66,10 @@ ButtonGroup<CheckBox> buttonGroup = new ButtonGroup<CheckBox>() {
         
         switch (getCheckedIndex()) {
             case 0:
-                System.out.println("The first checkbox was selected.");
+                System.out.println("The first checkbox was checked.");
                 break;
             case 1:
-                System.out.println("The second checkbox was selected.");
+                System.out.println("The second checkbox was checked.");
                 break;
         }
         
