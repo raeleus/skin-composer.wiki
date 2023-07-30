@@ -26,7 +26,7 @@ Radio buttons are merely checkboxes with circular images instead of square ones.
 # Button Groups
 But how do you get the _behavior_ of a radio button if you don't have a RadioButton class? Usually you can only select one radio in a group of radio buttons. The simple answer is the ButtonGroup. ButtonGroup can collect any assortment of buttons and apply rules to them. All CheckBoxes are TextButtons, so they qualify.
 ```java
-ButtonGroup buttonGroup = new ButtonGroup();
+ButtonGroup<CheckBox> buttonGroup = new ButtonGroup<>();
 
 CheckBox checkBox = new CheckBox("Choice 1", skin, "radio");
 root.add(checkBox);
