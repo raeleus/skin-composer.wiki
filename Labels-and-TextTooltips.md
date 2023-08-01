@@ -107,7 +107,7 @@ There are many more configuration options available in TooltipManager with varyi
 TypingLabel lets you achieve animated effects while keeping the same functionality as a typical Label. It's compatible across all backends. You must add the dependency to your project.  
 ![image](https://raw.githubusercontent.com/rafaskb/typing-label/master/media/sample.gif)
 
-See the [TypingLabel](https://github.com/rafaskb/typing-label) documentation for more details.
+See the [TypingLabel](https://github.com/rafaskb/typing-label) documentation for more details. [TextraTypist](https://github.com/tommyettinger/textratypist#textratypist) is TypingLabel's successor which includes even more effects and features.
 
 # Further Steps
 
