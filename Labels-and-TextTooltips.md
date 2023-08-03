@@ -1,4 +1,4 @@
-Labels make working with fonts easier within your UI's. They give you options for color, alignment, and wrapping. These are great for simple text in your menus or for stylized titles. You can extend the functionality of a simple label via the [TypingLabel](https://github.com/rafaskb/typing-label) third party library.
+Labels make working with fonts within your UI's easier . They give you options for color, alignment, and wrapping. These are great for simple text in your menus or for stylized titles. You can extend the functionality of a simple label via the [TypingLabel](https://github.com/rafaskb/typing-label) third party library.
 
 # LabelStyle
 
