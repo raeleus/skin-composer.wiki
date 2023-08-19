@@ -105,7 +105,7 @@ If you want to temporarily make tooltips pop up instantly when a user presses th
 stage.addListener(new InputListener() {
     @Override
     public boolean keyDown(InputEvent event, int keycode) {
-        if (keycode == Keys.F1) TooltipManager.getInstance().instant();
+        if (keycode == Keys.F1) tm.instant();
         return false;
     }
 });
