@@ -100,6 +100,17 @@ tm.initialTime = 0;
 tm.hideAll();
 ```
 
+If you want to temporarily make tooltips pop up instantly when a user presses the "F1" key, for example, add the following to your Stage. 
+```java
+stage.addListener(new InputListener() {
+    @Override
+    public boolean keyDown(InputEvent event, int keycode) {
+        if (keycode == Keys.F1) TooltipManager.getInstance().instant();
+        return false;
+    }
+});
+```
+
 There are many more configuration options available in TooltipManager with varying levels of usefulness and intuitiveness. I personally opted to create my own widget so that I have complete control over the behavior. Consider reading about [how to create custom widgets](https://github.com/raeleus/skin-composer/wiki/Custom-Widgets) if you want to go down this route too.
 
 # TypingLabel
