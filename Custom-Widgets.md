@@ -48,7 +48,7 @@ Sometimes your widget cannot be a derivative of some other class. Perhaps it's s
 
 As no surprise to anybody, you can extend the Widget class directly to make your own widget. If you do this, you will no longer be insulated by the niceties of the Table class. There are no cells, no pre-existing style. You're responsible for drawing the different aspects of your widget yourself. Everything is drawn in a coordinate system with (0, 0) localized to the actor's position. This is more cumbersome, but you have full control now.
 
-A widget is simply an actor that implements Layout. Layout is an interface used to inform Scene2D.UI about the widget's minimum, preferred, and maximum dimensions. You have to override the following methods if you want to control these aspects:
+A widget is simply an actor that implements Layout. Layout is an interface used to inform Scene2D.UI about the widget's minimum, preferred, and maximum dimensions. Remember, the parent of a widget sets the widget's size, but you can influence this size with these values. You have to override the following methods if you want to control these aspects:
 
 Preferred width and height define what is the ideal size of this widget. It could be made bigger or smaller, but preferred is the natural way to size this widget. Take text for example. The preferred size could be the width and height of the text at the default scale. You can make text smaller, perhaps using word wrap or ellipses, but preferably it would be at full size given adequate space.
 
@@ -69,6 +69,8 @@ Max width and height are not as commonly used, but it can still be important for
 Another property of widget is Touchable. The widget is defaulted to Touchable.enabled, meaning that it will be able to respond to user input events like clicks and drags. Set it to disabled if this widget does not take input. This is important because you don't want it to capture inputs and block them from reaching other actors it's overlapping like in a stack.
 
 Use the layout method to arrange the components of your widget if necessary. This is an opportune time to adjust the scale and position of sprites, update your font layout, or anything else that has state based on the width and height of your widget. Layout is only called when there have been changes to the UI that could affect the size. This is much more important when you deal with WidgetGroup, not Widget however.
+
+The draw method is what allows you to render your widget. This usually involves calling the draw methods of your assets collected in the widget style based on the dimensions provided.
 
 #### Layout, Invalidate, Validate and Pack methods
 
