@@ -24,7 +24,11 @@ However, the table doesn't look like it's being pressed. You can change the back
 
 Since every button is a table, you can add whatever you want to it just like a table. You can extend it like the previous example too. It will fire a ChangeEvent whenever this widget is clicked.
 
-Why stop there? You can now bake in some animation by overriding the 
+Why stop there? You can now bake in some animation by adding an input listener. Enjoy having clean, reactive buttons.
+
+Since all these widgets are just actors being drawn on a stage, you can have a little fun with it by playing with its coordinates.
+
+Looking closely, you'll see that the majority of widgets in Scene2D are derivative of Button or table. Take these as examples to learn how to do new things like creating pop ups that follows the player or the mouse. I created my general utility widget, PopTable, in this way by examining how Window and Dialog work.
 
 ### Style
 
