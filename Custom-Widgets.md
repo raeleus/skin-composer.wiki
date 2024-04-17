@@ -44,23 +44,33 @@ If you want your styles to be loaded from a skin JSON file, you'll have to regis
 
 Sometimes your widget cannot be a derivative of some other class. Perhaps it's something unique that has never been attempted before or it's too radical to define in Table layout. Let's dig a little deeper
 
-### Widget
+### Widget and Layout
 
-As no surprise to anybody, you can extend the Widget class directly to make your own widget. If you do this, you will no longer be insulated by the niceties of the Table class. There is no layout, no pre-existing style. You're responsible for drawing the different aspects of your widget yourself. Everything is drawn in a coordinate system with (0, 0) localized to the actor's position. This is more cumbersome, but you have full control now.
+As no surprise to anybody, you can extend the Widget class directly to make your own widget. If you do this, you will no longer be insulated by the niceties of the Table class. There are no cells, no pre-existing style. You're responsible for drawing the different aspects of your widget yourself. Everything is drawn in a coordinate system with (0, 0) localized to the actor's position. This is more cumbersome, but you have full control now.
 
 A widget is simply an actor that implements Layout. Layout is an interface used to inform Scene2D.UI about the widget's minimum, preferred, and maximum dimensions. You have to override the following methods if you want to control these aspects:
 
 Preferred width and height define what is the ideal size of this widget. It could be made bigger or smaller, but preferred is the natural way to size this widget. Take text for example. The preferred size could be the width and height of the text at the default scale. You can make text smaller, perhaps using word wrap or ellipses, but preferably it would be at full size given adequate space.
 
-For an image, the preferred size is typically the size of the Texture or TextureRegion. This important for nine-patches because they can scale up or down gracefully, but they have a default size when not under constraint.
+For an image, the preferred size is typically the size of the Texture or TextureRegion. This important for nine-patches because they can scale up or down gracefully, but they have need to have a default size when not under constraint.
 
-When you're combining multiple elements, you'll take the largest dimensions when the widget is fully composed to set your preferred size. This all should be determined programmatically so that the preferred width will be representative of whatever content you include.
+When you're combining multiple elements, you'll take the largest dimensions when the widget is fully composed to set your preferred size. This all should be determined programmatically so that the preferred width/height will be representative of whatever content you include.
 
-Min width and height, on the other hand, indicate that this is the smallest that this widget can be squished. Of course, the user of your widget may try to force your widget to be smaller than this value regardless of what you specify.
+Min width and height, on the other hand, indicate that this is the smallest that this widget can be squished.
+
+Of course, the user of your widget may try to force your widget to be smaller than this value regardless of what you specify. When they do this, they are knowingly breaking the contract with your class, so they shouldn't be surprised when it doesn't behave well in these circumstances. Table, for instance, just lets the contents spill out of their cells, overlapping other widgets next to it.
+
+The user is expected to implement the widget inside of another one that allows for a smaller min size. This is commonly a ScrollPane so that the players can drag the bars to see the rest of it.
+
+If you expect your widget to behave well at any size, return a min width and height at 0.
+
+Max width and height are not as commonly used, but it can still be important for the specific thing you're doing. You might not want your images to appear too stretched for example. This only really comes into play when users call grow() on the cell that they add your widget to.
+
+
+
+Another property of widget is Touchable. The widget is defaulted to Touchable.enabled, meaning that it will be able to respond to user input events like clicks and drags. Set it to disabled if this widget does not take input. This is important because you don't want it to capture inputs and block them from reaching other actors it's overlapping like in a stack.
 
 stage, null parent indicates that it's not on the stage.
-
-touchable and touchable defaults
 
 ### Widget Group
 
