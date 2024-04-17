@@ -34,11 +34,19 @@ Looking closely, you'll see that the majority of widgets in Scene2D are derivati
 
 You can get away with using the built in style classes for Button and the like to allow your custom widget to be customizable by users. But usually you want more than a simple ButtonStyle to describe all the different facets of your widget. A style is a simple class that describes what skin assets you need to build the widget. These are commonly drawables, bitmap fonts, other styles, and sometimes primitive values like booleans and floats. Define this as a static inner class of your widget with optional fields denoted as @Null for the convenience of your users.
 
-You can 
+You can even extend an existing style class if you only need to add a few fields.
+
+The user is expected to create an instance of the style and fill the fields.
+
+If you want your styles to be loaded from a skin JSON file, you'll have to register your classes with a skin loader
 
 ## Creating a unique Widget
 
+Sometimes your widget cannot be a derivative of some other class. Perhaps it's something unique that has never been attempted before or it's too radical to define in Table layout. Let's dig a little deeper
+
 ### Widget
+
+As no surprise to anybody, you can extend the Widget class directly to make your own widget. If you do this, you will no longer be insulated by the niceties of the Table class. There is no layout. You're responsible for drawing the different aspects of your widget yourself.
 
 stage, null parent indicates that it's not on the stage.
 
@@ -55,8 +63,6 @@ Adding/removing children calls invalidate.
 ### Clipping
 
 ## Custom Drawables
-
-## Skin loader
 
 ## Examples
 
