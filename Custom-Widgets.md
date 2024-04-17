@@ -32,6 +32,8 @@ Looking closely, you'll see that the majority of widgets in Scene2D are derivati
 
 ### Style
 
+You can get away with using the built in style classes for Button and the like to allow your custom widget to be customizable by users. But usually you want more than a simple ButtonStyle to describe all the different facets of your widget. A style is a simple class that describes what skin assets.
+
 ## Creating a unique Widget
 
 ### Widget
