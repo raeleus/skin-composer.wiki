@@ -66,9 +66,11 @@ If you expect your widget to behave well at any size, return a min width and hei
 
 Max width and height are not as commonly used, but it can still be important for the specific thing you're doing. You might not want your images to appear too stretched for example. This only really comes into play when users call grow() on the cell that they add your widget to.
 
-
-
 Another property of widget is Touchable. The widget is defaulted to Touchable.enabled, meaning that it will be able to respond to user input events like clicks and drags. Set it to disabled if this widget does not take input. This is important because you don't want it to capture inputs and block them from reaching other actors it's overlapping like in a stack.
+
+Use the layout method to arrange the components of your widget if necessary. This is an opportune time to adjust the scale and position of sprites, update your font layout, or anything else that has state based on the width and height of your widget. Layout is only called when there have been changes to the UI that could affect the size. This is much more important when you deal with WidgetGroup, not Widget however.
+
+#### Layout, Invalidate, Validate and Pack methods
 
 stage, null parent indicates that it's not on the stage.
 
