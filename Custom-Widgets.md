@@ -46,9 +46,21 @@ Sometimes your widget cannot be a derivative of some other class. Perhaps it's s
 
 ### Widget
 
-As no surprise to anybody, you can extend the Widget class directly to make your own widget. If you do this, you will no longer be insulated by the niceties of the Table class. There is no layout. You're responsible for drawing the different aspects of your widget yourself.
+As no surprise to anybody, you can extend the Widget class directly to make your own widget. If you do this, you will no longer be insulated by the niceties of the Table class. There is no layout, no pre-existing style. You're responsible for drawing the different aspects of your widget yourself. Everything is drawn in a coordinate system with (0, 0) localized to the actor's position. This is more cumbersome, but you have full control now.
+
+A widget is simply an actor that implements Layout. Layout is an interface used to inform Scene2D.UI about the widget's minimum, preferred, and maximum dimensions. You have to override the following methods if you want to control these aspects:
+
+Preferred width and height define what is the ideal size of this widget. It could be made bigger or smaller, but preferred is the natural way to size this widget. Take text for example. The preferred size could be the width and height of the text at the default scale. You can make text smaller, perhaps using word wrap or ellipses, but preferably it would be at full size given adequate space.
+
+For an image, the preferred size is typically the size of the Texture or TextureRegion. This important for nine-patches because they can scale up or down gracefully, but they have a default size when not under constraint.
+
+When you're combining multiple elements, you'll take the largest dimensions when the widget is fully composed to set your preferred size. This all should be determined programmatically so that the preferred width will be representative of whatever content you include.
+
+Min width and height, on the other hand, indicate that this is the smallest that this widget can be squished. Of course, the user of your widget may try to force your widget to be smaller than this value regardless of what you specify.
 
 stage, null parent indicates that it's not on the stage.
+
+touchable and touchable defaults
 
 ### Widget Group
 
