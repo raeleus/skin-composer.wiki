@@ -14,7 +14,17 @@ This makes rearranging large chunks of the interface easy.
 
 In fact, you can use this technique to create a panel like design that the user can customize by pressing a few buttons.
 
+You can go beyond just organizing your personal project and generalize your class so that it will be useful to you throughout your project and in other projects. The constructor for this example class takes the title as a parameter. Now you can consider this a custom widget.
+
 ### Button
+
+The above example is good if you're just organizing information. What if you want to make it clickable? It's pretty simple to add a ClickListener to make it do something when the player clicks it.
+
+However, the table doesn't look like it's being pressed. You can change the background to have an up state drawable and a down state drawable and toggle between the two. But wait! This strangely sounds like something we already have. In fact, it's just a button.
+
+Since every button is a table, you can add whatever you want to it just like a table. You can extend it like the previous example too. It will fire a ChangeEvent whenever this widget is clicked.
+
+Why stop there? You can now bake in some animation by overriding the 
 
 ### Style
 
